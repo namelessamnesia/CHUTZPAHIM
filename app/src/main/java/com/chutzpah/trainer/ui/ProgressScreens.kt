@@ -61,6 +61,9 @@ fun ProfileScreen(catalog: Catalog, game: GameProgress, settings: PlayerProgress
             Text("UNMASK: ${catalog.modeCases.count { it.mode == UNMASK && it.id in game.modeStats }} дел")
             Text("THE OTHER SIDE: ${catalog.modeCases.count { it.mode == OTHER_SIDE && it.id in game.modeStats }} заданий")
             Text("NEUROLAB: ${game.neuroStats.keys.map { it.substringBefore('/') }.distinct().size}/12 упражнений · ${game.neuroStats.values.sumOf { it.completed }} подходов")
+            Text("VERBAL STUDIO: " + game.studioStats.size + "/" + catalog.studioPack.cases.size + " упражнений")
+            Text("REAL LIFE: " + game.lifeEntries.size + " записей · без оценки")
+            Text("THE ARCHIVE: " + game.archiveFavorites.size + " в избранном")
             TextButton({ navigate("neuro") }) { Text("Открыть NeuroLab") }
             TextButton({ navigate("modes") }) { Text("Открыть режимы") }
         }

@@ -232,6 +232,41 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                             if (saved == null || exercise == null || !exercise.available(saved.completedIds)) Text("Упражнение ещё недоступно.")
                             else NeuroGameScreen(exercise, loaded, saved, store, !storageError)
                         }
+                        composable("studio") {
+                            game?.let { StudioList(loaded, it, { id -> nav.navigate("studioCase/$id") }, { id -> nav.navigate("mission/$id") }) }
+                                ?: Text("Загрузка прогресса…")
+                        }
+                        composable("studioCase/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
+                            val saved = game
+                            val case = loaded.studioPack.cases.firstOrNull { it.id == back.arguments?.getString("id") }
+                            if (saved == null || case == null || !case.available(saved.completedIds)) Text("Упражнение недоступно.")
+                            else StudioScreen(case, saved, store, !storageError)
+                        }
+                        composable("life") {
+                            game?.let { LifeList(loaded, it, !storageError) { id -> nav.navigate("lifeEntry/$id") } }
+                                ?: Text("Загрузка прогресса…")
+                        }
+                        composable("lifeEntry/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
+                            val saved = game
+                            val id = back.arguments?.getString("id")
+                            if (saved == null) Text("Загрузка прогресса…")
+                            else if (id == "new" && saved.lifeEntries.size < com.chutzpah.trainer.engine.DIARY_LIMIT)
+                                LifeEditor(loaded, null, store, !storageError) { nav.popBackStack() }
+                            else saved.lifeEntries.firstOrNull { it.id == id }?.let { record ->
+                                LifeEditor(loaded, record, store, !storageError) { nav.popBackStack() }
+                            } ?: Text("Запись недоступна.")
+                        }
+                        composable("archive") {
+                            game?.let { ArchiveList(loaded, it) { id -> nav.navigate("archiveCard/$id") } }
+                                ?: Text("Загрузка прогресса…")
+                        }
+                        composable("archiveCard/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
+                            val saved = game
+                            val card = loaded.archive.cards.firstOrNull { it.id == back.arguments?.getString("id") }
+                            if (saved == null || card == null) Text("Статья недоступна.")
+                            else ArchiveDetail(loaded, card, saved, !storageError,
+                                { save { store.toggleArchive(loaded.archive, card.id) } }, { id -> nav.navigate("mission/$id") })
+                        }
                         composable("characters") { CharacterList(loaded) { nav.navigate("character/${it.id}") } }
                         composable("character/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
                             val actor = loaded.characters.firstOrNull { it.id == back.arguments?.getString("id") }
@@ -320,8 +355,9 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
                 navigate("characters")
             }
         }
-        item { MenuButton("Режимы", "Arena · Unmask · The Other Side", "assets/09_frosted_neon_rgb/brain.webp") { navigate("modes") } }
+        item { MenuButton("Режимы", "7 дополнительных режимов", "assets/09_frosted_neon_rgb/brain.webp") { navigate("modes") } }
         item { MenuButton("NeuroLab", "12 упражнений · внимание, память и мышление", "assets/09_frosted_neon_rgb/brain.webp") { navigate("neuro") } }
+        item { MenuButton("The Archive", "Понятия, источники и биографии", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("archive") } }
         item { MenuButton("Повторение", "Тренировки и рекомендации", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("review") } }
         item { MenuButton("Профиль", game?.let { "Уровень ${TrainingProfile(it, catalog).level} · ${TrainingProfile(it, catalog).xp} XP" } ?: "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
         item { MenuButton("Настройки", "Оформление и доступность", "assets/08_charcoal_inset/settings.webp") { navigate("settings") } }
