@@ -7,7 +7,8 @@ import org.junit.Assert.*
 import org.junit.Test
 import java.io.File
 import java.security.MessageDigest
-import java.awt.Font
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
 
 class VisualRegistryTest {
     private val content = File(requireNotNull(System.getProperty("chutzpah.content")))
@@ -45,9 +46,55 @@ class VisualRegistryTest {
         for (file in files) {
             assertTrue(file.name.endsWith(".ttf"))
             assertArrayEquals(File(content.parentFile, "fonts/${file.name.removePrefix("ch_")}").readBytes(), file.readBytes())
-            val font = Font.createFont(Font.TRUETYPE_FONT, file)
-            assertEquals(file.name, -1, font.canDisplayUpTo("АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя"))
+            val russian = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя"
+            val font = ByteBuffer.wrap(file.readBytes()).order(ByteOrder.BIG_ENDIAN)
+            russian.forEach { letter -> assertTrue("${file.name}: отсутствует $letter", hasGlyph(font, letter.code)) }
         }
+    }
+
+    // Read SFNT cmap directly: Android's unit-test classpath has no java.desktop/AWT.
+    private fun hasGlyph(font: ByteBuffer, code: Int): Boolean {
+        fun u16(offset: Int) = font.getShort(offset).toInt() and 0xffff
+        val directory = (0 until u16(4)).map { 12 + it * 16 }
+        val table = directory.first { font.getInt(it) == 0x636d6170 } // cmap
+        val cmap = font.getInt(table + 8)
+        for (index in 0 until u16(cmap + 2)) {
+            val record = cmap + 4 + index * 8
+            val platform = u16(record)
+            val encoding = u16(record + 2)
+            if (platform != 0 && !(platform == 3 && encoding in setOf(1, 10))) continue
+            val sub = cmap + font.getInt(record + 4)
+            when (u16(sub)) {
+                4 -> {
+                    val count = u16(sub + 6) / 2
+                    val ends = sub + 14
+                    val starts = ends + count * 2 + 2
+                    val deltas = starts + count * 2
+                    val offsets = deltas + count * 2
+                    for (segment in 0 until count) {
+                        val begin = u16(starts + segment * 2)
+                        if (code !in begin..u16(ends + segment * 2)) continue
+                        val delta = u16(deltas + segment * 2)
+                        val offsetAddress = offsets + segment * 2
+                        val range = u16(offsetAddress)
+                        val glyph = if (range == 0) (code + delta) and 0xffff else {
+                            val raw = u16(offsetAddress + range + (code - begin) * 2)
+                            if (raw == 0) 0 else (raw + delta) and 0xffff
+                        }
+                        if (glyph != 0) return true
+                    }
+                }
+                12 -> {
+                    for (group in 0 until font.getInt(sub + 12)) {
+                        val entry = sub + 16 + group * 12
+                        val start = font.getInt(entry)
+                        val end = font.getInt(entry + 4)
+                        if (code in start..end && font.getInt(entry + 8) + code - start != 0) return true
+                    }
+                }
+            }
+        }
+        return false
     }
 
     @Test fun unionScaleIsStableAndSilhouetteFitsAt360And430Dp() {
