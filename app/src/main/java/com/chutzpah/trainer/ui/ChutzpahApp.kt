@@ -3,6 +3,8 @@ package com.chutzpah.trainer.ui
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.ExitTransition
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.navigationBarsPadding
@@ -58,6 +60,8 @@ import com.chutzpah.trainer.data.PlayerProgress
 import com.chutzpah.trainer.data.ProgressStore
 import com.chutzpah.trainer.engine.Scenario
 import com.chutzpah.trainer.engine.GameProgress
+import com.chutzpah.trainer.engine.DialogueEngine
+import com.chutzpah.trainer.engine.TrainingProfile
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.launch
@@ -97,7 +101,14 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
         val game by gameFlow.collectAsStateWithLifecycle(initialValue = null)
         LaunchedEffect(reload) {
             loadError = false
-            try { catalog = loadCatalog() }
+            try {
+                val loaded = loadCatalog()
+                try {
+                    store.migrateTraining { id -> loaded.mission(id)?.takeIf { it.playable }?.let { DialogueEngine(loadScenario(it)) } }
+                } catch (error: CancellationException) { throw error }
+                catch (_: Exception) { storageError = true }
+                catalog = loaded
+            }
             catch (error: CancellationException) { throw error }
             catch (_: Exception) { loadError = true }
         }
@@ -157,7 +168,8 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                             val mission = loaded.mission(back.arguments?.getString("id"))
                             if (mission == null) Text("Миссия не найдена.")
                             else MissionDetail(loaded, mission, progress.bookmarkedMissionId == mission.id, !storageError && game != null,
-                                game, play = { nav.navigate("play/${mission.id}") }) {
+                                game, play = { nav.navigate("play/${mission.id}") },
+                                toggleFavorite = { save { store.toggleFavorite(mission.id) } }) {
                                 save { store.bookmarkMission(if (progress.bookmarkedMissionId == mission.id) null else mission.id) }
                             }
                         }
@@ -181,21 +193,20 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                             else LazyColumn { item { CharacterGallery(actor, loaded.visuals) } }
                         }
                         composable("profile") {
-                            LazyColumn(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                                item {
-                                    Heading("Профиль")
-                                    Text("Отмеченная миссия")
-                                    val selected = loaded.mission(progress.bookmarkedMissionId)
-                                    Text(selected?.title ?: "Пока нет")
-                                    if (selected != null) Button(onClick = { nav.navigate("mission/${selected.id}") }) { Text("Открыть") }
-                                    Text("Пройдено: ${game?.completedIds?.size ?: 0} из ${loaded.playableCount}")
-                                    Text("Доступно: ${loaded.availableCount(game?.completedIds.orEmpty())} · в работе: ${game?.attempts?.values?.count { !it.finished } ?: 0}")
-                                }
-                                game?.bestPoints?.forEach { (id, points) -> item { Text("${loaded.mission(id)?.title ?: id}: лучший результат $points очков") } }
-                            }
+                            game?.let { ProfileScreen(loaded, it, progress) { route -> nav.navigate(route) } }
+                                ?: Text("Загрузка прогресса…")
+                        }
+                        composable("history") {
+                            game?.let { HistoryScreen(loaded, it) { id -> nav.navigate("mission/$id") } }
+                        }
+                        composable("review") {
+                            game?.let { ReviewScreen(loaded, it) { id -> nav.navigate("mission/$id") } }
+                        }
+                        composable("favorites") {
+                            game?.let { FavoritesScreen(loaded, it) { id -> nav.navigate("mission/$id") } }
                         }
                         composable("settings") {
-                            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                                 Heading("Настройки")
                                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                                     Text("Уменьшить движение", Modifier.weight(1f))
@@ -208,6 +219,8 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                                     save { store.setVisualTheme(value) }
                                 }
                                 Text("Приложение не требует подключения к интернету.")
+                                BackupControls(store, loaded, loadScenario, !storageError && game != null)
+                                Spacer(Modifier.height(16.dp))
                             }
                         }
                     }
@@ -261,9 +274,10 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
                 navigate("characters")
             }
         }
-        item { MenuButton("Профиль", "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
+        item { MenuButton("Повторение", "Тренировки и рекомендации", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("review") } }
+        item { MenuButton("Профиль", game?.let { "Уровень ${TrainingProfile(it, catalog).level} · ${TrainingProfile(it, catalog).xp} XP" } ?: "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
         item { MenuButton("Настройки", "Оформление и доступность", "assets/08_charcoal_inset/settings.webp") { navigate("settings") } }
-        item { Text("Версия 0.4.0", style = MaterialTheme.typography.bodySmall) }
+        item { Text("Версия 0.5.0", style = MaterialTheme.typography.bodySmall) }
     }
 }
 
@@ -364,7 +378,7 @@ private fun MissionList(catalog: Catalog, game: GameProgress?, open: (Mission) -
 
 @Composable
 private fun MissionDetail(catalog: Catalog, mission: Mission, marked: Boolean, canSave: Boolean, game: GameProgress?,
-    play: () -> Unit, toggleBookmark: () -> Unit) {
+    play: () -> Unit, toggleFavorite: () -> Unit, toggleBookmark: () -> Unit) {
     val unmet = mission.unmet(game?.completedIds.orEmpty())
     LazyColumn(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
@@ -385,8 +399,15 @@ private fun MissionDetail(catalog: Catalog, mission: Mission, marked: Boolean, c
                 }
             }
             game?.bestPoints?.get(mission.id)?.let { points -> item { Text("Лучший результат: $points очков") } }
+            game?.practice?.get(mission.id)?.let { practice -> item {
+                Text("Прохождений: ${practice.attempts} · XP: ${TrainingProfile(requireNotNull(game), catalog).missionXp(mission.id)}")
+                practice.bestPercent?.let { Text("Лучшая оценка: $it%") }
+            } }
         } else item { Text("Концепция. Готового сценария пока нет.") }
         item {
+            OutlinedButton(onClick = toggleFavorite, enabled = canSave) {
+                Text(if (mission.id in game?.favoriteMissionIds.orEmpty()) "Убрать из избранного" else "В избранное")
+            }
             Button(onClick = toggleBookmark, enabled = canSave) {
                 Text(if (marked) "Убрать закладку" else "Сохранить миссию")
             }

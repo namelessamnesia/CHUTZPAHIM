@@ -5,20 +5,21 @@ import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
-import com.chutzpah.trainer.engine.Attempt
-import com.chutzpah.trainer.engine.DialogueEngine
-import com.chutzpah.trainer.engine.GameProgress
+import com.chutzpah.trainer.engine.*
+import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 
+@Serializable
 data class PlayerProgress(
     val bookmarkedMissionId: String? = null,
     val reduceMotion: Boolean = false,
     val visualTheme: String = "auto",
 )
 
-class ProgressStore(private val store: DataStore<Preferences>) {
+class ProgressStore(private val store: DataStore<Preferences>, private val now: () -> Long = System::currentTimeMillis) {
     private val bookmark = stringPreferencesKey("bookmarked_mission_id")
     private val reduceMotion = booleanPreferencesKey("reduce_motion")
     private val theme = stringPreferencesKey("visual_theme")
@@ -26,22 +27,75 @@ class ProgressStore(private val store: DataStore<Preferences>) {
     private val json = Json { ignoreUnknownKeys = true }
     private fun gameFrom(preferences: Preferences): GameProgress =
         preferences[gameKey]?.let { json.decodeFromString<GameProgress>(it) } ?: GameProgress()
+    private fun settingsFrom(preferences: Preferences) =
+        PlayerProgress(preferences[bookmark], preferences[reduceMotion] ?: false, preferences[theme] ?: "auto")
 
     val game: Flow<GameProgress> = store.data.map(::gameFrom)
+    val progress: Flow<PlayerProgress> = store.data.map(::settingsFrom)
 
-    /** Save a complete transition before exposing it; reject stale/double-tap writes. */
+    // Only information that actually survived the old save can be recovered; no invented dates.
+    suspend fun migrateTraining(loadEngine: suspend (String) -> DialogueEngine?) {
+        val snapshot = game.first()
+        if (snapshot.trainingVersion >= 1) return
+        var migrated = snapshot
+        for ((id, outcome) in snapshot.latestOutcomes) {
+            if (id in snapshot.practice) continue
+            val attempt = snapshot.attempts[id]
+            val result = if (attempt?.finished == true) {
+                val engine = loadEngine(id)
+                if (engine != null && attempt.nodeId in engine.graph.nodes && engine.outcome(attempt) != null)
+                    TrainingResult.from(engine, attempt, null) else TrainingResult.legacy(outcome)
+            } else TrainingResult.legacy(outcome)
+            migrated = migrated.withResult(result)
+        }
+        store.edit { preferences ->
+            // No migration is allowed to overwrite a concurrently modified save.
+            if (gameFrom(preferences) == snapshot) {
+                preferences[gameKey] = json.encodeToString(GameProgress.serializer(), migrated.copy(trainingVersion = 1))
+            }
+        }
+    }
+
+    /** Save a complete transition and earned progress atomically; reject stale/double-tap writes. */
     suspend fun saveAttempt(engine: DialogueEngine, expected: Attempt?, next: Attempt) {
         require(next.missionId == engine.graph.id)
         store.edit { preferences ->
             val current = gameFrom(preferences)
-            check(current.attempts[next.missionId] == expected) { "Attempt changed before save" }
-            val updated = current.record(next, engine.outcome(next))
+            check(current.attempts[next.missionId] == expected && expected != next) { "Attempt changed before save" }
+            val outcome = engine.outcome(next)
+            var updated = current.record(next, outcome)
+            if (outcome != null) {
+                check(expected?.finished != true) { "Attempt already finished" }
+                updated = updated.withResult(TrainingResult.from(engine, next, now()))
+            }
             preferences[gameKey] = json.encodeToString(GameProgress.serializer(), updated)
         }
     }
 
-    val progress: Flow<PlayerProgress> = store.data.map {
-        PlayerProgress(it[bookmark], it[reduceMotion] ?: false, it[theme] ?: "auto")
+    suspend fun toggleFavorite(id: String) {
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            val favorites = current.favoriteMissionIds
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(
+                favoriteMissionIds = if (id in favorites) favorites - id else favorites + id))
+        }
+    }
+
+    suspend fun snapshot(): ProgressBackup {
+        val preferences = store.data.first()
+        return ProgressBackup(game = gameFrom(preferences), settings = settingsFrom(preferences))
+    }
+
+    /** The caller validates the whole file and explicitly confirms replacement before calling. */
+    suspend fun replace(backup: ProgressBackup) {
+        store.edit { preferences ->
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), backup.game)
+            val settings = backup.settings
+            if (settings.bookmarkedMissionId == null) preferences.remove(bookmark)
+            else preferences[bookmark] = settings.bookmarkedMissionId
+            preferences[reduceMotion] = settings.reduceMotion
+            preferences[theme] = settings.visualTheme
+        }
     }
 
     suspend fun bookmarkMission(id: String?) {
@@ -50,11 +104,6 @@ class ProgressStore(private val store: DataStore<Preferences>) {
         }
     }
 
-    suspend fun setVisualTheme(value: String) {
-        store.edit { it[theme] = value }
-    }
-
-    suspend fun setReduceMotion(value: Boolean) {
-        store.edit { it[reduceMotion] = value }
-    }
+    suspend fun setVisualTheme(value: String) { store.edit { it[theme] = value } }
+    suspend fun setReduceMotion(value: Boolean) { store.edit { it[reduceMotion] = value } }
 }
