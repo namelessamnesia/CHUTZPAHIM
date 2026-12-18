@@ -20,6 +20,7 @@ data class Scenario(
     val scoring: Scoring? = null,
     val shuffleChoices: Boolean = true,
     val maxDecisions: Int = 32,
+    val layout: String? = null,
 )
 
 data class SceneNode(
@@ -117,6 +118,7 @@ data class Scoring(
 )
 @Serializable private data class GroupGraph(
     val id: String,
+    val layout: String,
     val title: String,
     val location: String,
     val cast: List<String>,
@@ -199,7 +201,7 @@ object ScenarioReader {
             }
         }
         return Scenario(graph.id, graph.title, graph.context, graph.task, graph.cast,
-            graph.entry, nodes, scoring = null)
+            graph.entry, nodes, scoring = null, layout = graph.layout)
     }
 
     fun validate(graph: Scenario) {

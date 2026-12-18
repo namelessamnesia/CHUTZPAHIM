@@ -27,7 +27,8 @@ class ProgressStoreTest {
             assertEquals(PlayerProgress(), store.progress.first())
             store.bookmarkMission("M01")
             store.setReduceMotion(true)
-            assertEquals(PlayerProgress("M01", true), store.progress.first())
+            store.setVisualTheme("rose")
+            assertEquals(PlayerProgress("M01", true, "rose"), store.progress.first())
         } finally {
             job.cancel()
             job.join()
@@ -35,9 +36,9 @@ class ProgressStoreTest {
         val secondScope = CoroutineScope(Dispatchers.IO + SupervisorJob())
         try {
             val store = ProgressStore(PreferenceDataStoreFactory.create(scope = secondScope) { file })
-            assertEquals(PlayerProgress("M01", true), store.progress.first())
+            assertEquals(PlayerProgress("M01", true, "rose"), store.progress.first())
             store.bookmarkMission(null)
-            assertEquals(PlayerProgress(null, true), store.progress.first())
+            assertEquals(PlayerProgress(null, true, "rose"), store.progress.first())
         } finally {
             secondScope.cancel()
         }

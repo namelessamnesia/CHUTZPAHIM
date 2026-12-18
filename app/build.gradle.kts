@@ -1,3 +1,4 @@
+import groovy.json.JsonSlurper
 import org.gradle.api.tasks.Sync
 import org.gradle.api.tasks.testing.Test
 
@@ -9,11 +10,50 @@ plugins {
 }
 
 val catalogDir = layout.buildDirectory.dir("generated/catalogAssets")
+val fontResDir = layout.buildDirectory.dir("generated/fontRes")
+fun jsonObject(path: String) = JsonSlurper().parse(rootProject.file(path)) as Map<*, *>
+val characters = jsonObject("content/full_character_registry.json")["characters"] as Map<*, *>
+val themes = jsonObject("content/ui/ui_theme_registry.json")
+val bindings = jsonObject("content/social/11_ui_asset_bindings.json")["bindings"] as Map<*, *>
+val visualPaths = buildSet<String> {
+    for (actor in characters.values) {
+        val record = actor as Map<*, *>
+        for (key in listOf("exact_frames", "fallback")) {
+            ((record[key] as? Map<*, *>)?.values.orEmpty()).forEach { frame ->
+                add((frame as Map<*, *>)["path"] as String)
+            }
+        }
+    }
+    for (theme in (themes["themes"] as Map<*, *>).values) {
+        val record = theme as Map<*, *>
+        for (key in listOf("answer", "nav", "journal", "speech")) add("assets/${record[key]}.webp")
+    }
+    addAll((themes["terminal_ui_sprite_policy"] as Map<*, *>).values.filterIsInstance<String>())
+    addAll(bindings.values.filterIsInstance<String>())
+    // Original hardware home and menu controls, and the group-chat journal.
+    addAll(listOf("06_hardware_display_transport/display_extra_wide", "02_plush_crystal/plush_home",
+        "05_mechanical_keycap_variants/glossy_chart_red", "11_violet_cloud_emotions/dialogue",
+        "09_frosted_neon_rgb/brain", "12_retro_lcd_yellow_orange/yellow_display",
+        "06_hardware_display_transport/keypad_4", "08_charcoal_inset/settings").map { "assets/$it.webp" })
+    addAll(rootProject.fileTree("assets/backgrounds") { include("*.png") }.files.map {
+        it.relativeTo(rootProject.projectDir).invariantSeparatorsPath
+    })
+    addAll(rootProject.fileTree("licenses") { include("*.txt") }.files.map {
+        it.relativeTo(rootProject.projectDir).invariantSeparatorsPath
+    })
+}
+check(visualPaths.all { rootProject.file(it).isFile }) { "Referenced visual asset is missing" }
+val syncFonts by tasks.registering(Sync::class) {
+    from(rootProject.file("fonts")) { include("*.ttf"); rename { "ch_$it" } }
+    into(fontResDir.map { it.dir("font") })
+}
 val syncCatalogs by tasks.registering(Sync::class) {
     from(rootProject.file("content")) {
         include("full_mission_index.json", "full_character_registry.json", "full_pack_summary.json",
-            "dialogues/M01.json", "social/04_dialogue_graphs.json")
+            "dialogues/M01.json", "social/04_dialogue_graphs.json", "ui/ui_theme_registry.json",
+            "social/03_locations.json", "social/11_ui_asset_bindings.json")
     }
+    from(rootProject.projectDir) { include(visualPaths) }
     into(catalogDir)
 }
 
@@ -24,8 +64,8 @@ android {
         applicationId = "com.chutzpah.trainer"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "0.2.0"
+        versionCode = 3
+        versionName = "0.3.0"
     }
     buildFeatures { compose = true }
     compileOptions {
@@ -33,12 +73,15 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     sourceSets.getByName("main").assets.srcDir(catalogDir)
+    sourceSets.getByName("main").res.srcDir(fontResDir)
 }
 kotlin { jvmToolchain(17) }
 
-tasks.named("preBuild") { dependsOn(syncCatalogs) }
+tasks.named("preBuild") { dependsOn(syncCatalogs, syncFonts) }
 tasks.withType<Test>().configureEach {
     systemProperty("chutzpah.content", rootProject.file("content").absolutePath)
+    systemProperty("chutzpah.assets", catalogDir.get().asFile.absolutePath)
+    systemProperty("chutzpah.fonts", fontResDir.get().asFile.absolutePath)
 }
 
 dependencies {
