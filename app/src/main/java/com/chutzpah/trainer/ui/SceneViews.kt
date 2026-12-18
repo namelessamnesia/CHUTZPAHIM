@@ -24,9 +24,9 @@ fun focusedActor(graph: Scenario, node: SceneNode?, attempt: Attempt?): String? 
 /** Stable cast ordering; a new speaker can enter the shot, but emotion changes do not move slots. */
 fun stageCast(graph: Scenario, node: SceneNode?, attempt: Attempt?): List<String> {
     val speaker = focusedActor(graph, node, attempt)
-    if (graph.layout != "ensemble") return listOfNotNull(speaker)
+    if (graph.layout !in setOf("ensemble", "memory")) return listOfNotNull(speaker)
     val priority = (listOfNotNull(speaker) + node?.updates?.keys.orEmpty() + graph.cast).distinct()
-    val max = if (node?.shot == "two_shot") 2 else 3
+    val max = if (node?.shot == "two_shot" || graph.layout == "memory") 2 else 3
     val selected = priority.take(max).toSet()
     return graph.cast.filter { it in selected }
 }
@@ -36,7 +36,7 @@ fun StageScene(graph: Scenario, node: SceneNode?, attempt: Attempt?, catalog: Ca
     val visible = stageCast(graph, node, attempt)
     val actors = visible.mapNotNull { id -> catalog.characters.firstOrNull { it.id == id } }
     val focus = focusedActor(graph, node, attempt)
-    val group = graph.layout == "ensemble"
+    val group = graph.layout in setOf("ensemble", "memory")
     val embedded = actors.any { it.backgroundEmbedded }
     val background = node?.background ?: actors.firstOrNull()?.defaultBackground
     val visuals = catalog.visuals

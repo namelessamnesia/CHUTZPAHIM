@@ -12,6 +12,9 @@ plugins {
 val catalogDir = layout.buildDirectory.dir("generated/catalogAssets")
 val fontResDir = layout.buildDirectory.dir("generated/fontRes")
 fun jsonObject(path: String) = JsonSlurper().parse(rootProject.file(path)) as Map<*, *>
+val graphPaths = (jsonObject("content/full_mission_index.json")["entries"] as List<*>)
+    .mapNotNull { (it as Map<*, *>)["graph_path"] as? String }.distinct()
+check(graphPaths.all { it.startsWith("content/") && rootProject.file(it).isFile }) { "Indexed scenario is missing" }
 val characters = jsonObject("content/full_character_registry.json")["characters"] as Map<*, *>
 val themes = jsonObject("content/ui/ui_theme_registry.json")
 val bindings = jsonObject("content/social/11_ui_asset_bindings.json")["bindings"] as Map<*, *>
@@ -34,7 +37,7 @@ val visualPaths = buildSet<String> {
     addAll(listOf("06_hardware_display_transport/display_extra_wide", "02_plush_crystal/plush_home",
         "05_mechanical_keycap_variants/glossy_chart_red", "11_violet_cloud_emotions/dialogue",
         "09_frosted_neon_rgb/brain", "12_retro_lcd_yellow_orange/yellow_display",
-        "06_hardware_display_transport/keypad_4", "08_charcoal_inset/settings").map { "assets/$it.webp" })
+        "06_hardware_display_transport/keypad_4", "08_charcoal_inset/settings", "08_charcoal_inset/lock").map { "assets/$it.webp" })
     addAll(rootProject.fileTree("assets/backgrounds") { include("*.png") }.files.map {
         it.relativeTo(rootProject.projectDir).invariantSeparatorsPath
     })
@@ -50,8 +53,9 @@ val syncFonts by tasks.registering(Sync::class) {
 val syncCatalogs by tasks.registering(Sync::class) {
     from(rootProject.file("content")) {
         include("full_mission_index.json", "full_character_registry.json", "full_pack_summary.json",
-            "dialogues/M01.json", "social/04_dialogue_graphs.json", "ui/ui_theme_registry.json",
+            "dialogue_index.json", "ui/ui_theme_registry.json",
             "social/03_locations.json", "social/11_ui_asset_bindings.json")
+        include(graphPaths.map { it.removePrefix("content/") })
     }
     from(rootProject.projectDir) { include(visualPaths) }
     into(catalogDir)
@@ -64,8 +68,8 @@ android {
         applicationId = "com.chutzpah.trainer"
         minSdk = 26
         targetSdk = 35
-        versionCode = 3
-        versionName = "0.3.0"
+        versionCode = 4
+        versionName = "0.4.0"
     }
     buildFeatures { compose = true }
     compileOptions {
@@ -79,6 +83,7 @@ kotlin { jvmToolchain(17) }
 
 tasks.named("preBuild") { dependsOn(syncCatalogs, syncFonts) }
 tasks.withType<Test>().configureEach {
+    testLogging { showStandardStreams = true; exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL }
     systemProperty("chutzpah.content", rootProject.file("content").absolutePath)
     systemProperty("chutzpah.assets", catalogDir.get().asFile.absolutePath)
     systemProperty("chutzpah.fonts", fontResDir.get().asFile.absolutePath)

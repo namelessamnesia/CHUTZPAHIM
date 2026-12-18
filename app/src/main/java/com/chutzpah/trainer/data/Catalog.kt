@@ -12,12 +12,31 @@ data class Mission(
     val status: String,
     @SerialName("graph_schema") val graphSchema: String? = null,
     @SerialName("graph_path") val graphPath: String? = null,
+    val chapter: Int? = null,
+    val category: String? = null,
+    val prerequisites: List<String> = emptyList(),
+    val optional: Boolean = false,
+    val skills: List<String> = emptyList(),
 ) {
     val scripted: Boolean get() = !graphPath.isNullOrBlank()
+    val playable: Boolean get() = scripted && graphSchema in setOf("legacy_1", "group_prototype_1")
+    fun unmet(completed: Set<String>): List<String> = prerequisites.filterNot { it in completed }
+    fun available(completed: Set<String>): Boolean = playable && unmet(completed).isEmpty()
 }
 
 @Serializable
 data class MissionIndex(val entries: List<Mission>)
+
+@Serializable
+private data class UnlockRules(@SerialName("all_of") val allOf: List<String> = emptyList(), val optional: Boolean = false)
+
+@Serializable
+private data class LegacyMissionInfo(
+    val id: String, val path: String, val chapter: Int, val type: String,
+    val skills: List<String> = emptyList(),
+    @SerialName("unlock_conditions") val unlock: UnlockRules = UnlockRules(),
+)
+@Serializable private data class LegacyIndex(val missions: List<LegacyMissionInfo>)
 
 @Serializable
 data class CharacterEntry(
@@ -57,6 +76,8 @@ data class CharacterRegistry(val characters: Map<String, CharacterEntry>)
 
 data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>, val visuals: VisualRegistry = VisualRegistry()) {
     val scriptedCount: Int get() = missions.count { it.scripted }
+    val playableCount: Int get() = missions.count { it.playable }
+    fun availableCount(completed: Set<String>) = missions.count { it.available(completed) }
     fun mission(id: String?): Mission? = missions.firstOrNull { it.id == id }
 }
 
@@ -64,9 +85,25 @@ object CatalogReader {
     private val json = Json { ignoreUnknownKeys = true }
 
     fun read(open: (String) -> String): Catalog {
-        val missions = json.decodeFromString<MissionIndex>(open("full_mission_index.json")).entries
+        val entries = json.decodeFromString<MissionIndex>(open("full_mission_index.json")).entries
+        val index = json.decodeFromString<LegacyIndex>(open("dialogue_index.json")).missions
+        require(index.map { it.id }.distinct().size == index.size)
+        val legacy = index.associateBy { it.id }
+        require(entries.filter { it.graphSchema == "legacy_1" }.map { it.id }.toSet() == legacy.keys) {
+            "Индексы сценариев не совпадают"
+        }
+        val missions = entries.map { mission ->
+            val info = legacy[mission.id]
+            if (info == null) mission.copy(category = if (mission.playable) "social" else "concept")
+            else {
+                require(info.path == mission.graphPath)
+                mission.copy(chapter = info.chapter, category = info.type, prerequisites = info.unlock.allOf,
+                    optional = info.unlock.optional, skills = info.skills)
+            }
+        }
         val registry = json.decodeFromString<CharacterRegistry>(open("full_character_registry.json"))
         require(missions.map { it.id }.distinct().size == missions.size) { "Повтор ID миссии" }
+        require(missions.all { mission -> mission.prerequisites.all { it in legacy } })
         require(registry.characters.all { (key, actor) -> key == actor.id }) { "Некорректный ID персонажа" }
         return Catalog(missions, registry.characters.values.toList(), VisualRegistry.read(open))
     }

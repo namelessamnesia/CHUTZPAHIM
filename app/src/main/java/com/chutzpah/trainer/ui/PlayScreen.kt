@@ -115,7 +115,7 @@ fun PlayScreen(
         BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
             val stageHeight = (maxHeight * .48f).coerceIn(190.dp, 420.dp)
             val opaque = catalog.characters.firstOrNull { it.id == focused }?.backgroundEmbedded == true
-            if (graph.layout == null && !opaque) {
+            if (mission.graphSchema == "legacy_1" && !opaque) {
                 AssetArt(catalog.visuals.background(background), Modifier.matchParentSize(), maxPixels = 1024,
                     scale = ContentScale.Crop)
                 // A consistent scrim keeps the authored screen legible when theme contrast changes.
@@ -130,7 +130,7 @@ fun PlayScreen(
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween) {
                 ArtworkIcon(theme.path(theme.nav), "Назад", onClick = exit)
-                Text(mission.id, fontFamily = fontFamily("04_terminal"), style = MaterialTheme.typography.titleMedium)
+                Text(if (sceneNode?.phase != null) "${mission.id} · ${sceneNode.phase}/${sceneNode.phaseTotal}" else mission.id, fontFamily = fontFamily("04_terminal"), style = MaterialTheme.typography.titleMedium)
                 ArtworkIcon(if (isConversation) "assets/11_violet_cloud_emotions/dialogue.webp" else theme.path(theme.journal), "Журнал") {
                     showJournal = !showJournal
                 }
@@ -145,6 +145,7 @@ fun PlayScreen(
             item {
                 Text(graph.context)
                 Text(graph.goal, color = MaterialTheme.colorScheme.secondary)
+                if (graph.timer != null && graph.timer != kotlinx.serialization.json.JsonNull) Text("Таймер отключён; можно отвечать в своём темпе.")
             }
             if (isConversation) item { ConversationScene(graph, null, null, catalog, theme) }
             else item { StageScene(graph, null, null, catalog, stageHeight) }
@@ -162,10 +163,23 @@ fun PlayScreen(
                 item { StageScene(graph, node, attempt, catalog, stageHeight) }
                 item { SpeechPanel(node, theme) }
             }
+            val evidence = node.evidence.filter { it in attempt.facts }
+            if (evidence.isNotEmpty()) item {
+                Card(Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                        Text("Новые сведения", style = MaterialTheme.typography.titleSmall)
+                        evidence.mapNotNull { graph.facts[it] }.forEach { Text(it) }
+                    }
+                }
+            }
             if (attempt.finished) {
                 item { Text("Разбор тренировки", style = MaterialTheme.typography.titleLarge) }
                 node.report.filterKeys { it in reportNames }.forEach { (key, value) ->
                     item { Text(reportNames.getValue(key), style = MaterialTheme.typography.titleSmall); Text(value) }
+                }
+                if (node.reportFacts.isNotEmpty()) item {
+                    Text("Сведения по пройденным фазам", style = MaterialTheme.typography.titleSmall)
+                    node.reportFacts.filter { it in attempt.facts }.mapNotNull { graph.facts[it] }.forEach { Text(it) }
                 }
                 if (graph.scoring != null) {
                     item {
@@ -185,13 +199,17 @@ fun PlayScreen(
                 item { TexturedAnswer(theme, "Повторить тренировку", enabled) { apply { loaded.start(recalled = game.recallFor(mission.id)) } } }
             } else if (node.choices.isNotEmpty()) {
                 loaded.choices(attempt).forEachIndexed { index, choice ->
-                    item { TexturedAnswer(theme, choice.text, enabled, index) { apply { loaded.choose(attempt, choice.id) } } }
+                    item { TexturedAnswer(theme, choice.text, enabled, index.takeIf { choice.decision }) { apply { loaded.choose(attempt, choice.id) } } }
                 }
             } else {
                 item { TexturedAnswer(theme, "Дальше", enabled) { apply { loaded.advance(attempt) } } }
             }
             item { TextButton(onClick = { showJournal = !showJournal }) { Text(if (showJournal) "Скрыть журнал" else "Журнал разговора") } }
             if (showJournal) {
+                if (attempt.recalled.isNotEmpty()) item {
+                    Text("Вспомнили", style = MaterialTheme.typography.titleMedium)
+                    attempt.recalled.forEach { Text(it) }
+                }
                 if (attempt.facts.isNotEmpty()) item {
                     Text("Выясненные сведения", style = MaterialTheme.typography.titleMedium)
                     attempt.facts.mapNotNull { graph.facts[it] }.forEach { Text(it) }

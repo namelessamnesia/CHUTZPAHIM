@@ -57,6 +57,7 @@ data class VisualRegistry(
             "group_chat" -> "violet"
             "social_feed" -> "charcoal"
             "ensemble" -> "charcoal"
+            "memory" -> "violet"
             else -> profiles[actorId]?.theme ?: "hardware"
         }
         return themes[id] ?: VisualTheme()
