@@ -1,5 +1,7 @@
 package com.chutzpah.trainer.data
 
+import com.chutzpah.trainer.engine.ModeCase
+import com.chutzpah.trainer.engine.ModeCasePack
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -17,6 +19,8 @@ data class Mission(
     val prerequisites: List<String> = emptyList(),
     val optional: Boolean = false,
     val skills: List<String> = emptyList(),
+    val actorIds: List<String> = emptyList(),
+    val difficulty: Int? = null,
 ) {
     val scripted: Boolean get() = !graphPath.isNullOrBlank()
     val playable: Boolean get() = scripted && graphSchema in setOf("legacy_1", "group_prototype_1")
@@ -34,6 +38,8 @@ private data class UnlockRules(@SerialName("all_of") val allOf: List<String> = e
 private data class LegacyMissionInfo(
     val id: String, val path: String, val chapter: Int, val type: String,
     val skills: List<String> = emptyList(),
+    @SerialName("character_ids") val actorIds: List<String> = emptyList(),
+    val difficulty: Int? = null,
     @SerialName("unlock_conditions") val unlock: UnlockRules = UnlockRules(),
 )
 @Serializable private data class LegacyIndex(val missions: List<LegacyMissionInfo>)
@@ -74,7 +80,7 @@ data class FrameEntry(
 @Serializable
 data class CharacterRegistry(val characters: Map<String, CharacterEntry>)
 
-data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>, val visuals: VisualRegistry = VisualRegistry()) {
+data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>, val visuals: VisualRegistry = VisualRegistry(), val modeCases: List<ModeCase> = emptyList()) {
     val scriptedCount: Int get() = missions.count { it.scripted }
     val playableCount: Int get() = missions.count { it.playable }
     fun availableCount(completed: Set<String>) = missions.count { it.available(completed) }
@@ -98,13 +104,19 @@ object CatalogReader {
             else {
                 require(info.path == mission.graphPath)
                 mission.copy(chapter = info.chapter, category = info.type, prerequisites = info.unlock.allOf,
-                    optional = info.unlock.optional, skills = info.skills)
+                    optional = info.unlock.optional, skills = info.skills, actorIds = info.actorIds, difficulty = info.difficulty)
             }
         }
         val registry = json.decodeFromString<CharacterRegistry>(open("full_character_registry.json"))
         require(missions.map { it.id }.distinct().size == missions.size) { "Повтор ID миссии" }
         require(missions.all { mission -> mission.prerequisites.all { it in legacy } })
         require(registry.characters.all { (key, actor) -> key == actor.id }) { "Некорректный ID персонажа" }
-        return Catalog(missions, registry.characters.values.toList(), VisualRegistry.read(open))
+        val cases = json.decodeFromString<ModeCasePack>(open("modes/practice_cases.json")).cases
+        require(cases.map { it.id }.distinct().size == cases.size)
+        cases.forEach { case ->
+            case.validate()
+            require(missions.any { it.id == case.sourceMissionId && it.playable })
+        }
+        return Catalog(missions, registry.characters.values.toList(), VisualRegistry.read(open), cases)
     }
 }
