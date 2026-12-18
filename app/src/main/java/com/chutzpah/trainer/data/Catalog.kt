@@ -27,6 +27,9 @@ data class CharacterEntry(
     @SerialName("exact_frames") val exactFrames: Map<String, FrameEntry> = emptyMap(),
     val fallback: Map<String, FallbackFrame> = emptyMap(),
     val pose: String? = null,
+    @SerialName("background_embedded") val backgroundEmbedded: Boolean = false,
+    @SerialName("default_background") val defaultBackground: String? = null,
+    @SerialName("requested_emotions") val requestedEmotions: List<String> = emptyList(),
 )
 
 @Serializable
@@ -41,12 +44,18 @@ fun CharacterEntry.resolveFrame(emotion: String): ResolvedFrame? {
 }
 
 @Serializable
-data class FrameEntry(val path: String)
+data class FrameEntry(
+    val path: String,
+    val size: List<Int> = emptyList(),
+    @SerialName("alpha_bbox") val alphaBox: List<Int> = emptyList(),
+    val opaque: Boolean = false,
+    val sha256: String? = null,
+)
 
 @Serializable
 data class CharacterRegistry(val characters: Map<String, CharacterEntry>)
 
-data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>) {
+data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>, val visuals: VisualRegistry = VisualRegistry()) {
     val scriptedCount: Int get() = missions.count { it.scripted }
     fun mission(id: String?): Mission? = missions.firstOrNull { it.id == id }
 }
@@ -59,6 +68,6 @@ object CatalogReader {
         val registry = json.decodeFromString<CharacterRegistry>(open("full_character_registry.json"))
         require(missions.map { it.id }.distinct().size == missions.size) { "Повтор ID миссии" }
         require(registry.characters.all { (key, actor) -> key == actor.id }) { "Некорректный ID персонажа" }
-        return Catalog(missions, registry.characters.values.toList())
+        return Catalog(missions, registry.characters.values.toList(), VisualRegistry.read(open))
     }
 }

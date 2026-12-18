@@ -1,6 +1,16 @@
 package com.chutzpah.trainer.ui
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -36,11 +46,11 @@ private val reportNames = mapOf(
     "after_action" to "Самопроверка", "consequence" to "Последствие", "debrief" to "Разбор",
 )
 
-/** One screen for every normalized scenario; final visual renderer belongs to stage 03. */
+/** One screen for every normalized scenario, with authored UI and independent scene layers. */
 @Composable
 fun PlayScreen(
     mission: Mission, catalog: Catalog, game: GameProgress, store: ProgressStore,
-    loadScenario: suspend (Mission) -> Scenario, canSave: Boolean, exit: () -> Unit,
+    loadScenario: suspend (Mission) -> Scenario, canSave: Boolean, themeOverride: String, exit: () -> Unit,
 ) {
     var engine by remember(mission.id) { mutableStateOf<DialogueEngine?>(null) }
     var error by remember(mission.id) { mutableStateOf<String?>(null) }
@@ -82,10 +92,13 @@ fun PlayScreen(
     }
 
     if (loaded == null) {
-        if (error == null) CircularProgressIndicator()
-        else Column {
-            Text(error.orEmpty())
-            Button(onClick = { revision++ }) { Text("Повторить") }
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            ArtworkIcon("assets/04_lime_pixel_keycaps/back.webp", "Назад", onClick = exit)
+            if (error == null) CircularProgressIndicator()
+            else {
+                Text(error.orEmpty())
+                Button(onClick = { revision++ }) { Text("Повторить") }
+            }
         }
         return
     }
@@ -93,33 +106,61 @@ fun PlayScreen(
     val valid = attempt == null || (attempt.missionId == graph.id && attempt.nodeId in graph.nodes)
     val enabled = canSave && !busy && pending == null
     fun name(id: String?) = catalog.characters.firstOrNull { it.id == id }?.name ?: id ?: "Ситуация"
-    LazyColumn(state = list, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    val sceneNode = if (valid && attempt != null) loaded.node(attempt) else null
+    val focused = focusedActor(graph, sceneNode, attempt)
+    val theme = catalog.visuals.theme(focused, graph.layout, themeOverride)
+    val background = sceneNode?.background ?: catalog.characters.firstOrNull { it.id == focused }?.defaultBackground
+    val isConversation = graph.layout in setOf("group_chat", "social_feed")
+    SceneTheme(theme) {
+        BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+            val stageHeight = (maxHeight * .48f).coerceIn(190.dp, 420.dp)
+            val opaque = catalog.characters.firstOrNull { it.id == focused }?.backgroundEmbedded == true
+            if (graph.layout == null && !opaque) {
+                AssetArt(catalog.visuals.background(background), Modifier.matchParentSize(), maxPixels = 1024,
+                    scale = ContentScale.Crop)
+                // A consistent scrim keeps the authored screen legible when theme contrast changes.
+                val darkBackground = background in setOf("black_stage", "graphite", "terminal_dark", "final_stage", "neuro_lab")
+                Box(Modifier.matchParentSize().background(if (theme.light) Color(0xFFF2F2E9).copy(alpha = if (darkBackground) .79f else .20f)
+                    else Color(0xFF121619).copy(alpha = if (darkBackground) .36f else .70f)))
+            }
+            LazyColumn(state = list, modifier = Modifier.fillMaxSize(),
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween) {
+                ArtworkIcon(theme.path(theme.nav), "Назад", onClick = exit)
+                Text(mission.id, fontFamily = fontFamily("04_terminal"), style = MaterialTheme.typography.titleMedium)
+                ArtworkIcon(if (isConversation) "assets/11_violet_cloud_emotions/dialogue.webp" else theme.path(theme.journal), "Журнал") {
+                    showJournal = !showJournal
+                }
+            }
             Text(graph.title, style = MaterialTheme.typography.headlineMedium)
-            Text(graph.goal, color = MaterialTheme.colorScheme.secondary)
             error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
         }
         if (!valid) {
             item { Text("Сохранённая позиция не соответствует текущей версии сценария.") }
             item { Button({ apply { loaded.start(recalled = game.recallFor(mission.id)) } }, enabled = enabled) { Text("Начать заново") } }
         } else if (attempt == null) {
-            item { Text(graph.context) }
+            item {
+                Text(graph.context)
+                Text(graph.goal, color = MaterialTheme.colorScheme.secondary)
+            }
+            if (isConversation) item { ConversationScene(graph, null, null, catalog, theme) }
+            else item { StageScene(graph, null, null, catalog, stageHeight) }
             game.recallFor(mission.id).forEach { recalled -> item { Text(recalled) } }
-            item { Button({ apply { loaded.start(recalled = game.recallFor(mission.id)) } }, enabled = enabled) { Text("Начать тренировку") } }
+            item { TexturedAnswer(theme, "Начать тренировку", enabled) { apply { loaded.start(recalled = game.recallFor(mission.id)) } } }
         } else {
             val node = loaded.node(attempt)
             item {
                 Text(node.context ?: graph.context, style = MaterialTheme.typography.bodyMedium)
                 attempt.recalled.forEach { Text(it, color = MaterialTheme.colorScheme.secondary) }
             }
-            item {
-                Card(Modifier.fillMaxWidth()) {
-                    Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        node.speaker?.let { Text(name(it), style = MaterialTheme.typography.titleMedium) }
-                        Text(node.line, style = MaterialTheme.typography.bodyLarge)
-                        node.observation?.let { Text(it, color = MaterialTheme.colorScheme.secondary) }
-                    }
-                }
+            if (isConversation) {
+                item { ConversationScene(graph, node, attempt, catalog, theme) }
+            } else {
+                item { StageScene(graph, node, attempt, catalog, stageHeight) }
+                item { SpeechPanel(node, theme) }
             }
             if (attempt.finished) {
                 item { Text("Разбор тренировки", style = MaterialTheme.typography.titleLarge) }
@@ -141,13 +182,13 @@ fun PlayScreen(
                         unseen.values.forEach { Text(it) }
                     }
                 }
-                item { Button({ apply { loaded.start(recalled = game.recallFor(mission.id)) } }, enabled = enabled, modifier = Modifier.fillMaxWidth()) { Text("Повторить тренировку") } }
+                item { TexturedAnswer(theme, "Повторить тренировку", enabled) { apply { loaded.start(recalled = game.recallFor(mission.id)) } } }
             } else if (node.choices.isNotEmpty()) {
-                loaded.choices(attempt).forEach { choice ->
-                    item { OutlinedButton({ apply { loaded.choose(attempt, choice.id) } }, enabled = enabled, modifier = Modifier.fillMaxWidth()) { Text(choice.text) } }
+                loaded.choices(attempt).forEachIndexed { index, choice ->
+                    item { TexturedAnswer(theme, choice.text, enabled, index) { apply { loaded.choose(attempt, choice.id) } } }
                 }
             } else {
-                item { Button({ apply { loaded.advance(attempt) } }, enabled = enabled, modifier = Modifier.fillMaxWidth()) { Text("Дальше") } }
+                item { TexturedAnswer(theme, "Дальше", enabled) { apply { loaded.advance(attempt) } } }
             }
             item { TextButton(onClick = { showJournal = !showJournal }) { Text(if (showJournal) "Скрыть журнал" else "Журнал разговора") } }
             if (showJournal) {
@@ -166,5 +207,7 @@ fun PlayScreen(
             }
         }
         item { Text("", modifier = Modifier.padding(bottom = 12.dp)) }
+            }
+        }
     }
 }

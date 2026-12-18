@@ -15,11 +15,13 @@ import kotlinx.coroutines.flow.map
 data class PlayerProgress(
     val bookmarkedMissionId: String? = null,
     val reduceMotion: Boolean = false,
+    val visualTheme: String = "auto",
 )
 
 class ProgressStore(private val store: DataStore<Preferences>) {
     private val bookmark = stringPreferencesKey("bookmarked_mission_id")
     private val reduceMotion = booleanPreferencesKey("reduce_motion")
+    private val theme = stringPreferencesKey("visual_theme")
     private val gameKey = stringPreferencesKey("dialogue_progress_v1")
     private val json = Json { ignoreUnknownKeys = true }
     private fun gameFrom(preferences: Preferences): GameProgress =
@@ -39,13 +41,17 @@ class ProgressStore(private val store: DataStore<Preferences>) {
     }
 
     val progress: Flow<PlayerProgress> = store.data.map {
-        PlayerProgress(it[bookmark], it[reduceMotion] ?: false)
+        PlayerProgress(it[bookmark], it[reduceMotion] ?: false, it[theme] ?: "auto")
     }
 
     suspend fun bookmarkMission(id: String?) {
         store.edit { preferences ->
             if (id == null) preferences.remove(bookmark) else preferences[bookmark] = id
         }
+    }
+
+    suspend fun setVisualTheme(value: String) {
+        store.edit { it[theme] = value }
     }
 
     suspend fun setReduceMotion(value: Boolean) {
