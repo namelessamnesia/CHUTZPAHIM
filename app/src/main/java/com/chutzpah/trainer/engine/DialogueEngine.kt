@@ -60,6 +60,10 @@ data class GameProgress(
     val bestPoints: Map<String, Int> = emptyMap(),
     // Monotonic: a failed replay must not lock a chapter already earned.
     val completedMissionIds: Set<String> = emptySet(),
+    val practice: Map<String, MissionPractice> = emptyMap(),
+    val trainingHistory: List<TrainingResult> = emptyList(),
+    val favoriteMissionIds: Set<String> = emptySet(),
+    val trainingVersion: Int = 0,
 ) {
     val completedIds: Set<String> get() = completedMissionIds + latestOutcomes.values.filter { it.unlocksNext }.map { it.missionId }
 

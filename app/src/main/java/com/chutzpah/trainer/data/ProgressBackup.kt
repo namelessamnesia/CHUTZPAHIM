@@ -1,0 +1,102 @@
+package com.chutzpah.trainer.data
+
+import com.chutzpah.trainer.engine.*
+import java.io.ByteArrayOutputStream
+import java.io.InputStream
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+
+@Serializable
+data class ProgressBackup(
+    val format: String = "CHUTZPAH_PROGRESS",
+    val version: Int = 1,
+    val game: GameProgress,
+    val settings: PlayerProgress,
+)
+
+object ProgressBackupCodec {
+    const val MAX_BYTES = 16 * 1024 * 1024
+    private val json = Json { encodeDefaults = true }
+    fun encode(backup: ProgressBackup): ByteArray =
+        json.encodeToString(ProgressBackup.serializer(), backup).toByteArray(Charsets.UTF_8).also {
+            require(it.size <= MAX_BYTES)
+        }
+    fun decode(input: InputStream): ProgressBackup {
+        val result = ByteArrayOutputStream()
+        val buffer = ByteArray(8192)
+        while (true) {
+            val size = input.read(buffer)
+            if (size < 0) break
+            require(result.size() + size <= MAX_BYTES) { "Backup too large" }
+            result.write(buffer, 0, size)
+        }
+        return json.decodeFromString<ProgressBackup>(result.toString("UTF-8")).also {
+            require(it.format == "CHUTZPAH_PROGRESS" && it.version == 1)
+        }
+    }
+
+    suspend fun validate(backup: ProgressBackup, catalog: Catalog, loadScenario: suspend (Mission) -> Scenario) {
+        require(backup.format == "CHUTZPAH_PROGRESS" && backup.version == 1)
+        val game = backup.game
+        val playable = catalog.missions.filter { it.playable }.associateBy { it.id }
+        val known = catalog.missions.map { it.id }.toSet()
+        require(backup.settings.bookmarkedMissionId == null || backup.settings.bookmarkedMissionId in known)
+        require(backup.settings.visualTheme == "auto" || backup.settings.visualTheme in catalog.visuals.themes)
+        require(game.trainingVersion in 0..1 && game.favoriteMissionIds.all { it in known })
+        require(game.completedIds.all { it in playable } && game.bestPoints.keys.all { it in playable })
+        require(game.attempts.keys.all { it in playable } && game.latestOutcomes.keys.all { it in playable })
+        require(game.practice.keys.all { it in playable } && game.trainingHistory.size <= HISTORY_LIMIT)
+        val engines = mutableMapOf<String, DialogueEngine>()
+        suspend fun engine(id: String): DialogueEngine {
+            require(id in playable)
+            return engines[id] ?: DialogueEngine(loadScenario(playable.getValue(id))).also { engines[id] = it }
+        }
+        for ((id, attempt) in game.attempts) {
+            val e = engine(id)
+            require(attempt.missionId == id && attempt.nodeId in e.graph.nodes)
+            require(attempt.history.size <= 512 && attempt.recalled.size <= 16)
+            // Reconstruct the saved state from original choices, including automatic transitions.
+            var rebuilt = e.start(attempt.seed, attempt.recalled)
+            val choices = attempt.history.filter { it.choiceId != null }
+            var cursor = 0
+            var steps = 0
+            while (rebuilt != attempt && !rebuilt.finished && steps++ < 512) {
+                if (e.choices(rebuilt).isEmpty()) rebuilt = e.advance(rebuilt)
+                else {
+                    require(cursor < choices.size)
+                    val choice = choices[cursor++]
+                    require(choice.node == rebuilt.nodeId)
+                    rebuilt = e.choose(rebuilt, requireNotNull(choice.choiceId))
+                }
+            }
+            require(rebuilt == attempt && cursor == choices.size) { "Invalid saved route" }
+        }
+        for ((id, outcome) in game.latestOutcomes) {
+            require(outcome.missionId == id && engine(id).graph.nodes.values.any { it.ending == outcome.ending })
+        }
+        for ((id, points) in game.bestPoints) {
+            val maximum = requireNotNull(engine(id).graph.scoring).maxPoints
+            // Scores can be negative in authored graphs or exceed a nominal maximum.
+            require(points in -maximum * 32..maximum * 32)
+        }
+        suspend fun validateResult(result: TrainingResult) {
+            val e = engine(result.missionId)
+            require(e.graph.nodes.values.any { it.ending == result.ending })
+            require(result.percent == null || result.percent in 0..100)
+            require(result.criteria.all { (key, value) -> key in criterionLabels && value in 0..100 })
+            require(result.finishedAt == null || result.finishedAt in 0..253402300799999L)
+            require(result.decisions.size <= 512)
+        }
+        for ((id, practice) in game.practice) {
+            require(practice.latest.missionId == id && practice.attempts in 1..1_000_000)
+            require(practice.bestPercent == null || practice.bestPercent in 0..100)
+            require(practice.latest.percent == null || (practice.bestPercent ?: -1) >= practice.latest.percent)
+            require(practice.reviewStep in 0..4 && (practice.reviewDueAt == null || practice.reviewDueAt in 0..253402300799999L))
+            validateResult(practice.latest)
+        }
+        for (result in game.trainingHistory) {
+            require(result.missionId in game.practice)
+            validateResult(result)
+        }
+    }
+}

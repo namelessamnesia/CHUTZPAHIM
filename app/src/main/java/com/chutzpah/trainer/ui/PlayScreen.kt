@@ -33,13 +33,11 @@ import com.chutzpah.trainer.engine.Attempt
 import com.chutzpah.trainer.engine.DialogueEngine
 import com.chutzpah.trainer.engine.GameProgress
 import com.chutzpah.trainer.engine.Scenario
+import com.chutzpah.trainer.engine.TrainingProfile
+import com.chutzpah.trainer.engine.criterionLabels
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
-private val criterionNames = mapOf(
-    "understanding" to "Понимание", "logic" to "Логика", "information" to "Сведения",
-    "clarity" to "Ясность", "independence" to "Самостоятельность", "consequences" to "Последствия",
-)
 private val reportNames = mapOf(
     "insight" to "Главный вывод", "observed" to "Наблюдение", "new_information" to "Новые сведения",
     "better_response" to "Возможный ответ", "resolution" to "Возможное решение",
@@ -173,7 +171,12 @@ fun PlayScreen(
                 }
             }
             if (attempt.finished) {
-                item { Text("Разбор тренировки", style = MaterialTheme.typography.titleLarge) }
+                item {
+                    Text("Разбор тренировки", style = MaterialTheme.typography.titleLarge)
+                    val profile = TrainingProfile(game, catalog)
+                    Text("XP за освоение миссии: ${profile.missionXp(mission.id)} / 100 · Уровень ${profile.level}")
+                    if (graph.scoring == null) Text("Для этой сцены нет авторской числовой оценки.")
+                }
                 node.report.filterKeys { it in reportNames }.forEach { (key, value) ->
                     item { Text(reportNames.getValue(key), style = MaterialTheme.typography.titleSmall); Text(value) }
                 }
@@ -187,7 +190,7 @@ fun PlayScreen(
                         val weighted = loaded.weightedPercent(attempt)
                         Text(if (weighted == null) "Недостаточно данных для оценки" else "Оценка по наблюдавшимся критериям: $weighted%")
                     }
-                    criterionNames.forEach { (key, label) ->
+                    criterionLabels.forEach { (key, label) ->
                         item { Text("$label: ${loaded.criterionPercent(attempt, key)?.let { "$it%" } ?: "недостаточно данных"}") }
                     }
                     val unseen = graph.facts.filterKeys { it !in attempt.facts }
