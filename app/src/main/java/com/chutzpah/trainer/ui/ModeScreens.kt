@@ -35,6 +35,12 @@ fun ModesScreen(catalog: Catalog, game: GameProgress, navigate: (String) -> Unit
         }
         item { ModeTile("NEUROLAB", "${neuroGames.count { it.available(game.completedIds) }}/12 упражнений доступно",
             "assets/09_frosted_neon_rgb/brain.webp") { navigate("neuro") } }
+        item { ModeTile("VERBAL STUDIO", "Речь · " + catalog.studioPack.cases.count { it.available(game.completedIds) } + "/" + catalog.studioPack.cases.size + " доступно",
+            "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("studio") } }
+        item { ModeTile("REAL LIFE", "Добровольные задания и дневник · " + game.lifeEntries.size + " записей",
+            "assets/02_plush_crystal/plush_home.webp") { navigate("life") } }
+        item { ModeTile("THE ARCHIVE", "Понятия и источники · " + catalog.archive.cards.size + " статей",
+            "assets/12_retro_lcd_yellow_orange/yellow_display.webp") { navigate("archive") } }
     }
 }
 

@@ -1,0 +1,291 @@
+{
+  "sources": [
+    {
+      "id": "tk",
+      "authors": "Amos Tversky, Daniel Kahneman",
+      "year": 1974,
+      "title": "Judgment under Uncertainty: Heuristics and Biases",
+      "publication": "Science 185(4157), 1124–1131",
+      "type": "Теоретическая статья и эксперименты",
+      "url": "https://doi.org/10.1126/science.185.4157.1124"
+    },
+    {
+      "id": "bond",
+      "authors": "Charles F. Bond Jr., Bella M. DePaulo",
+      "year": 2006,
+      "title": "Accuracy of Deception Judgments",
+      "publication": "Personality and Social Psychology Review 10(3), 214–234",
+      "type": "Метаанализ",
+      "url": "https://doi.org/10.1207/s15327957pspr1003_2"
+    },
+    {
+      "id": "gross",
+      "authors": "James J. Gross",
+      "year": 1998,
+      "title": "Antecedent- and response-focused emotion regulation: divergent consequences for experience, expression, and physiology",
+      "publication": "Journal of Personality and Social Psychology 74(1), 224–237",
+      "type": "Лабораторное исследование",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9457784/"
+    },
+    {
+      "id": "bandura",
+      "authors": "Albert Bandura",
+      "year": 1977,
+      "title": "Self-efficacy: toward a unifying theory of behavioral change",
+      "publication": "Psychological Review 84(2), 191–215",
+      "type": "Теоретическая статья",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/847061/"
+    },
+    {
+      "id": "goll",
+      "authors": "Peter M. Gollwitzer",
+      "year": 1999,
+      "title": "Implementation Intentions: Strong Effects of Simple Plans",
+      "publication": "American Psychologist 54(7), 493–503",
+      "type": "Обзор исследований",
+      "url": "https://doi.org/10.1037/0003-066X.54.7.493"
+    },
+    {
+      "id": "dun",
+      "authors": "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, Daniel T. Willingham",
+      "year": 2013,
+      "title": "Improving Students’ Learning With Effective Learning Techniques",
+      "publication": "Psychological Science in the Public Interest 14(1), 4–58",
+      "type": "Обзор исследований",
+      "url": "https://doi.org/10.1177/1529100612453266"
+    },
+    {
+      "id": "harris",
+      "authors": "Blake J. Harris",
+      "year": 2026,
+      "title": "Emperor of Nothing: The Making of Larry David",
+      "publication": "HarperCollins; предоставленное пользователем издание EPUB",
+      "type": "Биография на основе интервью"
+    }
+  ],
+  "cards": [
+    {
+      "id": "anchor",
+      "category": "Мышление",
+      "title": "Якорь",
+      "summary": "Первое число может влиять на последующую оценку даже при недостатке оснований.",
+      "application": "До обсуждения цены зафиксируй собственный диапазон и проверь сопоставимые варианты.",
+      "limitations": "Не всякое первое предложение — манипуляция; эффект не определяет реакцию каждого человека.",
+      "tags": [
+        "цена",
+        "переговоры",
+        "эвристика"
+      ],
+      "citations": [
+        {
+          "sourceId": "tk",
+          "locator": "Adjustment and Anchoring"
+        }
+      ],
+      "missionIds": [
+        "M09"
+      ]
+    },
+    {
+      "id": "availability",
+      "category": "Мышление",
+      "title": "Доступность примера",
+      "summary": "Легко вспоминаемые случаи могут казаться более частыми, чем они есть.",
+      "application": "После яркой истории спроси, что известно о числе обычных случаев.",
+      "limitations": "Без базовых данных нельзя получить точную вероятность.",
+      "tags": [
+        "вероятность",
+        "риск"
+      ],
+      "citations": [
+        {
+          "sourceId": "tk",
+          "locator": "Availability"
+        }
+      ],
+      "missionIds": []
+    },
+    {
+      "id": "represent",
+      "category": "Мышление",
+      "title": "Репрезентативность",
+      "summary": "Сходство со знакомым образом не гарантирует принадлежности к группе или точности прогноза.",
+      "application": "Раздели описание, гипотезу и данные для её проверки.",
+      "limitations": "Не заменяй один стереотип другим.",
+      "tags": [
+        "гипотеза",
+        "базовая частота"
+      ],
+      "citations": [
+        {
+          "sourceId": "tk",
+          "locator": "Representativeness"
+        }
+      ],
+      "missionIds": []
+    },
+    {
+      "id": "deception",
+      "category": "Социальное",
+      "title": "Распознавание лжи",
+      "summary": "Обобщение исследований показывает ограниченную точность суждений о правдивости.",
+      "application": "Сверяй утверждения с фактами и оставляй несколько объяснений.",
+      "limitations": "По жесту или неловкости нельзя надёжно объявить человека лжецом.",
+      "tags": [
+        "ложь",
+        "факты",
+        "наблюдение"
+      ],
+      "citations": [
+        {
+          "sourceId": "bond",
+          "locator": "Аннотация и результаты метаанализа"
+        }
+      ],
+      "missionIds": []
+    },
+    {
+      "id": "reappraise",
+      "category": "Эмоции",
+      "title": "Переоценка ситуации",
+      "summary": "Изменение трактовки до полной эмоциональной реакции отличается от подавления её внешних проявлений.",
+      "application": "Перед резким ответом рассмотри другое объяснение, не отрицая исходный факт.",
+      "limitations": "Лабораторные результаты не означают, что нужно терпеть опасность или всегда скрывать эмоции.",
+      "tags": [
+        "пауза",
+        "эмоции"
+      ],
+      "citations": [
+        {
+          "sourceId": "gross",
+          "locator": "Аннотация; сравнение reappraisal и suppression"
+        }
+      ],
+      "missionIds": [
+        "M09"
+      ]
+    },
+    {
+      "id": "efficacy",
+      "category": "Действие",
+      "title": "Самоэффективность",
+      "summary": "Ожидание способности справиться с конкретным действием связано с его выбором и настойчивостью.",
+      "application": "Выбери небольшой шаг, который можно выполнить и проверить.",
+      "limitations": "Не мера достоинства и не гарантия результата.",
+      "tags": [
+        "уверенность",
+        "инициатива"
+      ],
+      "citations": [
+        {
+          "sourceId": "bandura",
+          "locator": "Модель и источники ожиданий эффективности"
+        }
+      ],
+      "missionIds": [
+        "M01"
+      ]
+    },
+    {
+      "id": "ifthen",
+      "category": "Действие",
+      "title": "План если–то",
+      "summary": "Заданный заранее сигнал можно связать с конкретным намеренным действием.",
+      "application": "В Real Life укажи обстоятельство, действие и запасной вариант.",
+      "limitations": "План можно изменить или отменить при изменении обстоятельств.",
+      "tags": [
+        "дневник",
+        "привычка",
+        "инициатива"
+      ],
+      "citations": [
+        {
+          "sourceId": "goll",
+          "locator": "Описание implementation intentions, с. 493–503"
+        }
+      ],
+      "missionIds": []
+    },
+    {
+      "id": "retrieval",
+      "category": "Обучение",
+      "title": "Активное воспроизведение",
+      "summary": "Попытка вспомнить изученное без подсказки может быть полезнее перечитывания.",
+      "application": "Закрой разбор, сформулируй принцип и затем сверься.",
+      "limitations": "Не доказательство общего роста интеллекта.",
+      "tags": [
+        "память",
+        "повторение"
+      ],
+      "citations": [
+        {
+          "sourceId": "dun",
+          "locator": "Practice Testing"
+        }
+      ],
+      "missionIds": []
+    },
+    {
+      "id": "spacing",
+      "category": "Обучение",
+      "title": "Распределённое повторение",
+      "summary": "Разнесение учебных попыток по времени может улучшать сохранение материала.",
+      "application": "Возвращайся к пройденной миссии спустя несколько дней.",
+      "limitations": "Оптимальный интервал зависит от материала и срока хранения. Игровые интервалы условны.",
+      "tags": [
+        "повторение",
+        "память"
+      ],
+      "citations": [
+        {
+          "sourceId": "dun",
+          "locator": "Distributed Practice"
+        }
+      ],
+      "missionIds": []
+    },
+    {
+      "id": "hunch",
+      "category": "Биографии",
+      "title": "Инициатива менеджера",
+      "summary": "В 1988 году Джордж Шапиро написал руководителям NBC о Джерри Сайнфелде и предложил возможность увидеть выступление. По рассказу Харриса, последовала встреча с руководителями канала.",
+      "application": "Сформулировать конкретное предложение адресату и показать релевантную работу.",
+      "limitations": "Это биографический пример, не эксперимент: у Шапиро были профессиональные связи и известный артист.",
+      "tags": [
+        "Джерри Сайнфелд",
+        "инициатива"
+      ],
+      "citations": [
+        {
+          "sourceId": "harris",
+          "locator": "Глава 22: The Hunch (1988)"
+        }
+      ],
+      "missionIds": [
+        "M45"
+      ]
+    },
+    {
+      "id": "show",
+      "category": "Биографии",
+      "title": "Опыт как материал для идей",
+      "summary": "Харрис описывает, как Ларри Дэвид предложил использовать прежний опыт разработки пилота NBC как основу сюжетной линии четвёртого сезона сериала.",
+      "application": "Найди бытовую ситуацию, где ожидания столкнулись с реальностью, и придумай собственное её описание.",
+      "limitations": "Творческое решение в конкретном проекте, не формула юмора. Сцены сериала не воспроизводятся.",
+      "tags": [
+        "Ларри Дэвид",
+        "наблюдение",
+        "юмор"
+      ],
+      "citations": [
+        {
+          "sourceId": "harris",
+          "locator": "Глава 23: The Show-Within-a-Show (1992 / 1988)"
+        }
+      ],
+      "missionIds": [
+        "M46"
+      ]
+    }
+  ]
+}

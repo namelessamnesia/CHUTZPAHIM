@@ -147,6 +147,62 @@ class ProgressStore(private val store: DataStore<Preferences>, private val now: 
         }
     }
 
+    suspend fun startStudio(case: StudioCase, expected: StudioRun?, seed: Int = kotlin.random.Random.nextInt()) {
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(case.available(current.completedIds) && current.studioRuns[case.id] == expected)
+            check(expected == null || expected.finished)
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(
+                studioRuns = current.studioRuns + (case.id to StudioRun(case.id, seed))))
+        }
+    }
+
+    suspend fun updateStudio(case: StudioCase, expected: StudioRun, next: StudioRun) {
+        expected.validate(case)
+        next.validate(case)
+        check(!expected.finished && expected.seed == next.seed)
+        check(if (expected.choice == null) !next.finished else next.choice == expected.choice)
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(case.available(current.completedIds) && current.studioRuns[case.id] == expected)
+            val stats = if (next.finished) current.studioStats + (case.id to
+                (current.studioStats[case.id] ?: NeuroStats()).record(next.percent(case))) else current.studioStats
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(
+                studioRuns = current.studioRuns + (case.id to next), studioStats = stats))
+        }
+    }
+
+    suspend fun saveLife(pack: StudioPack, expected: LifeEntry?, next: LifeEntry) {
+        next.validate(pack.life)
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(current.lifeEntries.firstOrNull { it.id == next.id } == expected)
+            check(expected == null || (next.id == expected.id && next.createdAt == expected.createdAt && next.updatedAt >= expected.updatedAt))
+            check(expected != null || current.lifeEntries.size < DIARY_LIMIT)
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(
+                lifeEntries = current.lifeEntries.filterNot { it.id == next.id } + next))
+        }
+    }
+
+    suspend fun removeLife(expected: LifeEntry) {
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(expected in current.lifeEntries)
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(
+                lifeEntries = current.lifeEntries - expected))
+        }
+    }
+
+    suspend fun toggleArchive(pack: ArchivePack, id: String) {
+        require(pack.cards.any { it.id == id })
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            val favorites = current.archiveFavorites
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(
+                archiveFavorites = if (id in favorites) favorites - id else favorites + id))
+        }
+    }
+
     suspend fun toggleFavorite(id: String) {
         store.edit { preferences ->
             val current = gameFrom(preferences)

@@ -126,6 +126,24 @@ object ProgressBackupCodec {
             require(key in keys && key.substringBefore('/') in game.neuroRuns && stats.completed in 1..1_000_000)
             require(stats.lastPercent in 0..100 && stats.bestPercent in stats.lastPercent..100)
         }
+        val studioCases = catalog.studioPack.cases.associateBy { it.id }
+        for ((id, run) in game.studioRuns) {
+            val case = requireNotNull(studioCases[id])
+            require(case.available(game.completedIds))
+            run.validate(case)
+            if (run.finished) {
+                val stats = requireNotNull(game.studioStats[id])
+                require(stats.lastPercent == run.percent(case))
+            }
+        }
+        for ((id, stats) in game.studioStats) {
+            require(id in game.studioRuns && stats.completed in 1..1_000_000 &&
+                stats.lastPercent in setOf(0, 50, 100) && stats.bestPercent in setOf(0, 50, 100) &&
+                stats.bestPercent >= stats.lastPercent)
+        }
+        require(game.lifeEntries.size <= DIARY_LIMIT && game.lifeEntries.map { it.id }.distinct().size == game.lifeEntries.size)
+        game.lifeEntries.forEach { it.validate(catalog.studioPack.life) }
+        require(game.archiveFavorites.all { id -> catalog.archive.cards.any { it.id == id } })
         for ((id, outcome) in game.latestOutcomes) {
             require(outcome.missionId == id && engine(id).graph.nodes.values.any { it.ending == outcome.ending })
         }

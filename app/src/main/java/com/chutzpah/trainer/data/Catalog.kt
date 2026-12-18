@@ -1,5 +1,7 @@
 package com.chutzpah.trainer.data
 
+import com.chutzpah.trainer.engine.StudioPack
+import com.chutzpah.trainer.engine.ArchivePack
 import com.chutzpah.trainer.engine.ModeCase
 import com.chutzpah.trainer.engine.ModeCasePack
 import com.chutzpah.trainer.engine.NeuroPack
@@ -82,7 +84,7 @@ data class FrameEntry(
 @Serializable
 data class CharacterRegistry(val characters: Map<String, CharacterEntry>)
 
-data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>, val visuals: VisualRegistry = VisualRegistry(), val modeCases: List<ModeCase> = emptyList(), val neuroPack: NeuroPack = NeuroPack(emptyList())) {
+data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>, val visuals: VisualRegistry = VisualRegistry(), val modeCases: List<ModeCase> = emptyList(), val neuroPack: NeuroPack = NeuroPack(emptyList()), val studioPack: StudioPack = StudioPack(), val archive: ArchivePack = ArchivePack()) {
     val scriptedCount: Int get() = missions.count { it.scripted }
     val playableCount: Int get() = missions.count { it.playable }
     fun availableCount(completed: Set<String>) = missions.count { it.available(completed) }
@@ -122,6 +124,9 @@ object CatalogReader {
         val neuro = json.decodeFromString<NeuroPack>(open("modes/neuro_cases.json"))
         neuro.validate()
         require(neuroGames.all { game -> missions.any { it.id == game.unlock && it.playable } })
-        return Catalog(missions, registry.characters.values.toList(), VisualRegistry.read(open), cases, neuro)
+        val playable = missions.filter { it.playable }.map { it.id }.toSet()
+        val studio = json.decodeFromString<StudioPack>(open("modes/studio.json")).also { it.validate(playable) }
+        val archive = json.decodeFromString<ArchivePack>(open("modes/archive.json")).also { it.validate(playable) }
+        return Catalog(missions, registry.characters.values.toList(), VisualRegistry.read(open), cases, neuro, studio, archive)
     }
 }
