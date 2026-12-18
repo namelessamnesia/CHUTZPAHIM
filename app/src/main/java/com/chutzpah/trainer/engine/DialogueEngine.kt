@@ -47,20 +47,39 @@ data class Outcome(
     val points: Int? = null,
     val memory: Map<String, JsonElement> = emptyMap(),
     val consequence: String? = null,
-)
+    val sceneLine: String? = null,
+    val qualifiedForUnlock: Boolean? = null,
+) {
+    val unlocksNext: Boolean get() = qualifiedForUnlock ?: (ending in setOf("resolved", "partial", "qualified_exit", "review"))
+}
 
 @Serializable
 data class GameProgress(
     val attempts: Map<String, Attempt> = emptyMap(),
     val latestOutcomes: Map<String, Outcome> = emptyMap(),
     val bestPoints: Map<String, Int> = emptyMap(),
+    // Monotonic: a failed replay must not lock a chapter already earned.
+    val completedMissionIds: Set<String> = emptySet(),
 ) {
-    /** The only authored cross-mission connection in this slice: the same yoga chat circle. */
+    val completedIds: Set<String> get() = completedMissionIds + latestOutcomes.values.filter { it.unlocksNext }.map { it.missionId }
+
+    /** Authored links within the same circle (or a subset of the original participants). */
     fun recallFor(missionId: String): List<String> {
-        if (missionId != "GS02") return emptyList()
-        val source = latestOutcomes["GS01"] ?: return emptyList()
-        if ("yoga_schedule" !in source.memory) return emptyList()
-        return listOfNotNull(source.consequence?.let { "Предыдущая встреча (GS01): $it" })
+        val link = recallLinks[missionId] ?: return emptyList()
+        val source = latestOutcomes[link.first] ?: return emptyList()
+        if (link.second !in source.memory) return emptyList()
+        val observed = listOfNotNull(source.sceneLine, source.consequence).distinct().joinToString(" — ")
+        return if (observed.isBlank()) emptyList() else listOf("Предыдущая встреча (${source.missionId}): $observed")
+    }
+
+    companion object {
+        val recallLinks = mapOf(
+            "GS02" to ("GS01" to "yoga_schedule"),
+            "GS09" to ("GS03" to "gym_agreement"),
+            "GS05" to ("GS04" to "art_feedback"),
+            "GS36" to ("GS04" to "art_feedback"),
+            "GS10" to ("GS08" to "media_context"),
+        )
     }
 
     fun record(attempt: Attempt, outcome: Outcome?): GameProgress {
@@ -70,7 +89,8 @@ data class GameProgress(
         } ?: bestPoints
         return copy(attempts = attempts + (attempt.missionId to attempt),
             latestOutcomes = if (outcome != null) latestOutcomes + (attempt.missionId to outcome) else latestOutcomes,
-            bestPoints = best)
+            bestPoints = best,
+            completedMissionIds = completedIds + if (outcome?.unlocksNext == true) setOf(attempt.missionId) else emptySet())
     }
 }
 
@@ -102,7 +122,7 @@ class DialogueEngine(val graph: Scenario) {
                 choice.points, choice.criteria, choice.flags, choice.revealed),
             decisions = count, points = attempt.points + choice.points,
             criteria = totals, flags = attempt.flags + choice.flags, facts = attempt.facts + choice.revealed,
-            observedCriteria = if (choice.decision && choice.kind !in setOf("pause", "exit")) attempt.observedCriteria + node.choices.flatMap { it.criteria.keys } else attempt.observedCriteria,
+            observedCriteria = if (choice.decision && (choice.kind !in setOf("pause", "exit") || choice.criteria.isNotEmpty())) attempt.observedCriteria + node.choices.flatMap { it.criteria.keys } else attempt.observedCriteria,
         )
         return enter(updated, choice.next)
     }
@@ -135,8 +155,13 @@ class DialogueEngine(val graph: Scenario) {
     fun outcome(attempt: Attempt): Outcome? {
         if (!attempt.finished) return null
         val node = node(attempt)
-        return Outcome(graph.id, requireNotNull(node.ending), attempt.points.takeIf { graph.scoring != null },
-            attempt.memory, node.report["consequence"] ?: node.report["debrief"])
+        val ending = requireNotNull(node.ending)
+        val last = attempt.history.lastOrNull { it.choiceId != null }
+        val lastKind = graph.nodes[last?.node]?.choices?.firstOrNull { it.id == last?.choiceId }?.kind
+        val qualified = ending in setOf("resolved", "partial", "review") ||
+            (ending == "qualified_exit" && lastKind == "exit")
+        return Outcome(graph.id, ending, attempt.points.takeIf { graph.scoring != null },
+            attempt.memory, node.report["consequence"] ?: node.report["debrief"], node.line, qualified)
     }
 
     /** A dimension not encountered is unknown, not a zero. */

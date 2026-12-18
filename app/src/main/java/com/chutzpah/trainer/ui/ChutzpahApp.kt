@@ -27,6 +27,9 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Switch
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.darkColorScheme
@@ -54,7 +57,6 @@ import com.chutzpah.trainer.data.Mission
 import com.chutzpah.trainer.data.PlayerProgress
 import com.chutzpah.trainer.data.ProgressStore
 import com.chutzpah.trainer.engine.Scenario
-import com.chutzpah.trainer.engine.ScenarioReader
 import com.chutzpah.trainer.engine.GameProgress
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.catch
@@ -154,7 +156,7 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                         ) { back ->
                             val mission = loaded.mission(back.arguments?.getString("id"))
                             if (mission == null) Text("Миссия не найдена.")
-                            else MissionDetail(mission, progress.bookmarkedMissionId == mission.id, !storageError && game != null,
+                            else MissionDetail(loaded, mission, progress.bookmarkedMissionId == mission.id, !storageError && game != null,
                                 game, play = { nav.navigate("play/${mission.id}") }) {
                                 save { store.bookmarkMission(if (progress.bookmarkedMissionId == mission.id) null else mission.id) }
                             }
@@ -162,9 +164,14 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                         composable("play/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
                             val mission = loaded.mission(back.arguments?.getString("id"))
                             val savedGame = game
-                            if (mission == null || mission.id !in ScenarioReader.playable) Text("Прохождение недоступно.")
+                            if (mission == null || !mission.playable) Text("Прохождение недоступно.")
                             else if (savedGame == null) {
                                 if (storageError) Text("Не удалось загрузить сохранения.") else CircularProgressIndicator()
+                            } else if (!mission.available(savedGame.completedIds) && mission.id !in savedGame.attempts) {
+                                Column(Modifier.padding(16.dp)) {
+                                    Text("Сначала завершите предыдущие тренировки.")
+                                    Button(onClick = { nav.popBackStack() }) { Text("Назад") }
+                                }
                             } else PlayScreen(mission, loaded, savedGame, store, loadScenario, !storageError, progress.visualTheme) { nav.popBackStack() }
                         }
                         composable("characters") { CharacterList(loaded) { nav.navigate("character/${it.id}") } }
@@ -174,14 +181,17 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                             else LazyColumn { item { CharacterGallery(actor, loaded.visuals) } }
                         }
                         composable("profile") {
-                            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                                Heading("Профиль")
-                                Text("Отмеченная миссия")
-                                val selected = loaded.mission(progress.bookmarkedMissionId)
-                                Text(selected?.title ?: "Пока нет")
-                                if (selected != null) Button(onClick = { nav.navigate("mission/${selected.id}") }) { Text("Открыть") }
-                                Text("Завершённые тренировки: ${game?.latestOutcomes?.size ?: 0} из ${ScenarioReader.playable.size}")
-                                game?.bestPoints?.forEach { (id, points) -> Text("${loaded.mission(id)?.title ?: id}: лучший результат $points очков") }
+                            LazyColumn(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                                item {
+                                    Heading("Профиль")
+                                    Text("Отмеченная миссия")
+                                    val selected = loaded.mission(progress.bookmarkedMissionId)
+                                    Text(selected?.title ?: "Пока нет")
+                                    if (selected != null) Button(onClick = { nav.navigate("mission/${selected.id}") }) { Text("Открыть") }
+                                    Text("Пройдено: ${game?.completedIds?.size ?: 0} из ${loaded.playableCount}")
+                                    Text("Доступно: ${loaded.availableCount(game?.completedIds.orEmpty())} · в работе: ${game?.attempts?.values?.count { !it.finished } ?: 0}")
+                                }
+                                game?.bestPoints?.forEach { (id, points) -> item { Text("${loaded.mission(id)?.title ?: id}: лучший результат $points очков") } }
                             }
                         }
                         composable("settings") {
@@ -242,7 +252,7 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
             }
         }
         item {
-            MenuButton("Кампания", "${ScenarioReader.playable.size} доступны · ${catalog.scriptedCount} графов", "assets/02_plush_crystal/plush_home.webp") {
+            MenuButton("Кампания", "${catalog.availableCount(game?.completedIds.orEmpty())} доступны · ${catalog.playableCount} тренировок", "assets/02_plush_crystal/plush_home.webp") {
                 navigate("campaign")
             }
         }
@@ -253,7 +263,7 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
         }
         item { MenuButton("Профиль", "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
         item { MenuButton("Настройки", "Оформление и доступность", "assets/08_charcoal_inset/settings.webp") { navigate("settings") } }
-        item { Text("Версия 0.3.0", style = MaterialTheme.typography.bodySmall) }
+        item { Text("Версия 0.4.0", style = MaterialTheme.typography.bodySmall) }
     }
 }
 
@@ -277,48 +287,109 @@ private fun groupName(group: String): String = when (group) {
     else -> group
 }
 
+private fun categoryName(category: String?): String = when (category) {
+    "main" -> "Основная"
+    "alternate" -> "Альтернативная"
+    "boss" -> "Босс"
+    "bonus" -> "Бонусная"
+    "expansion" -> "Дополнительная"
+    "social" -> "Социальная"
+    "concept" -> "Концепция"
+    else -> "Тренировка"
+}
+
 @Composable
 private fun MissionList(catalog: Catalog, game: GameProgress?, open: (Mission) -> Unit) {
     var search by rememberSaveable { mutableStateOf("") }
-    val filtered = remember(catalog, search) {
-        catalog.missions.filter { it.title.contains(search, true) || it.id.contains(search, true) }
+    var filter by rememberSaveable { mutableStateOf("all") }
+    var chapter by rememberSaveable { mutableStateOf(0) }
+    var categoryOpen by remember { mutableStateOf(false) }
+    var chapterOpen by remember { mutableStateOf(false) }
+    val completed = game?.completedIds.orEmpty()
+    val filters = linkedMapOf("all" to "Все", "available" to "Доступные", "completed" to "Пройденные",
+        "main" to "Основные", "alternate" to "Альтернативные", "boss" to "Боссы",
+        "bonus" to "Бонусные", "expansion" to "Дополнительные", "social" to "Социальные", "concept" to "Концепции")
+    val filtered = remember(catalog, search, filter, chapter, completed) {
+        catalog.missions.filter { mission ->
+            val query = mission.title.contains(search, true) || mission.id.contains(search, true)
+            val matches = when (filter) {
+                "all" -> true
+                "available" -> mission.available(completed)
+                "completed" -> mission.id in completed
+                else -> mission.category == filter
+            }
+            query && matches && (chapter == 0 || mission.chapter == chapter)
+        }
     }
     Column {
         Heading("Кампания")
+        Text("${completed.size} из ${catalog.playableCount} тренировок пройдено",
+            style = MaterialTheme.typography.bodyMedium)
         OutlinedTextField(search, { search = it }, modifier = Modifier.fillMaxWidth(), label = { Text("Найти миссию") }, singleLine = true)
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Box(Modifier.weight(1f)) {
+                OutlinedButton({ categoryOpen = true }, modifier = Modifier.fillMaxWidth()) { Text(filters.getValue(filter)) }
+                DropdownMenu(categoryOpen, { categoryOpen = false }) {
+                    filters.forEach { (key, label) -> DropdownMenuItem(text = { Text(label) }, onClick = { filter = key; categoryOpen = false }) }
+                }
+            }
+            Box(Modifier.weight(1f)) {
+                OutlinedButton({ chapterOpen = true }, modifier = Modifier.fillMaxWidth()) { Text(if (chapter == 0) "Все главы" else "Глава $chapter") }
+                DropdownMenu(chapterOpen, { chapterOpen = false }) {
+                    (0..10).forEach { value -> DropdownMenuItem(text = { Text(if (value == 0) "Все главы" else "Глава $value") },
+                        onClick = { chapter = value; chapterOpen = false }) }
+                }
+            }
+        }
         Spacer(Modifier.height(8.dp))
         if (filtered.isEmpty()) Text("Ничего не найдено")
         LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             items(filtered, key = { it.id }) { mission ->
+                val active = game?.attempts?.get(mission.id)
                 val status = when {
-                    game?.attempts?.get(mission.id)?.finished == true -> "Пройдена"
-                    game?.attempts?.containsKey(mission.id) == true -> "В процессе"
-                    mission.id in ScenarioReader.playable -> "Доступна"
-                    mission.scripted -> "Ожидает подключения"
-                    else -> "Концепция"
+                    !mission.playable -> "Концепция"
+                    active?.finished == false -> "В процессе"
+                    mission.id in completed -> "Пройдена"
+                    active?.finished == true -> "Нужен повтор"
+                    mission.available(completed) -> "Доступна"
+                    else -> "Закрыта"
                 }
-                MenuButton(mission.title, "${mission.id} · ${groupName(mission.group)} · $status") { open(mission) }
+                val chapterText = mission.chapter?.let { "Гл. $it · " }.orEmpty()
+                MenuButton(mission.title, "${mission.id} · $chapterText${categoryName(mission.category)} · $status",
+                    if (mission.playable && !mission.available(completed) && active == null) "assets/08_charcoal_inset/lock.webp" else null) { open(mission) }
             }
         }
     }
 }
 
 @Composable
-private fun MissionDetail(mission: Mission, marked: Boolean, canSave: Boolean, game: GameProgress?, play: () -> Unit, toggleBookmark: () -> Unit) {
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Heading(mission.title)
-        Text("${mission.id} · ${groupName(mission.group)}")
-        if (mission.id in ScenarioReader.playable) {
-            Button(onClick = play, enabled = canSave) {
-                Text(when (game?.attempts?.get(mission.id)?.finished) {
-                    true -> "Разбор / повторить"
-                    false -> "Продолжить"
-                    null -> "Начать"
-                })
+private fun MissionDetail(catalog: Catalog, mission: Mission, marked: Boolean, canSave: Boolean, game: GameProgress?,
+    play: () -> Unit, toggleBookmark: () -> Unit) {
+    val unmet = mission.unmet(game?.completedIds.orEmpty())
+    LazyColumn(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        item {
+            Heading(mission.title)
+            Text("${mission.id} · ${categoryName(mission.category)}${mission.chapter?.let { " · Глава $it" }.orEmpty()}")
+        }
+        if (mission.playable) {
+            if (unmet.isNotEmpty() && game?.attempts?.containsKey(mission.id) != true) {
+                item { Text("Для открытия завершите:", style = MaterialTheme.typography.titleMedium) }
+                unmet.forEach { id -> item { Text("$id — ${catalog.mission(id)?.title ?: id}") } }
+            } else item {
+                Button(onClick = play, enabled = canSave) {
+                    Text(when (game?.attempts?.get(mission.id)?.finished) {
+                        true -> "Разбор / повторить"
+                        false -> "Продолжить"
+                        null -> "Начать"
+                    })
+                }
             }
-        } else Text(if (mission.scripted) "Исходный граф сохранён. Ожидает подключения к движку." else "Концепция. Сценарий ещё не написан.")
-        Button(onClick = toggleBookmark, enabled = canSave) {
-            Text(if (marked) "Убрать закладку" else "Сохранить миссию")
+            game?.bestPoints?.get(mission.id)?.let { points -> item { Text("Лучший результат: $points очков") } }
+        } else item { Text("Концепция. Готового сценария пока нет.") }
+        item {
+            Button(onClick = toggleBookmark, enabled = canSave) {
+                Text(if (marked) "Убрать закладку" else "Сохранить миссию")
+            }
         }
     }
 }

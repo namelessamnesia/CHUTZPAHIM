@@ -5,6 +5,10 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.jsonPrimitive
 
 /** Runtime representation shared by both authored graph formats. */
 data class Scenario(
@@ -21,6 +25,7 @@ data class Scenario(
     val shuffleChoices: Boolean = true,
     val maxDecisions: Int = 32,
     val layout: String? = null,
+    val timer: JsonElement? = null,
 )
 
 data class SceneNode(
@@ -39,6 +44,10 @@ data class SceneNode(
     val observation: String? = null,
     val ending: String? = null,
     val report: Map<String, String> = emptyMap(),
+    val reportFacts: Set<String> = emptySet(),
+    val phase: Int? = null,
+    val phaseTotal: Int? = null,
+    val interaction: String? = null,
 )
 
 @Serializable
@@ -68,8 +77,8 @@ data class Scoring(
 )
 
 @Serializable private data class Fact(val id: String, val text: String)
-@Serializable private data class Direction(val shot: String? = null, val background: String? = null)
-@Serializable private data class LegacyScene(val background: String? = null)
+@Serializable private data class Direction(val shot: String? = null, val background: String? = null, val interaction: String? = null)
+@Serializable private data class LegacyScene(val background: String? = null, val layout: String? = null)
 @Serializable private data class LegacyNode(
     val character: String,
     val emotion: String,
@@ -80,7 +89,9 @@ data class Scoring(
     val evidence: Set<String> = emptySet(),
     @SerialName("auto_next_by_score") val scoreRoutes: List<ScoreRoute> = emptyList(),
     val ending: String? = null,
-    val report: Map<String, String> = emptyMap(),
+    val report: JsonObject = JsonObject(emptyMap()),
+    val phase: Int? = null,
+    @SerialName("phase_total") val phaseTotal: Int? = null,
 )
 @Serializable private data class LegacyGraph(
     @SerialName("schema_version") val schemaVersion: Int,
@@ -97,6 +108,7 @@ data class Scoring(
     val scoring: Scoring,
     @SerialName("shuffle_choices") val shuffle: Boolean = true,
     @SerialName("max_decisions") val maxDecisions: Int = 32,
+    val timer: JsonElement? = null,
 )
 
 @Serializable private data class GroupBeat(
@@ -134,12 +146,9 @@ data class Scoring(
 
 object ScenarioReader {
     private val json = Json { ignoreUnknownKeys = true }
-    /** The stage-02 vertical slice, not a claim that the remaining graphs are playable. */
-    val playable = setOf("M01", "GS01", "GS02", "GS35", "GS37")
-
     fun read(mission: Mission, open: (String) -> String): Scenario {
         val path = requireNotNull(mission.graphPath)
-        require(path.startsWith("content/"))
+        require(mission.playable && path.startsWith("content/") && ".." !in path.split('/'))
         val source = open(path.removePrefix("content/"))
         val scenario = when (mission.graphSchema) {
             "legacy_1" -> legacy(source)
@@ -162,12 +171,18 @@ object ScenarioReader {
                     updates = mapOf(node.character to ActorPatch(emotion = node.emotion)),
                     shot = node.direction.shot, background = node.direction.background ?: graph.scene.background,
                     choices = node.choices, scoreRoutes = node.scoreRoutes,
-                    evidence = node.evidence, ending = node.ending, report = node.report,
+                    evidence = node.evidence, ending = node.ending,
+                    report = node.report.mapNotNull { (key, value) ->
+                        (value as? JsonPrimitive)?.takeIf { it.isString }?.let { key to it.content }
+                    }.toMap(),
+                    reportFacts = (node.report["phase_facts"] as? JsonArray).orEmpty().map { it.jsonPrimitive.content }.toSet(),
+                    phase = node.phase, phaseTotal = node.phaseTotal, interaction = node.direction.interaction,
                 )
             },
             facts = (graph.visible + graph.hidden).associate { it.id to it.text },
             visibleFacts = graph.visible.map { it.id }.toSet(),
             scoring = graph.scoring, shuffleChoices = graph.shuffle, maxDecisions = graph.maxDecisions,
+            layout = graph.scene.layout?.takeUnless { it == "dialogue" }, timer = graph.timer,
         )
     }
 
@@ -217,6 +232,9 @@ object ScenarioReader {
             require(node.speaker == null || node.speaker in graph.cast)
             require(node.updates.keys.all { it in graph.cast })
             require(node.evidence.all { it in graph.facts })
+            require(node.reportFacts.all { it in graph.facts })
+            require(node.phase == null || node.phaseTotal != null && node.phase in 1..node.phaseTotal)
+            require(node.choices.all { it.points >= 0 && it.criteria.values.all { v -> v >= 0 } })
             require(node.choices.map { it.id }.distinct().size == node.choices.size)
             require(node.choices.all { choice -> choice.revealed.all { it in graph.facts } })
             val edges = node.choices.map { it.next } + listOfNotNull(node.next) + node.scoreRoutes.map { it.next }
