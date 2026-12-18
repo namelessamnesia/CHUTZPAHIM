@@ -48,6 +48,9 @@ import com.chutzpah.trainer.data.Catalog
 import com.chutzpah.trainer.data.Mission
 import com.chutzpah.trainer.data.PlayerProgress
 import com.chutzpah.trainer.data.ProgressStore
+import com.chutzpah.trainer.engine.Scenario
+import com.chutzpah.trainer.engine.ScenarioReader
+import com.chutzpah.trainer.engine.GameProgress
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.launch
@@ -62,7 +65,7 @@ private val TerminalColors = darkColorScheme(
 )
 
 @Composable
-fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog) {
+fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadScenario: suspend (Mission) -> Scenario) {
     MaterialTheme(colorScheme = TerminalColors) {
         var catalog by remember { mutableStateOf<Catalog?>(null) }
         var loadError by remember { mutableStateOf(false) }
@@ -78,6 +81,13 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog) {
             }
         }
         val progress by progressFlow.collectAsStateWithLifecycle(initialValue = PlayerProgress())
+        val gameFlow = remember(store) {
+            store.game.catch { error ->
+                if (error is CancellationException) throw error
+                storageError = true
+            }
+        }
+        val game by gameFlow.collectAsStateWithLifecycle(initialValue = null)
         LaunchedEffect(reload) {
             loadError = false
             try { catalog = loadCatalog() }
@@ -128,19 +138,28 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog) {
                         popExitTransition = { ExitTransition.None },
                     ) {
                         composable("home") {
-                            Home(loaded, progress, navigate = { nav.navigate(it) })
+                            Home(loaded, progress, game, navigate = { nav.navigate(it) })
                         }
                         composable("campaign") {
-                            MissionList(loaded) { nav.navigate("mission/${it.id}") }
+                            MissionList(loaded, game) { nav.navigate("mission/${it.id}") }
                         }
                         composable(
                             "mission/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })
                         ) { back ->
                             val mission = loaded.mission(back.arguments?.getString("id"))
                             if (mission == null) Text("Миссия не найдена.")
-                            else MissionDetail(mission, progress.bookmarkedMissionId == mission.id, !storageError) {
+                            else MissionDetail(mission, progress.bookmarkedMissionId == mission.id, !storageError && game != null,
+                                game, play = { nav.navigate("play/${mission.id}") }) {
                                 save { store.bookmarkMission(if (progress.bookmarkedMissionId == mission.id) null else mission.id) }
                             }
+                        }
+                        composable("play/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
+                            val mission = loaded.mission(back.arguments?.getString("id"))
+                            val savedGame = game
+                            if (mission == null || mission.id !in ScenarioReader.playable) Text("Прохождение недоступно.")
+                            else if (savedGame == null) {
+                                if (storageError) Text("Не удалось загрузить сохранения.") else CircularProgressIndicator()
+                            } else PlayScreen(mission, loaded, savedGame, store, loadScenario, !storageError) { nav.popBackStack() }
                         }
                         composable("characters") { CharacterList(loaded) }
                         composable("profile") {
@@ -150,7 +169,8 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog) {
                                 val selected = loaded.mission(progress.bookmarkedMissionId)
                                 Text(selected?.title ?: "Пока нет")
                                 if (selected != null) Button(onClick = { nav.navigate("mission/${selected.id}") }) { Text("Открыть") }
-                                Text("Результаты тренировок появятся после подключения движка диалогов.")
+                                Text("Завершённые тренировки: ${game?.latestOutcomes?.size ?: 0} из ${ScenarioReader.playable.size}")
+                                game?.bestPoints?.forEach { (id, points) -> Text("${loaded.mission(id)?.title ?: id}: лучший результат $points очков") }
                             }
                         }
                         composable("settings") {
@@ -162,7 +182,7 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog) {
                                         save { store.setReduceMotion(value) }
                                     })
                                 }
-                                Text("Предпочтение сохранено локально; на этапе 01 анимации отключены.")
+                                Text("Предпочтение сохранено локально; пока анимации отключены.")
                                 Text("Приложение не требует подключения к интернету.")
                             }
                         }
@@ -179,18 +199,24 @@ private fun Heading(text: String) {
 }
 
 @Composable
-private fun Home(catalog: Catalog, progress: PlayerProgress, navigate: (String) -> Unit) {
+private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?, navigate: (String) -> Unit) {
     LazyColumn(verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item { Heading("The Terminal") }
         item { Text("Тренажёр общения и мышления") }
+        val active = game?.attempts?.values?.lastOrNull { !it.finished }
+        if (active != null) item {
+            Button(onClick = { navigate("play/${active.missionId}") }, modifier = Modifier.fillMaxWidth()) {
+                Text("Продолжить диалог: ${catalog.mission(active.missionId)?.title ?: active.missionId}")
+            }
+        }
         val saved = catalog.mission(progress.bookmarkedMissionId)
         if (saved != null) item {
             Button(onClick = { navigate("mission/${saved.id}") }, modifier = Modifier.fillMaxWidth()) {
-                Text("Продолжить: ${saved.title}")
+                Text("Закладка: ${saved.title}")
             }
         }
         item {
-            MenuButton("Кампания", "${catalog.scriptedCount} графов · ${catalog.missions.size} записей") {
+            MenuButton("Кампания", "${ScenarioReader.playable.size} доступны · ${catalog.scriptedCount} графов") {
                 navigate("campaign")
             }
         }
@@ -202,7 +228,7 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, navigate: (String) 
         item { MenuButton("Профиль", "Локальные сохранения") { navigate("profile") } }
         item { MenuButton("Настройки", "Доступность") { navigate("settings") } }
         item { Text("Arena, NeuroLab, Archive и другие режимы будут подключены по этапам.", color = MaterialTheme.colorScheme.secondary) }
-        item { Text("Техническая версия 0.1.0 · диалоги ещё не запущены", style = MaterialTheme.typography.bodySmall) }
+        item { Text("Версия 0.2.0 · первый игровой срез", style = MaterialTheme.typography.bodySmall) }
     }
 }
 
@@ -224,7 +250,7 @@ private fun groupName(group: String): String = when (group) {
 }
 
 @Composable
-private fun MissionList(catalog: Catalog, open: (Mission) -> Unit) {
+private fun MissionList(catalog: Catalog, game: GameProgress?, open: (Mission) -> Unit) {
     var search by rememberSaveable { mutableStateOf("") }
     val filtered = remember(catalog, search) {
         catalog.missions.filter { it.title.contains(search, true) || it.id.contains(search, true) }
@@ -236,7 +262,13 @@ private fun MissionList(catalog: Catalog, open: (Mission) -> Unit) {
         if (filtered.isEmpty()) Text("Ничего не найдено")
         LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             items(filtered, key = { it.id }) { mission ->
-                val status = if (mission.scripted) "Граф подготовлен" else "Концепция"
+                val status = when {
+                    game?.attempts?.get(mission.id)?.finished == true -> "Пройдена"
+                    game?.attempts?.containsKey(mission.id) == true -> "В процессе"
+                    mission.id in ScenarioReader.playable -> "Доступна"
+                    mission.scripted -> "Ожидает подключения"
+                    else -> "Концепция"
+                }
                 MenuButton(mission.title, "${mission.id} · ${groupName(mission.group)} · $status") { open(mission) }
             }
         }
@@ -244,11 +276,19 @@ private fun MissionList(catalog: Catalog, open: (Mission) -> Unit) {
 }
 
 @Composable
-private fun MissionDetail(mission: Mission, marked: Boolean, canSave: Boolean, toggleBookmark: () -> Unit) {
+private fun MissionDetail(mission: Mission, marked: Boolean, canSave: Boolean, game: GameProgress?, play: () -> Unit, toggleBookmark: () -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Heading(mission.title)
         Text("${mission.id} · ${groupName(mission.group)}")
-        Text(if (mission.scripted) "Исходный диалог сохранён. Прохождение будет доступно после этапа 02." else "Концепция. Сценарий ещё не написан.")
+        if (mission.id in ScenarioReader.playable) {
+            Button(onClick = play, enabled = canSave) {
+                Text(when (game?.attempts?.get(mission.id)?.finished) {
+                    true -> "Разбор / повторить"
+                    false -> "Продолжить"
+                    null -> "Начать"
+                })
+            }
+        } else Text(if (mission.scripted) "Исходный граф сохранён. Ожидает подключения к движку." else "Концепция. Сценарий ещё не написан.")
         Button(onClick = toggleBookmark, enabled = canSave) {
             Text(if (marked) "Убрать закладку" else "Сохранить миссию")
         }

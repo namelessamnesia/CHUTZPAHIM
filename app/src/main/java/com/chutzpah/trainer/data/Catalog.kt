@@ -25,7 +25,20 @@ data class CharacterEntry(
     val name: String,
     val group: String,
     @SerialName("exact_frames") val exactFrames: Map<String, FrameEntry> = emptyMap(),
+    val fallback: Map<String, FallbackFrame> = emptyMap(),
+    val pose: String? = null,
 )
+
+@Serializable
+data class FallbackFrame(val path: String, @SerialName("actual_emotion") val actualEmotion: String)
+
+data class ResolvedFrame(val path: String, val requestedEmotion: String, val actualEmotion: String)
+
+fun CharacterEntry.resolveFrame(emotion: String): ResolvedFrame? {
+    exactFrames[emotion]?.let { return ResolvedFrame(it.path, emotion, emotion) }
+    fallback[emotion]?.let { return ResolvedFrame(it.path, emotion, it.actualEmotion) }
+    return exactFrames["neutral"]?.let { ResolvedFrame(it.path, emotion, "neutral") }
+}
 
 @Serializable
 data class FrameEntry(val path: String)

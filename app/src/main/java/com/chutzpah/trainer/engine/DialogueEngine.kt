@@ -1,0 +1,155 @@
+package com.chutzpah.trainer.engine
+
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonElement
+import kotlin.random.Random
+
+@Serializable
+data class ActorState(val emotion: String = "neutral", val gaze: String? = null, val pose: String? = null) {
+    fun apply(patch: ActorPatch) = ActorState(patch.emotion ?: emotion, patch.gaze ?: gaze, patch.pose ?: pose)
+}
+
+@Serializable
+data class Transcript(
+    val node: String,
+    val speaker: String?,
+    val line: String,
+    val choiceId: String? = null,
+    val points: Int = 0,
+    val criteria: Map<String, Int> = emptyMap(),
+    val flags: Set<String> = emptySet(),
+    val revealed: Set<String> = emptySet(),
+)
+
+@Serializable
+data class Attempt(
+    val missionId: String,
+    val nodeId: String,
+    val seed: Int,
+    val actors: Map<String, ActorState>,
+    val order: Map<String, List<String>> = emptyMap(),
+    val history: List<Transcript> = emptyList(),
+    val facts: Set<String> = emptySet(),
+    val flags: Set<String> = emptySet(),
+    val points: Int = 0,
+    val criteria: Map<String, Int> = emptyMap(),
+    val observedCriteria: Set<String> = emptySet(),
+    val decisions: Int = 0,
+    val memory: Map<String, JsonElement> = emptyMap(),
+    val recalled: List<String> = emptyList(),
+    val finished: Boolean = false,
+)
+
+@Serializable
+data class Outcome(
+    val missionId: String,
+    val ending: String,
+    val points: Int? = null,
+    val memory: Map<String, JsonElement> = emptyMap(),
+    val consequence: String? = null,
+)
+
+@Serializable
+data class GameProgress(
+    val attempts: Map<String, Attempt> = emptyMap(),
+    val latestOutcomes: Map<String, Outcome> = emptyMap(),
+    val bestPoints: Map<String, Int> = emptyMap(),
+) {
+    /** The only authored cross-mission connection in this slice: the same yoga chat circle. */
+    fun recallFor(missionId: String): List<String> {
+        if (missionId != "GS02") return emptyList()
+        val source = latestOutcomes["GS01"] ?: return emptyList()
+        if ("yoga_schedule" !in source.memory) return emptyList()
+        return listOfNotNull(source.consequence?.let { "Предыдущая встреча (GS01): $it" })
+    }
+
+    fun record(attempt: Attempt, outcome: Outcome?): GameProgress {
+        require(outcome == null || outcome.missionId == attempt.missionId && attempt.finished)
+        val best = outcome?.points?.let { points ->
+            bestPoints + (attempt.missionId to maxOf(points, bestPoints[attempt.missionId] ?: points))
+        } ?: bestPoints
+        return copy(attempts = attempts + (attempt.missionId to attempt),
+            latestOutcomes = if (outcome != null) latestOutcomes + (attempt.missionId to outcome) else latestOutcomes,
+            bestPoints = best)
+    }
+}
+
+class DialogueEngine(val graph: Scenario) {
+    fun start(seed: Int = Random.nextInt(), recalled: List<String> = emptyList()): Attempt =
+        enter(Attempt(graph.id, graph.entry, seed, graph.cast.associateWith { ActorState() },
+            facts = graph.visibleFacts, recalled = recalled), graph.entry)
+
+    fun node(attempt: Attempt): SceneNode {
+        require(attempt.missionId == graph.id)
+        return graph.nodes.getValue(attempt.nodeId)
+    }
+
+    fun choices(attempt: Attempt): List<Choice> {
+        val node = node(attempt)
+        return attempt.order[attempt.nodeId].orEmpty().map { id -> node.choices.single { it.id == id } }
+    }
+
+    fun choose(attempt: Attempt, choiceId: String): Attempt {
+        require(!attempt.finished)
+        val node = node(attempt)
+        val choice = node.choices.single { it.id == choiceId }
+        val count = attempt.decisions + if (choice.decision) 1 else 0
+        require(count <= graph.maxDecisions) { "Decision limit exceeded" }
+        val totals = attempt.criteria.toMutableMap()
+        choice.criteria.forEach { (key, value) -> totals[key] = (totals[key] ?: 0) + value }
+        val updated = attempt.copy(
+            history = attempt.history + Transcript(attempt.nodeId, null, choice.text, choice.id,
+                choice.points, choice.criteria, choice.flags, choice.revealed),
+            decisions = count, points = attempt.points + choice.points,
+            criteria = totals, flags = attempt.flags + choice.flags, facts = attempt.facts + choice.revealed,
+            observedCriteria = if (choice.decision && choice.kind !in setOf("pause", "exit")) attempt.observedCriteria + node.choices.flatMap { it.criteria.keys } else attempt.observedCriteria,
+        )
+        return enter(updated, choice.next)
+    }
+
+    fun advance(attempt: Attempt): Attempt {
+        require(!attempt.finished)
+        return enter(attempt, requireNotNull(node(attempt).next))
+    }
+
+    private fun enter(attempt: Attempt, id: String): Attempt {
+        require(attempt.history.size < 512) { "Transition limit exceeded" }
+        val node = graph.nodes.getValue(id)
+        if (node.scoreRoutes.isNotEmpty()) {
+            val ratio = attempt.points.toDouble() / requireNotNull(graph.scoring).maxPoints
+            return enter(attempt, node.scoreRoutes.first { ratio >= it.minRatio }.next)
+        }
+        val actors = attempt.actors.toMutableMap()
+        node.updates.forEach { (key, value) -> actors[key] = actors.getValue(key).apply(value) }
+        val ids = node.choices.map { it.id }
+        val ordered = attempt.order[id] ?: if (graph.shuffleChoices) ids.shuffled(Random(attempt.seed xor id.hashCode())) else ids
+        val lines = listOfNotNull(
+            node.line.takeIf { it.isNotBlank() }?.let { Transcript(id, node.speaker, it) },
+            node.observation?.let { Transcript(id, null, it) },
+        )
+        return attempt.copy(nodeId = id, actors = actors, order = attempt.order + (id to ordered),
+            history = attempt.history + lines, facts = attempt.facts + node.evidence,
+            memory = attempt.memory + node.memory, finished = node.ending != null)
+    }
+
+    fun outcome(attempt: Attempt): Outcome? {
+        if (!attempt.finished) return null
+        val node = node(attempt)
+        return Outcome(graph.id, requireNotNull(node.ending), attempt.points.takeIf { graph.scoring != null },
+            attempt.memory, node.report["consequence"] ?: node.report["debrief"])
+    }
+
+    /** A dimension not encountered is unknown, not a zero. */
+    fun criterionPercent(attempt: Attempt, criterion: String): Int? {
+        if (criterion !in attempt.observedCriteria) return null
+        val max = graph.scoring?.criterionMax?.get(criterion)?.takeIf { it > 0 } ?: return null
+        return ((attempt.criteria[criterion] ?: 0) * 100 / max).coerceIn(0, 100)
+    }
+
+    fun weightedPercent(attempt: Attempt): Int? {
+        val weights = graph.scoring?.weights ?: return null
+        val known = weights.mapNotNull { (key, weight) -> criterionPercent(attempt, key)?.let { it to weight } }
+        val denominator = known.sumOf { it.second }
+        return if (denominator == 0) null else known.sumOf { (score, weight) -> score * weight } / denominator
+    }
+}

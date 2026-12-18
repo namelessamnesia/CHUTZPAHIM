@@ -8,6 +8,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.datastore.preferences.preferencesDataStore
 import com.chutzpah.trainer.data.CatalogReader
 import com.chutzpah.trainer.data.ProgressStore
+import com.chutzpah.trainer.engine.ScenarioReader
 import com.chutzpah.trainer.ui.ChutzpahApp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -24,6 +25,10 @@ class MainActivity : ComponentActivity() {
             ChutzpahApp(progress, loadCatalog = {
                 withContext(Dispatchers.IO) {
                     CatalogReader.read { path -> assets.open(path).bufferedReader().use { it.readText() } }
+                }
+            }, loadScenario = { mission ->
+                withContext(Dispatchers.IO) {
+                    ScenarioReader.read(mission) { path -> assets.open(path).bufferedReader().use { it.readText() } }
                 }
             })
         }
