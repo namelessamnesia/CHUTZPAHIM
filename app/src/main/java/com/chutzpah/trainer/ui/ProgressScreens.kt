@@ -60,6 +60,8 @@ fun ProfileScreen(catalog: Catalog, game: GameProgress, settings: PlayerProgress
             Text("ARENA: ${game.arenaStats.completedSeries} серий")
             Text("UNMASK: ${catalog.modeCases.count { it.mode == UNMASK && it.id in game.modeStats }} дел")
             Text("THE OTHER SIDE: ${catalog.modeCases.count { it.mode == OTHER_SIDE && it.id in game.modeStats }} заданий")
+            Text("NEUROLAB: ${game.neuroStats.keys.map { it.substringBefore('/') }.distinct().size}/12 упражнений · ${game.neuroStats.values.sumOf { it.completed }} подходов")
+            TextButton({ navigate("neuro") }) { Text("Открыть NeuroLab") }
             TextButton({ navigate("modes") }) { Text("Открыть режимы") }
         }
         item {

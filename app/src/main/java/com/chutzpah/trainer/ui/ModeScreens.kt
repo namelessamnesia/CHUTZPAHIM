@@ -33,6 +33,8 @@ fun ModesScreen(catalog: Catalog, game: GameProgress, navigate: (String) -> Unit
             ModeTile("THE OTHER SIDE", "Смена позиции · " + cases.count { it.available(game.completedIds) } + "/" + cases.size + " доступно",
                 "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("practice/$OTHER_SIDE") }
         }
+        item { ModeTile("NEUROLAB", "${neuroGames.count { it.available(game.completedIds) }}/12 упражнений доступно",
+            "assets/09_frosted_neon_rgb/brain.webp") { navigate("neuro") } }
     }
 }
 

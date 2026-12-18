@@ -53,7 +53,7 @@ val syncFonts by tasks.registering(Sync::class) {
 val syncCatalogs by tasks.registering(Sync::class) {
     from(rootProject.file("content")) {
         include("full_mission_index.json", "full_character_registry.json", "full_pack_summary.json",
-            "dialogue_index.json", "modes/practice_cases.json", "ui/ui_theme_registry.json",
+            "dialogue_index.json", "modes/practice_cases.json", "modes/neuro_cases.json", "ui/ui_theme_registry.json",
             "social/03_locations.json", "social/11_ui_asset_bindings.json")
         include(graphPaths.map { it.removePrefix("content/") })
     }
@@ -68,8 +68,8 @@ android {
         applicationId = "com.chutzpah.trainer"
         minSdk = 26
         targetSdk = 35
-        versionCode = 6
-        versionName = "0.5.1"
+        versionCode = 7
+        versionName = "0.5.2"
     }
     buildFeatures { compose = true }
     compileOptions {
