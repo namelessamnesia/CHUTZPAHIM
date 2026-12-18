@@ -72,6 +72,53 @@ class ProgressStore(private val store: DataStore<Preferences>, private val now: 
         }
     }
 
+    suspend fun startArena(catalog: Catalog, filter: ArenaFilter, length: Int, expected: ArenaSession?,
+        seed: Int = kotlin.random.Random.nextInt(), token: String = java.util.UUID.randomUUID().toString()) {
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(current.arena == expected)
+            val session = ArenaSession.create(catalog.arenaPool(current.completedIds, filter), length, seed, token)
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(arena = session))
+        }
+    }
+
+    suspend fun saveArenaAttempt(token: String, engine: DialogueEngine, expected: Attempt?, next: Attempt) {
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            val arena = requireNotNull(current.arena)
+            check(arena.token == token)
+            val updated = arena.record(engine, expected, next)
+            val stats = if (updated.finished) current.arenaStats.record(updated) else current.arenaStats
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(arena = updated, arenaStats = stats))
+        }
+    }
+
+    suspend fun startMode(case: ModeCase, side: String?, expected: ModeRun?, seed: Int = kotlin.random.Random.nextInt()) {
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(case.available(current.completedIds) && current.modeRuns[case.id] == expected)
+            check(expected == null || expected.finished(case))
+            val run = ModeRun(case.id, seed, side)
+            run.validate(case)
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(),
+                current.copy(modeRuns = current.modeRuns + (case.id to run)))
+        }
+    }
+
+    // null option requests the next source clue; otherwise commits a single answer.
+    suspend fun updateMode(case: ModeCase, expected: ModeRun, optionId: String?) {
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(case.available(current.completedIds) && current.modeRuns[case.id] == expected && !expected.finished(case))
+            val next = if (optionId == null) expected.reveal(case) else expected.answer(case, optionId)
+            next.validate(case)
+            val stats = if (next.finished(case)) current.modeStats +
+                (case.id to (current.modeStats[case.id] ?: ModeStats()).record(case, next)) else current.modeStats
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(),
+                current.copy(modeRuns = current.modeRuns + (case.id to next), modeStats = stats))
+        }
+    }
+
     suspend fun toggleFavorite(id: String) {
         store.edit { preferences ->
             val current = gameFrom(preferences)

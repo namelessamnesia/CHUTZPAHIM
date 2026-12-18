@@ -122,7 +122,7 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
         val nav = rememberNavController()
         val entry by nav.currentBackStackEntryAsState()
         val home = entry?.destination?.route == "home" || entry == null
-        val playing = entry?.destination?.route == "play/{id}"
+        val playing = entry?.destination?.route in setOf("play/{id}", "arenaPlay/{id}")
 
         ProvideVisuals(progress.reduceMotion) {
         Scaffold(
@@ -185,6 +185,39 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                                     Button(onClick = { nav.popBackStack() }) { Text("Назад") }
                                 }
                             } else PlayScreen(mission, loaded, savedGame, store, loadScenario, !storageError, progress.visualTheme) { nav.popBackStack() }
+                        }
+                        composable("modes") {
+                            game?.let { ModesScreen(loaded, it) { route -> nav.navigate(route) } }
+                                ?: Text("Загрузка прогресса…")
+                        }
+                        composable("arena") {
+                            game?.let { ArenaScreen(loaded, it, store, !storageError) { id -> nav.navigate("arenaPlay/$id") } }
+                                ?: Text("Загрузка прогресса…")
+                        }
+                        composable("arenaPlay/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
+                            val mission = loaded.mission(back.arguments?.getString("id"))
+                            val saved = game
+                            val arena = saved?.arena
+                            if (mission == null || saved == null || arena == null || mission.id !in arena.missionIds ||
+                                (arena.currentId != mission.id && arena.attempts[mission.id]?.finished != true)) {
+                                Column(Modifier.padding(16.dp)) {
+                                    Text("Раунд недоступен.")
+                                    Button({ nav.popBackStack() }) { Text("К серии") }
+                                }
+                            } else PlayScreen(mission, loaded, saved, store, loadScenario, !storageError,
+                                progress.visualTheme, arenaToken = arena.token) { nav.popBackStack() }
+                        }
+                        composable("practice/{mode}", arguments = listOf(navArgument("mode") { type = NavType.StringType })) { back ->
+                            game?.let { saved ->
+                                ModeCaseList(loaded, saved, back.arguments?.getString("mode").orEmpty(),
+                                    open = { nav.navigate("modeCase/$it") }, openMission = { nav.navigate("mission/$it") })
+                            }
+                        }
+                        composable("modeCase/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
+                            val saved = game
+                            val case = loaded.modeCases.firstOrNull { it.id == back.arguments?.getString("id") }
+                            if (case == null || saved == null || !case.available(saved.completedIds)) Text("Тренировка ещё недоступна.")
+                            else ModeCaseScreen(case, loaded, saved, store, loadScenario, !storageError)
                         }
                         composable("characters") { CharacterList(loaded) { nav.navigate("character/${it.id}") } }
                         composable("character/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
@@ -274,10 +307,11 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
                 navigate("characters")
             }
         }
+        item { MenuButton("Режимы", "Arena · Unmask · The Other Side", "assets/09_frosted_neon_rgb/brain.webp") { navigate("modes") } }
         item { MenuButton("Повторение", "Тренировки и рекомендации", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("review") } }
         item { MenuButton("Профиль", game?.let { "Уровень ${TrainingProfile(it, catalog).level} · ${TrainingProfile(it, catalog).xp} XP" } ?: "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
         item { MenuButton("Настройки", "Оформление и доступность", "assets/08_charcoal_inset/settings.webp") { navigate("settings") } }
-        item { Text("Версия 0.5.0", style = MaterialTheme.typography.bodySmall) }
+        item { Text("Версия 0.5.1", style = MaterialTheme.typography.bodySmall) }
     }
 }
 

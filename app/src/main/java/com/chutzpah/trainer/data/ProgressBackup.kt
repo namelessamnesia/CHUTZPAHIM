@@ -51,7 +51,7 @@ object ProgressBackupCodec {
             require(id in playable)
             return engines[id] ?: DialogueEngine(loadScenario(playable.getValue(id))).also { engines[id] = it }
         }
-        for ((id, attempt) in game.attempts) {
+        suspend fun validateAttempt(id: String, attempt: Attempt) {
             val e = engine(id)
             require(attempt.missionId == id && attempt.nodeId in e.graph.nodes)
             require(attempt.history.size <= 512 && attempt.recalled.size <= 16)
@@ -70,6 +70,47 @@ object ProgressBackupCodec {
                 }
             }
             require(rebuilt == attempt && cursor == choices.size) { "Invalid saved route" }
+        }
+        for ((id, attempt) in game.attempts) validateAttempt(id, attempt)
+        val arena = game.arena
+        require(game.arenaStats.completedSeries in 0..1_000_000 &&
+            (game.arenaStats.bestFullAverage == null || game.arenaStats.bestFullAverage in 0..100))
+        if (arena != null) {
+            require(arena.token.isNotBlank() && arena.token.length <= 80)
+            require(arena.missionIds.size in setOf(1, 3, 5) && arena.missionIds.distinct().size == arena.missionIds.size)
+            val allowed = catalog.arenaPool(game.completedIds).map { it.id }.toSet()
+            require(arena.missionIds.all { it in allowed })
+            require(arena.attempts.keys.all { it in arena.missionIds })
+            require(arena.scores.keys == arena.attempts.filterValues { it.finished }.keys)
+            var previousFinished = true
+            for (id in arena.missionIds) {
+                val attempt = arena.attempts[id]
+                if (attempt != null) {
+                    require(previousFinished && attempt.recalled.isEmpty())
+                    validateAttempt(id, attempt)
+                    val e = engine(id)
+                    require(e.graph.scoring != null)
+                    if (attempt.finished) require(arena.scores[id] == e.weightedPercent(attempt))
+                }
+                previousFinished = attempt?.finished == true
+            }
+            if (arena.finished) require(game.arenaStats.completedSeries > 0)
+        }
+        val cases = catalog.modeCases.associateBy { it.id }
+        for ((id, run) in game.modeRuns) {
+            val case = requireNotNull(cases[id])
+            require(case.available(game.completedIds))
+            run.validate(case)
+            val e = engine(case.sourceMissionId)
+            require(case.clueIds.all { it in e.graph.facts })
+            if (run.finished(case)) {
+                val stats = requireNotNull(game.modeStats[id])
+                require((stats.bestPercent ?: -1) >= run.percent(case))
+            }
+        }
+        for ((id, stats) in game.modeStats) {
+            require(id in game.modeRuns && stats.completed in 1..1_000_000 &&
+                stats.bestPercent != null && stats.bestPercent in 0..100)
         }
         for ((id, outcome) in game.latestOutcomes) {
             require(outcome.missionId == id && engine(id).graph.nodes.values.any { it.ending == outcome.ending })

@@ -48,7 +48,7 @@ private val reportNames = mapOf(
 @Composable
 fun PlayScreen(
     mission: Mission, catalog: Catalog, game: GameProgress, store: ProgressStore,
-    loadScenario: suspend (Mission) -> Scenario, canSave: Boolean, themeOverride: String, exit: () -> Unit,
+    loadScenario: suspend (Mission) -> Scenario, canSave: Boolean, themeOverride: String, arenaToken: String? = null, exit: () -> Unit,
 ) {
     var engine by remember(mission.id) { mutableStateOf<DialogueEngine?>(null) }
     var error by remember(mission.id) { mutableStateOf<String?>(null) }
@@ -57,7 +57,10 @@ fun PlayScreen(
     var pending by remember(mission.id) { mutableStateOf<Attempt?>(null) }
     var showJournal by remember(mission.id) { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
-    val attempt = game.attempts[mission.id]
+    val arenaMode = arenaToken != null
+    val attempt = if (arenaMode) game.arena?.takeIf { it.token == arenaToken }?.attempts?.get(mission.id)
+        else game.attempts[mission.id]
+    val recall = if (arenaMode) emptyList() else game.recallFor(mission.id)
     val list = rememberLazyListState()
 
     LaunchedEffect(mission.id, revision) {
@@ -79,7 +82,8 @@ fun PlayScreen(
             try {
                 val next = change()
                 pending = next
-                store.saveAttempt(loaded, attempt, next)
+                if (arenaToken != null) store.saveArenaAttempt(arenaToken, loaded, attempt, next)
+                else store.saveAttempt(loaded, attempt, next)
                 error = null
             } catch (e: CancellationException) { throw e }
             catch (_: Exception) {
@@ -133,12 +137,13 @@ fun PlayScreen(
                     showJournal = !showJournal
                 }
             }
+            if (arenaMode) Text("ARENA · Раунд ${(game.arena?.missionIds?.indexOf(mission.id) ?: 0) + 1}/${game.arena?.missionIds?.size ?: 1}")
             Text(graph.title, style = MaterialTheme.typography.headlineMedium)
             error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
         }
         if (!valid) {
             item { Text("Сохранённая позиция не соответствует текущей версии сценария.") }
-            item { Button({ apply { loaded.start(recalled = game.recallFor(mission.id)) } }, enabled = enabled) { Text("Начать заново") } }
+            item { Button({ apply { loaded.start(recalled = recall) } }, enabled = enabled) { Text("Начать заново") } }
         } else if (attempt == null) {
             item {
                 Text(graph.context)
@@ -147,8 +152,8 @@ fun PlayScreen(
             }
             if (isConversation) item { ConversationScene(graph, null, null, catalog, theme) }
             else item { StageScene(graph, null, null, catalog, stageHeight) }
-            game.recallFor(mission.id).forEach { recalled -> item { Text(recalled) } }
-            item { TexturedAnswer(theme, "Начать тренировку", enabled) { apply { loaded.start(recalled = game.recallFor(mission.id)) } } }
+            recall.forEach { recalled -> item { Text(recalled) } }
+            item { TexturedAnswer(theme, "Начать тренировку", enabled) { apply { loaded.start(recalled = recall) } } }
         } else {
             val node = loaded.node(attempt)
             item {
@@ -174,7 +179,8 @@ fun PlayScreen(
                 item {
                     Text("Разбор тренировки", style = MaterialTheme.typography.titleLarge)
                     val profile = TrainingProfile(game, catalog)
-                    Text("XP за освоение миссии: ${profile.missionXp(mission.id)} / 100 · Уровень ${profile.level}")
+                    if (arenaMode) Text("Результат серии сохранён отдельно от кампании.")
+                    else Text("XP за освоение миссии: ${profile.missionXp(mission.id)} / 100 · Уровень ${profile.level}")
                     if (graph.scoring == null) Text("Для этой сцены нет авторской числовой оценки.")
                 }
                 node.report.filterKeys { it in reportNames }.forEach { (key, value) ->
@@ -199,7 +205,8 @@ fun PlayScreen(
                         unseen.values.forEach { Text(it) }
                     }
                 }
-                item { TexturedAnswer(theme, "Повторить тренировку", enabled) { apply { loaded.start(recalled = game.recallFor(mission.id)) } } }
+                if (arenaMode) item { TexturedAnswer(theme, "К итогам серии", enabled, action = exit) }
+                else item { TexturedAnswer(theme, "Повторить тренировку", enabled) { apply { loaded.start(recalled = recall) } } }
             } else if (node.choices.isNotEmpty()) {
                 loaded.choices(attempt).forEachIndexed { index, choice ->
                     item { TexturedAnswer(theme, choice.text, enabled, index.takeIf { choice.decision }) { apply { loaded.choose(attempt, choice.id) } } }
@@ -224,7 +231,7 @@ fun PlayScreen(
         }
         item {
             TextButton(onClick = exit, enabled = !busy && pending == null) {
-                Text(if (attempt?.finished == true) "К миссии" else "Выйти с сохранением")
+                Text(if (arenaMode) "К серии ARENA" else if (attempt?.finished == true) "К миссии" else "Выйти с сохранением")
             }
         }
         item { Text("", modifier = Modifier.padding(bottom = 12.dp)) }

@@ -56,6 +56,13 @@ fun ProfileScreen(catalog: Catalog, game: GameProgress, settings: PlayerProgress
             }
         }
         item {
+            Text("Дополнительные режимы", style = MaterialTheme.typography.titleLarge)
+            Text("ARENA: ${game.arenaStats.completedSeries} серий")
+            Text("UNMASK: ${catalog.modeCases.count { it.mode == UNMASK && it.id in game.modeStats }} дел")
+            Text("THE OTHER SIDE: ${catalog.modeCases.count { it.mode == OTHER_SIDE && it.id in game.modeStats }} заданий")
+            TextButton({ navigate("modes") }) { Text("Открыть режимы") }
+        }
+        item {
             Text("14 навыков", style = MaterialTheme.typography.titleLarge)
             Text("Игровая оценка по последним результатам миссий с соответствующими авторскими тегами. Не психологическая диагностика.")
         }
