@@ -11,7 +11,8 @@ plugins {
 val catalogDir = layout.buildDirectory.dir("generated/catalogAssets")
 val syncCatalogs by tasks.registering(Sync::class) {
     from(rootProject.file("content")) {
-        include("full_mission_index.json", "full_character_registry.json", "full_pack_summary.json")
+        include("full_mission_index.json", "full_character_registry.json", "full_pack_summary.json",
+            "dialogues/M01.json", "social/04_dialogue_graphs.json")
     }
     into(catalogDir)
 }
@@ -23,8 +24,8 @@ android {
         applicationId = "com.chutzpah.trainer"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
     }
     buildFeatures { compose = true }
     compileOptions {
