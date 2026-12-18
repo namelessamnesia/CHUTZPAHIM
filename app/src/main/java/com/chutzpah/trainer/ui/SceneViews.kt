@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -45,7 +46,7 @@ fun StageScene(graph: Scenario, node: SceneNode?, attempt: Attempt?, catalog: Ca
         // Embedded city photos retain their baked-in background; never cut them out or stretch them.
         val foreground: @Composable BoxScope.() -> Unit = {
             Row(Modifier.fillMaxSize(), horizontalArrangement = Arrangement.spacedBy(2.dp), verticalAlignment = Alignment.Bottom) {
-                actors.forEach { actor ->
+                actors.forEach { actor -> key(actor.id) {
                     Column(Modifier.weight(1f).fillMaxHeight(), horizontalAlignment = Alignment.CenterHorizontally) {
                         ActorSprite(actor, attempt?.actors?.get(actor.id)?.emotion ?: "neutral", visuals,
                             Modifier.weight(1f).fillMaxWidth(), fullStage = true)
@@ -55,7 +56,7 @@ fun StageScene(graph: Scenario, node: SceneNode?, attempt: Attempt?, catalog: Ca
                                 color = Color(0xFFF0F2ED), style = MaterialTheme.typography.labelMedium)
                         }
                     }
-                }
+                } }
             }
         }
         if (group || embedded) {

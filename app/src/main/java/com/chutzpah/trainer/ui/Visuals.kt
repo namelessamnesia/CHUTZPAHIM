@@ -146,7 +146,9 @@ fun SceneTheme(theme: VisualTheme, content: @Composable () -> Unit) {
         surface = Color(0xFF292C31), onBackground = Color(0xFFF1F1EA), onSurface = Color(0xFFF1F1EA),
         secondary = Color(0xFFB4C3BB),
     )
-    MaterialTheme(colorScheme = palette, typography = visualTypography(theme.font, theme.title), content = content)
+    MaterialTheme(colorScheme = palette, typography = visualTypography(theme.font, theme.title)) {
+        CompositionLocalProvider(LocalContentColor provides palette.onBackground, content = content)
+    }
 }
 
 /** The supplied wide UI strips are three-sliced: rounded ends keep proportions,
