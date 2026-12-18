@@ -1,0 +1,691 @@
+{
+  "schema_version": 1,
+  "id": "M57",
+  "chapter": 10,
+  "title": "Сильный оппонент",
+  "type": "main",
+  "source_type": "original_fictional_scenario",
+  "source_id": null,
+  "status": "scripted_static_validated_not_runtime",
+  "difficulty": 10,
+  "goal": "Диалектика",
+  "context": "Защищаешь новый подход к расписанию.",
+  "character_ids": [
+    "skeptic",
+    "terminal"
+  ],
+  "scene": {
+    "focus": "skeptic",
+    "cast": [
+      "skeptic",
+      "terminal"
+    ],
+    "background": "black_stage",
+    "layout": "dialogue",
+    "entry_shot": "closeup",
+    "speaking_shot": "speaker_profile",
+    "reaction_shot": "speaker_profile",
+    "transition": "cut_or_220ms_crossfade",
+    "camera_policy": "fit_set_envelope",
+    "dialogue_overlay": "below_stage",
+    "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+  },
+  "entry": "start",
+  "skills": [
+    "Logical Thinking",
+    "Negotiation",
+    "Manipulation Recognition",
+    "Intellectual Honesty",
+    "Decision Making"
+  ],
+  "unlock_conditions": {
+    "all_of": [
+      "M56"
+    ],
+    "completion": "finished_or_recovered_or_qualified_exit"
+  },
+  "scoring": {
+    "weights": {
+      "understanding": 20,
+      "logic": 20,
+      "information": 20,
+      "clarity": 15,
+      "independence": 15,
+      "consequences": 10
+    },
+    "max_points": 6,
+    "points_note": "Игровые показатели решения, не личности; итог не зависит от эмоции NPC.",
+    "criterion_model": "Normalize each dimension by its max eligible decision-group points; apply weights. On incomplete paths show insufficient practice instead of 0 for unobserved criteria. Boss endings still use points/max_points.",
+    "criterion_max": {
+      "understanding": 2,
+      "logic": 2,
+      "information": 2,
+      "clarity": 2,
+      "independence": 2,
+      "consequences": 2
+    }
+  },
+  "timer": null,
+  "shuffle_choices": true,
+  "nodes": {
+    "start": {
+      "character": "skeptic",
+      "emotion": "neutral",
+      "line": "Твой способ хорош для трёх человек, а что с десятью?",
+      "choices": [
+        {
+          "id": "ask",
+          "text": "Какой предел ты заметил?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "rash",
+          "text": "Ты специально придираешься.",
+          "next": "jump",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "pause",
+          "text": "Секунду, мне нужно подумать.",
+          "next": "pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "background": "black_stage",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skeptic",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Защищаешь новый подход к расписанию."
+    },
+    "pause": {
+      "character": "skeptic",
+      "emotion": "neutral",
+      "line": "Хорошо. Как хочешь продолжить?",
+      "choices": [
+        {
+          "id": "pause_verify",
+          "text": "Какой предел ты заметил?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "pause_exit",
+          "text": "Сейчас не готов продолжить. Вернусь к вопросу позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "background": "black_stage",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skeptic",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "jump": {
+      "character": "skeptic",
+      "emotion": "confused",
+      "line": "Подожди. Есть деталь, которую ты не учёл: При десяти появляются пересечения по времени.",
+      "choices": [
+        {
+          "id": "jump_repair",
+          "text": "Тогда пересмотрю первый ответ. Какой предел ты заметил?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "understanding": 1,
+            "information": 1
+          }
+        },
+        {
+          "id": "jump_keep",
+          "text": "Оставлю первоначальное решение, не буду проверять.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "jump_stop",
+          "text": "Поставлю решение на паузу.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "background": "black_stage",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skeptic",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "evidence": {
+      "character": "skeptic",
+      "emotion": "neutral",
+      "line": "При десяти появляются пересечения по времени.",
+      "choices": [
+        {
+          "id": "apply",
+          "text": "Признаю ограничение; проверим расписание для десяти.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 2,
+            "clarity": 2
+          }
+        },
+        {
+          "id": "ignore",
+          "text": "Ты специально придираешься.",
+          "next": "misread",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "evidence_exit",
+          "text": "Пока не принимаю решение; сохраню выясненные условия.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "background": "black_stage",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skeptic",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "misread": {
+      "character": "skeptic",
+      "emotion": "suspicious",
+      "line": "Мы ещё не разобрали последствия. Проверка выявила два конфликта.",
+      "choices": [
+        {
+          "id": "misread_repair",
+          "text": "Учту это. Признаю ограничение; проверим расписание для десяти.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "logic": 1,
+            "clarity": 1
+          }
+        },
+        {
+          "id": "misread_keep",
+          "text": "Не меняю решение.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "misread_exit",
+          "text": "Остановлюсь, пока не уверен в решении.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "background": "black_stage",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skeptic",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "challenge": {
+      "character": "skeptic",
+      "emotion": "suspicious",
+      "line": "Проверка выявила два конфликта.",
+      "choices": [
+        {
+          "id": "resolve",
+          "text": "Добавлю условие: не больше четырёх на один слот.",
+          "next": "confirm",
+          "decision": true,
+          "kind": "resolve",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 2,
+            "consequences": 2
+          }
+        },
+        {
+          "id": "ignore_twist",
+          "text": "Оставлю прежнее решение, новую деталь учитывать не буду.",
+          "next": "reconsider",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "challenge_exit",
+          "text": "Возьму паузу или закончу разговор без нового обязательства.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "background": "black_stage",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skeptic",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "reconsider": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Новая деталь влияет на решение. Сильный оппонент полезен, если проверять причины.",
+      "choices": [
+        {
+          "id": "reconsider_repair",
+          "text": "Добавлю условие: не больше четырёх на один слот.",
+          "next": "confirm",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "independence": 1,
+            "consequences": 1
+          }
+        },
+        {
+          "id": "reconsider_keep",
+          "text": "Оставлю решение без изменения.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "reconsider_exit",
+          "text": "Сохраню ситуацию и вернусь позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "confirm": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Как зафиксируешь вывод? В журнале есть два наблюдения и твой последний ответ.",
+      "choices": [
+        {
+          "id": "confirm_facts",
+          "text": "Запишу проверенные сведения, своё решение и ограничение вывода.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "reflect",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "reflected"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "confirm_uncertain",
+          "text": "Пока не делаю вывода о намерениях, но решение по условиям принимаю.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "reflect",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "reflected"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "confirm_overclaim",
+          "text": "Запишу, что теперь точно знаю характер собеседника.",
+          "next": "end_partial",
+          "decision": true,
+          "kind": "overclaim",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "overclaim"
+          ],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "end_done": {
+      "character": "skeptic",
+      "emotion": "confident",
+      "line": "Аргумент помог улучшить план.",
+      "choices": [],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "background": "black_stage",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skeptic",
+          "emotion": "confident"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "resolved",
+      "report": {
+        "insight": "Сильный оппонент полезен, если проверять причины.",
+        "observed": "При десяти появляются пересечения по времени.",
+        "new_information": "Проверка выявила два конфликта.",
+        "better_response": "Признаю ограничение; проверим расписание для десяти.",
+        "resolution": "Добавлю условие: не больше четырёх на один слот.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Проверяемый итог: Аргумент помог улучшить план.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_weak": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Разговор завершён до проверки важной детали.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "unresolved",
+      "report": {
+        "insight": "Сильный оппонент полезен, если проверять причины.",
+        "observed": "При десяти появляются пересечения по времени.",
+        "new_information": "Проверка выявила два конфликта.",
+        "better_response": "Признаю ограничение; проверим расписание для десяти.",
+        "resolution": "Добавлю условие: не больше четырёх на один слот.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Решение осталось без нужной проверки. Сильный оппонент полезен, если проверять причины.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_exit": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Ты завершил разговор без нового обязательства.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "qualified_exit",
+      "report": {
+        "insight": "Сильный оппонент полезен, если проверять причины.",
+        "observed": "При десяти появляются пересечения по времени.",
+        "new_information": "Проверка выявила два конфликта.",
+        "better_response": "Признаю ограничение; проверим расписание для десяти.",
+        "resolution": "Добавлю условие: не больше четырёх на один слот.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Выход допустим; если цель требует данных, вернись к проверке позже.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_partial": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Действие принято, но вывод о характере выходит за доступные данные.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "partial",
+      "report": {
+        "insight": "Сильный оппонент полезен, если проверять причины.",
+        "observed": "При десяти появляются пересечения по времени.",
+        "new_information": "Проверка выявила два конфликта.",
+        "better_response": "Признаю ограничение; проверим расписание для десяти.",
+        "resolution": "Добавлю условие: не больше четырёх на один слот.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Практическая часть завершена; вывод требует дополнительной проверки.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    }
+  },
+  "visible_facts": [
+    {
+      "id": "context",
+      "text": "Защищаешь новый подход к расписанию."
+    }
+  ],
+  "hidden_facts": [
+    {
+      "id": "fact_1",
+      "text": "При десяти появляются пересечения по времени."
+    },
+    {
+      "id": "fact_2",
+      "text": "Проверка выявила два конфликта."
+    }
+  ],
+  "replay_variants": [
+    "A57"
+  ],
+  "max_decisions": 8,
+  "ending_policy": "resolved: complete; unresolved: replay; qualified_exit: complete if deliberate, no mastery bonus; partial: complete with reflection suggestion",
+  "progression": {
+    "xp_cap": 60,
+    "award": "max(0, new_best_xp - previously_awarded_xp), no rewards for repeated same score",
+    "skill_update": "Record rubric evidence for these skills. No personality diagnosis.",
+    "completion_status": {
+      "resolved": "complete",
+      "partial": "complete_with_review",
+      "unresolved": "replay_recommended",
+      "qualified_exit": "closed_without_commitment; unlock only if deliberate goal addressed; user may replay freely"
+    }
+  }
+}

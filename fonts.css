@@ -1,0 +1,70 @@
+@font-face {
+  font-family: "CHUTZPAH Pixel Text";
+  src: url("fonts/01_pixel_text.woff2") format("woff2"), url("fonts/01_pixel_text.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Brick";
+  src: url("fonts/02_brick.woff2") format("woff2"), url("fonts/02_brick.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Hybrid";
+  src: url("fonts/03_hybrid.woff2") format("woff2"), url("fonts/03_hybrid.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Terminal";
+  src: url("fonts/04_terminal.woff2") format("woff2"), url("fonts/04_terminal.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Matrix";
+  src: url("fonts/05_matrix.woff2") format("woff2"), url("fonts/05_matrix.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Circuit";
+  src: url("fonts/06_circuit.woff2") format("woff2"), url("fonts/06_circuit.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Arcade";
+  src: url("fonts/07_arcade.woff2") format("woff2"), url("fonts/07_arcade.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Editorial Pixel";
+  src: url("fonts/08_italic_pixel.woff2") format("woff2"), url("fonts/08_italic_pixel.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Grotesk";
+  src: url("fonts/09_grotesk.woff2") format("woff2"), url("fonts/09_grotesk.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CHUTZPAH Grotesk Compact";
+  src: url("fonts/10_grotesk_compact.woff2") format("woff2"), url("fonts/10_grotesk_compact.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}

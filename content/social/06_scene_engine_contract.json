@@ -1,0 +1,96 @@
+{
+  "status": "extension_spec_not_implementation",
+  "schema_version": "group_prototype_1",
+  "asset_mount": "assets/characters/social/<source_folder>/<emotion_file>",
+  "legacy_integration": {
+    "source": "unified_build/CHUTZPAH/content/ (read only)",
+    "existing_graph_schema": "1; character + emotion per node",
+    "proposed": "Register group_prototype_1 separately; convert to actual engine model via adapter. Preserve original missions and IDs. Do not merge without runtime test.",
+    "legacy_emotion_map": {
+      "neutral": "neutral",
+      "happy": "joy",
+      "laughing": "joy",
+      "shocked": "surprise",
+      "sad": "sadness",
+      "angry": "anger",
+      "furious": "anger",
+      "confused": "confusion",
+      "suspicious": "skepticism",
+      "smug": "confidence",
+      "confident": "confidence",
+      "defeated": "sadness"
+    },
+    "note": "map for UI fallback only; no equivalence of psychological states. Do not rename originals."
+  },
+  "npc_state": {
+    "actor_id": "stable ID",
+    "emotion": "own frame key",
+    "gaze": "speaker|group|away|object|screen",
+    "pose": "standing|portrait|seated (asset dependent)",
+    "anchor": "stage coordinate; stable across emotion swap",
+    "is_speaking": "computed from beat speaker",
+    "role": "current situational role, not permanent trait",
+    "visible": "controlled by camera",
+    "hold_ms": "per-actor optional; leave unchanged until next event"
+  },
+  "turn_sequence": [
+    "Load initial full cast and stable transforms; initialize undefined actors neutral",
+    "Apply only specified actor_updates. Unspecified actors retain state.",
+    "Present line and speaker indicator. Listeners may react immediately or in next silent beat.",
+    "Respect hold_ms, allow skip. No required speed or forced timed choices.",
+    "Offer choice; route next; store memory_updates only when reached.",
+    "New scene reads only relevant established memories; never globally expose private messages."
+  ],
+  "relationship_state": {
+    "scope": "pair/directed from actor A to actor B, per story circle",
+    "fields": [
+      "known_facts",
+      "unresolved_topic",
+      "prior_agreement",
+      "optional_followup",
+      "audience_seen",
+      "shared_history"
+    ],
+    "notes": "Do not show invisible trust numbers as truth. Use observed changes and transcript. NPC hidden author notes describe scene motives only; players see spoken evidence. No points for making others comply."
+  },
+  "memory": {
+    "defaults": "unknown/absent",
+    "rules": "The current prototypes author memory flags; inter-mission conditional dialogue is specified, not implemented. If memory absent use neutral intro. If branching one mission influences another, read only that cast circle and documented fact; show recalled event in journal. Add conditions to runtime adapter."
+  },
+  "camera": {
+    "safe_stage_fraction": [
+      0.48,
+      0.62
+    ],
+    "visible_full_body_max": 3,
+    "group_more_than_3": "3 active max plus small participant roster; cut to listener or subgroup, never crop by offscreen movement without telling user",
+    "two_shot": "left and right anchored independently; speaker border not enlargement that pushes others",
+    "portrait_focus": "derive crop from checked face anchor per actor; do not enlarge 362px source beyond reasonable rendered size",
+    "reaction_focus": "silent beat with hold, explicit transcript note if critical to accessibility",
+    "chat": "avatar from portrait crop; transcript includes speaker names",
+    "memory": "split time-aware views with date or sequence labels"
+  },
+  "compositing": {
+    "source_alpha": "all 372 supplied frames RGBA transparent; keep unchanged",
+    "fit": "compute shared alpha envelope; align foot baseline; scale per character based on envelope; no emotion-based rescaling; use consistent focal crop and no stretching",
+    "seated": "new full-body seated assets or portrait-only transition; never place standing sprites on chairs",
+    "gaze": "current raster has fixed direction; gaze field is intent for stage/shot, not actual eye animation unless new asset. Do not mirror tattoos, readable logos or asymmetry blindly.",
+    "background": "separate new location image behind transparent PNG/WebP; old studio gradients remain for existing portrait scenes. No need to remove background of supplied 31.",
+    "depth": "floor shadows only from scene layer; upper-body crop uses separate frame"
+  },
+  "feedback": [
+    "Name observation vs interpretation",
+    "Show alternative explanations supported by the actual scene",
+    "Offer multiple valid choices in many scenarios",
+    "Explain tradeoffs, not diagnose character or player",
+    "No universal emotion-to-intent mapping",
+    "No score for overriding consent or inducing compliance"
+  ],
+  "quality_gate": [
+    "graph references, speaker cast, valid emotion keys, no unreachable nodes",
+    "visual inspect foot alignment and stable framing per actor",
+    "tap targets and subtitles; clear Cyrillic",
+    "test each path and remembered state across missions in actual Android build",
+    "review source art rights before distribution"
+  ]
+}

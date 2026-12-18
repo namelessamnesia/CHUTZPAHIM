@@ -1,0 +1,198 @@
+{
+  "source_ui_zip": "CHUTZPAH_UI_FONTS_READY.zip",
+  "source_art_direction_zip": "CHUTZPAH_UI_ART_DIRECTION.zip",
+  "source_fonts": [
+    "fonts/01_pixel_text.ttf",
+    "fonts/02_brick.ttf",
+    "fonts/03_hybrid.ttf",
+    "fonts/04_terminal.ttf",
+    "fonts/05_matrix.ttf",
+    "fonts/06_circuit.ttf",
+    "fonts/07_arcade.ttf",
+    "fonts/08_italic_pixel.ttf",
+    "fonts/09_grotesk.ttf",
+    "fonts/10_grotesk_compact.ttf"
+  ],
+  "layouts": [
+    {
+      "id": "ensemble",
+      "name": "Очная групповая сцена",
+      "composition": "верх: место и контекст; середина: 2–3 героя на независимых слоях; низ: реплика и выбор; невидимые участники в компактном ряду",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "speaker",
+        "next",
+        "back",
+        "transcript",
+        "camera"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "two_shot",
+      "name": "Разговор двух участников",
+      "composition": "два устойчивых поля; активный спикер отмечается именем; менять только изменившийся спрайт; отдельный silent reaction",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "speaker",
+        "next",
+        "pause",
+        "transcript"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "portrait_focus",
+      "name": "Мимика и крупный план",
+      "composition": "обрезка по проверенной точке лица, фон исходный/локация; реплика внизу; вернуть общий план",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "back",
+        "focus",
+        "next",
+        "transcript"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "group_chat",
+      "name": "Групповая переписка",
+      "composition": "оригинальный чат: разные bubble shapes, имена и мини-аватары, цитата/время, видимость участников; не копировать чужие мессенджеры",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "send",
+        "message",
+        "reply",
+        "history",
+        "bell"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "sms",
+      "name": "Ретро-сообщение",
+      "composition": "вымышленный корпус телефона, зелёный LCD, пиксельный конверт, один видимый экран сообщения",
+      "body_font": "fonts/01_pixel_text.ttf",
+      "heading_font": "fonts/04_terminal.ttf",
+      "required_icon_semantics": [
+        "message",
+        "back",
+        "next"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "retro_dialogue",
+      "name": "Ретро диалог",
+      "composition": "собственная панель с маленьким портретом и рамкой, контраст, указатель продолжения, нейтральная геометрия",
+      "body_font": "fonts/01_pixel_text.ttf",
+      "heading_font": "fonts/07_arcade.ttf",
+      "required_icon_semantics": [
+        "next",
+        "back",
+        "pause"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "relationship",
+      "name": "Карта знакомств",
+      "composition": "тёмный интерфейс, аватары как узлы; линии только с установленными фактами связи, возможность открыть журнал",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "person",
+        "link",
+        "search",
+        "filter",
+        "back"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "activity",
+      "name": "Карточки событий",
+      "composition": "план встречи, список согласившихся и не ответивших отдельно, фокус на расписании, без стриков и оценки внешности",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "calendar",
+        "person",
+        "plus",
+        "check",
+        "close"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "profile",
+      "name": "Профиль вымышленного персонажа",
+      "composition": "большая портретная карточка, интересы, история пересечений, кнопки: открыть эпизоды / журнал. Не копия приложения знакомств",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "person",
+        "history",
+        "bookmark",
+        "back"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "memory",
+      "name": "Ретроспектива и сравнение",
+      "composition": "два кадра тогда/сейчас, указание уровня подтверждения, возможность открыть реплики из журнала",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "history",
+        "compare",
+        "evidence",
+        "back"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "social_feed",
+      "name": "Лента вымышленных публикаций",
+      "composition": "авторские посты и комментарии; фильтр по автору; связать цитату с контекстом; оценить конкретное утверждение, без копирования интерфейса реальной сети",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "message",
+        "person",
+        "reply",
+        "compare",
+        "evidence",
+        "back"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    },
+    {
+      "id": "debrief",
+      "name": "Разбор сцены",
+      "composition": "наблюдения, гипотезы, новая информация и последствия выбора; раскалённая пиктограмма только для интенсивности конфликта, не награда",
+      "body_font": "fonts/09_grotesk.ttf",
+      "heading_font": "fonts/10_grotesk_compact.ttf",
+      "required_icon_semantics": [
+        "evidence",
+        "check",
+        "replay",
+        "next"
+      ],
+      "icon_binding": "match existing by visual and semantic role; if missing render original vector/icon set; no invented path"
+    }
+  ],
+  "rules": [
+    "Для текста заданий и выбора: Grotesk, если шрифт содержит нужные кириллические глифы; иначе проверенный системный sans.",
+    "Вытянутый Grotesk Compact для коротких заголовков; не применять к длинным репликам.",
+    "Пиксельный и terminal только для стилизованных ретро-вставок, проверить читаемость кириллицы.",
+    "Живые люди с референсов только примеры кадрирования/тона; не импортировать изображения в персонажей.",
+    "Пламя может отображать авторскую интенсивность текущей сцены (не стрик, не рейтинг личности), с текстовой альтернативой.",
+    "Оригинальная визуальная система, без точного воспроизведения сторонних интерфейсов."
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "schema_version": 1,
+  "id": "M13",
+  "chapter": 3,
+  "title": "Первый шаг",
+  "type": "main",
+  "source_type": "original_fictional_scenario",
+  "source_id": null,
+  "status": "scripted_static_validated_not_runtime",
+  "difficulty": 3,
+  "goal": "Планирование",
+  "context": "В журнале записана большая цель: музыкальный фрагмент.",
+  "character_ids": [
+    "terminal"
+  ],
+  "scene": {
+    "focus": "terminal",
+    "cast": [
+      "terminal"
+    ],
+    "background": "terminal_dark",
+    "layout": "dialogue",
+    "entry_shot": "terminal_device",
+    "speaking_shot": "speaker_profile",
+    "reaction_shot": "speaker_profile",
+    "transition": "cut_or_220ms_crossfade",
+    "camera_policy": "fit_set_envelope",
+    "dialogue_overlay": "below_stage",
+    "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+  },
+  "entry": "start",
+  "skills": [
+    "Initiative",
+    "Decision Making",
+    "Cognitive Flexibility"
+  ],
+  "unlock_conditions": {
+    "all_of": [
+      "B02"
+    ],
+    "completion": "finished_or_recovered_or_qualified_exit"
+  },
+  "scoring": {
+    "weights": {
+      "understanding": 20,
+      "logic": 20,
+      "information": 20,
+      "clarity": 15,
+      "independence": 15,
+      "consequences": 10
+    },
+    "max_points": 6,
+    "points_note": "Игровые показатели решения, не личности; итог не зависит от эмоции NPC.",
+    "criterion_model": "Normalize each dimension by its max eligible decision-group points; apply weights. On incomplete paths show insufficient practice instead of 0 for unobserved criteria. Boss endings still use points/max_points.",
+    "criterion_max": {
+      "understanding": 2,
+      "logic": 2,
+      "information": 2,
+      "clarity": 2,
+      "independence": 2,
+      "consequences": 2
+    }
+  },
+  "timer": null,
+  "shuffle_choices": true,
+  "nodes": {
+    "start": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Есть цель. Где первое действие?",
+      "choices": [
+        {
+          "id": "ask",
+          "text": "Какой минимальный результат можно сделать сегодня?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "rash",
+          "text": "Сначала идеально изучу всё оборудование.",
+          "next": "jump",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "pause",
+          "text": "Секунду, мне нужно подумать.",
+          "next": "pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "В журнале записана большая цель: музыкальный фрагмент."
+    },
+    "pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Хорошо. Как хочешь продолжить?",
+      "choices": [
+        {
+          "id": "pause_verify",
+          "text": "Какой минимальный результат можно сделать сегодня?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "pause_exit",
+          "text": "Сейчас не готов продолжить. Вернусь к вопросу позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "jump": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Подожди. Есть деталь, которую ты не учёл: Восемь тактов, без сведения.",
+      "choices": [
+        {
+          "id": "jump_repair",
+          "text": "Тогда пересмотрю первый ответ. Какой минимальный результат можно сделать сегодня?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "understanding": 1,
+            "information": 1
+          }
+        },
+        {
+          "id": "jump_keep",
+          "text": "Оставлю первоначальное решение, не буду проверять.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "jump_stop",
+          "text": "Поставлю решение на паузу.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "evidence": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Восемь тактов, без сведения.",
+      "choices": [
+        {
+          "id": "apply",
+          "text": "Открою проект и набросаю восемь тактов за 15 минут.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 2,
+            "clarity": 2
+          }
+        },
+        {
+          "id": "ignore",
+          "text": "Сначала идеально изучу всё оборудование.",
+          "next": "misread",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "evidence_exit",
+          "text": "Пока не принимаю решение; сохраню выясненные условия.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "misread": {
+      "character": "terminal",
+      "emotion": "suspicious",
+      "line": "Мы ещё не разобрали последствия. Звук пока не нравится.",
+      "choices": [
+        {
+          "id": "misread_repair",
+          "text": "Учту это. Открою проект и набросаю восемь тактов за 15 минут.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "logic": 1,
+            "clarity": 1
+          }
+        },
+        {
+          "id": "misread_keep",
+          "text": "Не меняю решение.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "misread_exit",
+          "text": "Остановлюсь, пока не уверен в решении.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "challenge": {
+      "character": "terminal",
+      "emotion": "suspicious",
+      "line": "Звук пока не нравится.",
+      "choices": [
+        {
+          "id": "resolve",
+          "text": "Сохраню черновик и отмечу одну поправку.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "resolve",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 2,
+            "consequences": 2
+          }
+        },
+        {
+          "id": "ignore_twist",
+          "text": "Оставлю прежнее решение, новую деталь учитывать не буду.",
+          "next": "reconsider",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "challenge_exit",
+          "text": "Возьму паузу или закончу разговор без нового обязательства.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "reconsider": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Новая деталь влияет на решение. Действие с ясным минимумом важнее ожидания идеального старта.",
+      "choices": [
+        {
+          "id": "reconsider_repair",
+          "text": "Сохраню черновик и отмечу одну поправку.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "independence": 1,
+            "consequences": 1
+          }
+        },
+        {
+          "id": "reconsider_keep",
+          "text": "Оставлю решение без изменения.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "reconsider_exit",
+          "text": "Сохраню ситуацию и вернусь позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "end_done": {
+      "character": "terminal",
+      "emotion": "confident",
+      "line": "Черновик появился; задача начата.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confident"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "resolved",
+      "report": {
+        "insight": "Действие с ясным минимумом важнее ожидания идеального старта.",
+        "observed": "Восемь тактов, без сведения.",
+        "new_information": "Звук пока не нравится.",
+        "better_response": "Открою проект и набросаю восемь тактов за 15 минут.",
+        "resolution": "Сохраню черновик и отмечу одну поправку.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Проверяемый итог: Черновик появился; задача начата.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_weak": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Разговор завершён до проверки важной детали.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "unresolved",
+      "report": {
+        "insight": "Действие с ясным минимумом важнее ожидания идеального старта.",
+        "observed": "Восемь тактов, без сведения.",
+        "new_information": "Звук пока не нравится.",
+        "better_response": "Открою проект и набросаю восемь тактов за 15 минут.",
+        "resolution": "Сохраню черновик и отмечу одну поправку.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Решение осталось без нужной проверки. Действие с ясным минимумом важнее ожидания идеального старта.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_exit": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Ты завершил разговор без нового обязательства.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "qualified_exit",
+      "report": {
+        "insight": "Действие с ясным минимумом важнее ожидания идеального старта.",
+        "observed": "Восемь тактов, без сведения.",
+        "new_information": "Звук пока не нравится.",
+        "better_response": "Открою проект и набросаю восемь тактов за 15 минут.",
+        "resolution": "Сохраню черновик и отмечу одну поправку.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Выход допустим; если цель требует данных, вернись к проверке позже.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    }
+  },
+  "visible_facts": [
+    {
+      "id": "context",
+      "text": "В журнале записана большая цель: музыкальный фрагмент."
+    }
+  ],
+  "hidden_facts": [
+    {
+      "id": "fact_1",
+      "text": "Восемь тактов, без сведения."
+    },
+    {
+      "id": "fact_2",
+      "text": "Звук пока не нравится."
+    }
+  ],
+  "replay_variants": [
+    "A13"
+  ],
+  "max_decisions": 8,
+  "ending_policy": "resolved: complete; unresolved: replay; qualified_exit: complete if deliberate, no mastery bonus; partial: complete with reflection suggestion",
+  "progression": {
+    "xp_cap": 60,
+    "award": "max(0, new_best_xp - previously_awarded_xp), no rewards for repeated same score",
+    "skill_update": "Record rubric evidence for these skills. No personality diagnosis.",
+    "completion_status": {
+      "resolved": "complete",
+      "partial": "complete_with_review",
+      "unresolved": "replay_recommended",
+      "qualified_exit": "closed_without_commitment; unlock only if deliberate goal addressed; user may replay freely"
+    }
+  }
+}

@@ -1,0 +1,3135 @@
+{
+  "schema_version": 1,
+  "status": "design_spec_not_runtime",
+  "reference": "assets/references/16_closeup_reference.webp",
+  "terminal_reference": "assets/references/17_terminal_framing_reference.webp",
+  "composition": {
+    "units": "fraction_of_safe_content_width_or_stage_height",
+    "closeup_visible_width": [
+      0.72,
+      0.84
+    ],
+    "torso_visible_width": [
+      0.78,
+      0.92
+    ],
+    "ensemble_active_max": 3,
+    "ensemble_width_each": [
+      0.3,
+      0.47
+    ],
+    "reaction_scale_multiplier_max": 1.04,
+    "vertical_stage_fraction": [
+      0.48,
+      0.64
+    ],
+    "max_visible_height_fraction": 0.9,
+    "small_avatar_only": [
+      "map",
+      "history",
+      "profile",
+      "character_picker"
+    ],
+    "fit_rule": "Use union alpha_bbox for each character and constant scale across expressions; fit entire envelope inside safe stage using min(width fit,height fit). Do not independently fit each emotion or crop torso, crown, horns, eyes, accessories. Translate by pivot; for bust anchor baseline. No new 3D view synthesized from static PNG."
+  },
+  "character_profiles": {
+    "analyst": {
+      "shot": "closeup",
+      "default_background": "blue_glass",
+      "lighting": "Холодный рассеянный свет, синие преломления, спокойная студия.",
+      "set_alpha_envelope": [
+        21,
+        21,
+        427,
+        427
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "opportunist": {
+      "shot": "closeup",
+      "default_background": "amber_room",
+      "lighting": "Тёплый боковой свет, мягкий янтарный рефлекс, сохранить оранжевое стекло.",
+      "set_alpha_envelope": [
+        22,
+        21,
+        426,
+        427
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "friendly": {
+      "shot": "closeup",
+      "default_background": "silver_studio",
+      "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+      "set_alpha_envelope": [
+        32,
+        21,
+        417,
+        427
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "charmer": {
+      "shot": "closeup",
+      "default_background": "white_studio",
+      "lighting": "Белая фотостудия, матовый материал и мягкая тень.",
+      "set_alpha_envelope": [
+        21,
+        21,
+        427,
+        427
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "mask": {
+      "shot": "closeup",
+      "default_background": "black_stage",
+      "lighting": "Чёрная сцена с холодным контурным светом и янтарной маской; череп целиком.",
+      "set_alpha_envelope": [
+        21,
+        30,
+        427,
+        419
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "joker": {
+      "shot": "closeup",
+      "default_background": "black_stage",
+      "lighting": "Чёрный фон и умеренные цветные рефлексы; сохранить капли и края геля.",
+      "set_alpha_envelope": [
+        64,
+        21,
+        415,
+        407
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "skeptic": {
+      "shot": "closeup",
+      "default_background": "black_stage",
+      "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+      "set_alpha_envelope": [
+        39,
+        21,
+        410,
+        424
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "paradox": {
+      "shot": "closeup",
+      "default_background": "graphite",
+      "lighting": "Чёрный или графитовый фон; стеклянное лицо в наклонном ракурсе, как референс 16.",
+      "set_alpha_envelope": [
+        47,
+        45,
+        427,
+        408
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "trickster": {
+      "shot": "closeup",
+      "default_background": "final_stage",
+      "lighting": "Графитово-фиолетовый фон, боковой блик, оба рога в кадре.",
+      "set_alpha_envelope": [
+        41,
+        21,
+        408,
+        427
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "heart": {
+      "shot": "closeup",
+      "default_background": "pink_studio",
+      "lighting": "Серебристый или розовый фон; малиновая фактура и сердечки читаемы.",
+      "set_alpha_envelope": [
+        29,
+        21,
+        419,
+        427
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "crown": {
+      "shot": "closeup",
+      "default_background": "amber_room",
+      "lighting": "Тёплый янтарный свет, корона и челюсть целиком, красный и бирюзовый рефлекс.",
+      "set_alpha_envelope": [
+        26,
+        21,
+        422,
+        427
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "clown": {
+      "shot": "closeup",
+      "default_background": "black_stage",
+      "lighting": "Графитовый или чёрный фон, белый керамический силуэт, сохранить уши.",
+      "set_alpha_envelope": [
+        21,
+        73,
+        427,
+        372
+      ],
+      "pivot_px": [
+        224,
+        224
+      ],
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "impulse": {
+      "shot": "torso",
+      "default_background": "white_studio",
+      "lighting": "Белая студия, цветные отражения, видны куртка и цепочки.",
+      "set_alpha_envelope": [
+        16,
+        16,
+        428,
+        409
+      ],
+      "pivot_px": [
+        224,
+        405
+      ],
+      "visible_width_fraction": 0.84,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "shadow": {
+      "shot": "torso",
+      "default_background": "silver_studio",
+      "lighting": "Серебристо-серая студия, контурный свет отделяет чёрную одежду от фона.",
+      "set_alpha_envelope": [
+        16,
+        167,
+        426,
+        409
+      ],
+      "pivot_px": [
+        224,
+        405
+      ],
+      "visible_width_fraction": 0.84,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "prepared_visual_draft"
+    },
+    "terminal": {
+      "shot": "terminal_device",
+      "default_background": "terminal_dark",
+      "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+      "set_alpha_envelope": null,
+      "pivot_px": null,
+      "visible_width_fraction": 0.76,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_only"
+    },
+    "terminal_plush_ivory": {
+      "shot": "torso_closeup",
+      "default_background": "white_studio",
+      "lighting": "Светлая студия, мягкая тень и чистый объём.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        420,
+        420
+      ],
+      "pivot_px": [
+        210,
+        210
+      ],
+      "visible_width_fraction": 0.86,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "flower_skeptic_crimson": {
+      "shot": "torso_closeup",
+      "default_background": "pink_studio",
+      "lighting": "Тёплая розовая студия с мягким боковым светом.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        736,
+        736
+      ],
+      "pivot_px": [
+        368,
+        368
+      ],
+      "visible_width_fraction": 0.86,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "cap_smile_shadow": {
+      "shot": "torso_closeup",
+      "default_background": "graphite",
+      "lighting": "Тёмно-графитовый фон и мягкий контурный свет.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        736,
+        736
+      ],
+      "pivot_px": [
+        368,
+        368
+      ],
+      "visible_width_fraction": 0.86,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "patchwork_skull_rebel": {
+      "shot": "torso_closeup",
+      "default_background": "silver_studio",
+      "lighting": "Нейтральная серо-серебристая студия, высокий объём.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        720,
+        691
+      ],
+      "pivot_px": [
+        360,
+        345
+      ],
+      "visible_width_fraction": 0.86,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "pink_victim_mask": {
+      "shot": "torso_closeup",
+      "default_background": "white_studio",
+      "lighting": "Светлая студия, мягкая тень и чистый объём.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        600,
+        600
+      ],
+      "pivot_px": [
+        300,
+        300
+      ],
+      "visible_width_fraction": 0.86,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "neon_goblin_charmer": {
+      "shot": "closeup",
+      "default_background": "black_stage",
+      "lighting": "Чёрная сцена с неоновым акцентом и высоким контрастом.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        736,
+        1314
+      ],
+      "pivot_px": [
+        368,
+        657
+      ],
+      "visible_width_fraction": 0.78,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "blue_demon_trickster": {
+      "shot": "closeup",
+      "default_background": "black_stage",
+      "lighting": "Чёрная сцена с неоновым акцентом и высоким контрастом.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        736,
+        1314
+      ],
+      "pivot_px": [
+        368,
+        657
+      ],
+      "visible_width_fraction": 0.78,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "striped_skull_mask": {
+      "shot": "closeup",
+      "default_background": "blue_glass",
+      "lighting": "Холодный синий/фиолетовый свет, стеклянная атмосфера.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        736,
+        1314
+      ],
+      "pivot_px": [
+        368,
+        657
+      ],
+      "visible_width_fraction": 0.78,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "visor_commander": {
+      "shot": "closeup",
+      "default_background": "silver_studio",
+      "lighting": "Нейтральная серо-серебристая студия, высокий объём.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        736,
+        1308
+      ],
+      "pivot_px": [
+        368,
+        654
+      ],
+      "visible_width_fraction": 0.78,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "spiked_knight_analyst": {
+      "shot": "closeup",
+      "default_background": "blue_glass",
+      "lighting": "Холодный синий/фиолетовый свет, стеклянная атмосфера.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        736,
+        1097
+      ],
+      "pivot_px": [
+        368,
+        548
+      ],
+      "visible_width_fraction": 0.78,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "beanie_charmer": {
+      "shot": "closeup",
+      "default_background": "blue_glass",
+      "lighting": "Холодный синий/фиолетовый свет, стеклянная атмосфера.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        735,
+        746
+      ],
+      "pivot_px": [
+        367,
+        373
+      ],
+      "visible_width_fraction": 0.78,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "orange_jacket_friendly": {
+      "shot": "full_body",
+      "default_background": "white_studio",
+      "lighting": "Светлая студия, мягкая тень и чистый объём.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        632,
+        974
+      ],
+      "pivot_px": [
+        316,
+        487
+      ],
+      "visible_width_fraction": 0.68,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    },
+    "skater_joker": {
+      "shot": "full_body",
+      "default_background": "neuro_lab",
+      "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+      "set_alpha_envelope": [
+        0,
+        0,
+        735,
+        981
+      ],
+      "pivot_px": [
+        367,
+        490
+      ],
+      "visible_width_fraction": 0.68,
+      "max_visible_height_fraction_of_stage": 0.9,
+      "keep_entire_silhouette": true,
+      "status": "reference_single",
+      "false_impression_priority": true,
+      "do_not_assume_personality_from_appearance": true
+    }
+  },
+  "missions": {
+    "M01": {
+      "focus": "friendly",
+      "cast": [
+        "friendly",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A01": {
+      "focus": "orange_jacket_friendly",
+      "cast": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M02": {
+      "focus": "friendly",
+      "cast": [
+        "friendly",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A02": {
+      "focus": "clown",
+      "cast": [
+        "clown",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M03": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A03": {
+      "focus": "patchwork_skull_rebel",
+      "cast": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M04": {
+      "focus": "analyst",
+      "cast": [
+        "analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A04": {
+      "focus": "shadow",
+      "cast": [
+        "shadow",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M05": {
+      "focus": "friendly",
+      "cast": [
+        "friendly",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A05": {
+      "focus": "flower_skeptic_crimson",
+      "cast": [
+        "flower_skeptic_crimson",
+        "terminal"
+      ],
+      "background": "pink_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M06": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A06": {
+      "focus": "crown",
+      "cast": [
+        "crown",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M07": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A07": {
+      "focus": "beanie_charmer",
+      "cast": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M08": {
+      "focus": "analyst",
+      "cast": [
+        "analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A08": {
+      "focus": "spiked_knight_analyst",
+      "cast": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M09": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A09": {
+      "focus": "neon_goblin_charmer",
+      "cast": [
+        "neon_goblin_charmer",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M10": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A10": {
+      "focus": "heart",
+      "cast": [
+        "heart",
+        "terminal"
+      ],
+      "background": "pink_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M11": {
+      "focus": "analyst",
+      "cast": [
+        "analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A11": {
+      "focus": "visor_commander",
+      "cast": [
+        "visor_commander",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M12": {
+      "focus": "charmer",
+      "cast": [
+        "charmer",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A12": {
+      "focus": "beanie_charmer",
+      "cast": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M13": {
+      "focus": "terminal",
+      "cast": [
+        "terminal"
+      ],
+      "background": "terminal_dark",
+      "layout": "dialogue",
+      "entry_shot": "terminal_device",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A13": {
+      "focus": "skater_joker",
+      "cast": [
+        "skater_joker",
+        "terminal"
+      ],
+      "background": "neuro_lab",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M14": {
+      "focus": "skeptic",
+      "cast": [
+        "skeptic",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A14": {
+      "focus": "spiked_knight_analyst",
+      "cast": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M15": {
+      "focus": "impulse",
+      "cast": [
+        "impulse",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A15": {
+      "focus": "terminal_plush_ivory",
+      "cast": [
+        "terminal_plush_ivory",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M16": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A16": {
+      "focus": "skater_joker",
+      "cast": [
+        "skater_joker",
+        "terminal"
+      ],
+      "background": "neuro_lab",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M17": {
+      "focus": "skater_joker",
+      "cast": [
+        "skater_joker",
+        "terminal"
+      ],
+      "background": "neuro_lab",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A17": {
+      "focus": "analyst",
+      "cast": [
+        "analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M18": {
+      "focus": "friendly",
+      "cast": [
+        "friendly",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A18": {
+      "focus": "orange_jacket_friendly",
+      "cast": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M19": {
+      "focus": "analyst",
+      "cast": [
+        "analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A19": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M20": {
+      "focus": "analyst",
+      "cast": [
+        "analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A20": {
+      "focus": "cap_smile_shadow",
+      "cast": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M21": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A21": {
+      "focus": "striped_skull_mask",
+      "cast": [
+        "striped_skull_mask",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M22": {
+      "focus": "skeptic",
+      "cast": [
+        "skeptic",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A22": {
+      "focus": "blue_demon_trickster",
+      "cast": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M23": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A23": {
+      "focus": "crown",
+      "cast": [
+        "crown",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M24": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A24": {
+      "focus": "analyst",
+      "cast": [
+        "analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M25": {
+      "focus": "charmer",
+      "cast": [
+        "charmer",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A25": {
+      "focus": "cap_smile_shadow",
+      "cast": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M26": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A26": {
+      "focus": "crown",
+      "cast": [
+        "crown",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M27": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A27": {
+      "focus": "beanie_charmer",
+      "cast": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M28": {
+      "focus": "charmer",
+      "cast": [
+        "charmer",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A28": {
+      "focus": "neon_goblin_charmer",
+      "cast": [
+        "neon_goblin_charmer",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M29": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A29": {
+      "focus": "blue_demon_trickster",
+      "cast": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M30": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A30": {
+      "focus": "patchwork_skull_rebel",
+      "cast": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M31": {
+      "focus": "trickster",
+      "cast": [
+        "trickster",
+        "terminal"
+      ],
+      "background": "final_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A31": {
+      "focus": "neon_goblin_charmer",
+      "cast": [
+        "neon_goblin_charmer",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M32": {
+      "focus": "friendly",
+      "cast": [
+        "friendly",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A32": {
+      "focus": "pink_victim_mask",
+      "cast": [
+        "pink_victim_mask",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M33": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A33": {
+      "focus": "visor_commander",
+      "cast": [
+        "visor_commander",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M34": {
+      "focus": "mask",
+      "cast": [
+        "mask",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A34": {
+      "focus": "striped_skull_mask",
+      "cast": [
+        "striped_skull_mask",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M35": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A35": {
+      "focus": "patchwork_skull_rebel",
+      "cast": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M36": {
+      "focus": "mask",
+      "cast": [
+        "mask",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A36": {
+      "focus": "cap_smile_shadow",
+      "cast": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M37": {
+      "focus": "mask",
+      "cast": [
+        "mask",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A37": {
+      "focus": "crown",
+      "cast": [
+        "crown",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M38": {
+      "focus": "skeptic",
+      "cast": [
+        "skeptic",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A38": {
+      "focus": "shadow",
+      "cast": [
+        "shadow",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M39": {
+      "focus": "friendly",
+      "cast": [
+        "friendly",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A39": {
+      "focus": "beanie_charmer",
+      "cast": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M40": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A40": {
+      "focus": "flower_skeptic_crimson",
+      "cast": [
+        "flower_skeptic_crimson",
+        "terminal"
+      ],
+      "background": "pink_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M41": {
+      "focus": "spiked_knight_analyst",
+      "cast": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A41": {
+      "focus": "blue_demon_trickster",
+      "cast": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M42": {
+      "focus": "skeptic",
+      "cast": [
+        "skeptic",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A42": {
+      "focus": "visor_commander",
+      "cast": [
+        "visor_commander",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M43": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A43": {
+      "focus": "clown",
+      "cast": [
+        "clown",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M44": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A44": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M45": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A45": {
+      "focus": "cap_smile_shadow",
+      "cast": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M46": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A46": {
+      "focus": "clown",
+      "cast": [
+        "clown",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M47": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A47": {
+      "focus": "spiked_knight_analyst",
+      "cast": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M48": {
+      "focus": "joker",
+      "cast": [
+        "joker",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A48": {
+      "focus": "orange_jacket_friendly",
+      "cast": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M49": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A49": {
+      "focus": "striped_skull_mask",
+      "cast": [
+        "striped_skull_mask",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M50": {
+      "focus": "friendly",
+      "cast": [
+        "friendly",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A50": {
+      "focus": "flower_skeptic_crimson",
+      "cast": [
+        "flower_skeptic_crimson",
+        "terminal"
+      ],
+      "background": "pink_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M51": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A51": {
+      "focus": "blue_demon_trickster",
+      "cast": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M52": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A52": {
+      "focus": "orange_jacket_friendly",
+      "cast": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M53": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A53": {
+      "focus": "patchwork_skull_rebel",
+      "cast": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M54": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A54": {
+      "focus": "skater_joker",
+      "cast": [
+        "skater_joker",
+        "terminal"
+      ],
+      "background": "neuro_lab",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M55": {
+      "focus": "trickster",
+      "cast": [
+        "trickster",
+        "terminal"
+      ],
+      "background": "final_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A55": {
+      "focus": "beanie_charmer",
+      "cast": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M56": {
+      "focus": "mask",
+      "cast": [
+        "mask",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A56": {
+      "focus": "shadow",
+      "cast": [
+        "shadow",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M57": {
+      "focus": "skeptic",
+      "cast": [
+        "skeptic",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A57": {
+      "focus": "spiked_knight_analyst",
+      "cast": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M58": {
+      "focus": "trickster",
+      "cast": [
+        "trickster",
+        "terminal"
+      ],
+      "background": "final_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A58": {
+      "focus": "visor_commander",
+      "cast": [
+        "visor_commander",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M59": {
+      "focus": "trickster",
+      "cast": [
+        "trickster",
+        "terminal"
+      ],
+      "background": "final_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A59": {
+      "focus": "cap_smile_shadow",
+      "cast": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "M60": {
+      "focus": "terminal_plush_ivory",
+      "cast": [
+        "terminal_plush_ivory",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "A60": {
+      "focus": "terminal",
+      "cast": [
+        "terminal"
+      ],
+      "background": "terminal_dark",
+      "layout": "dialogue",
+      "entry_shot": "terminal_device",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B01": {
+      "focus": "friendly",
+      "cast": [
+        "friendly",
+        "joker",
+        "analyst",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B02": {
+      "focus": "crown",
+      "cast": [
+        "crown",
+        "beanie_charmer",
+        "patchwork_skull_rebel",
+        "opportunist",
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B03": {
+      "focus": "terminal",
+      "cast": [
+        "terminal",
+        "skeptic",
+        "skater_joker",
+        "spiked_knight_analyst",
+        "impulse",
+        "terminal_plush_ivory"
+      ],
+      "background": "terminal_dark",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B04": {
+      "focus": "analyst",
+      "cast": [
+        "analyst",
+        "paradox",
+        "opportunist",
+        "skeptic",
+        "crown",
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B05": {
+      "focus": "opportunist",
+      "cast": [
+        "opportunist",
+        "cap_smile_shadow",
+        "blue_demon_trickster",
+        "analyst",
+        "crown",
+        "heart",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B06": {
+      "focus": "charmer",
+      "cast": [
+        "charmer",
+        "visor_commander",
+        "pink_victim_mask",
+        "mask",
+        "joker",
+        "friendly",
+        "striped_skull_mask",
+        "blue_demon_trickster",
+        "beanie_charmer",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B07": {
+      "focus": "skeptic",
+      "cast": [
+        "skeptic",
+        "friendly",
+        "cap_smile_shadow",
+        "shadow",
+        "striped_skull_mask",
+        "flower_skeptic_crimson",
+        "analyst",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B08": {
+      "focus": "orange_jacket_friendly",
+      "cast": [
+        "orange_jacket_friendly",
+        "joker",
+        "clown",
+        "beanie_charmer",
+        "analyst",
+        "skater_joker",
+        "friendly",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B09": {
+      "focus": "paradox",
+      "cast": [
+        "paradox",
+        "crown",
+        "flower_skeptic_crimson",
+        "clown",
+        "friendly",
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "B10": {
+      "focus": "terminal",
+      "cast": [
+        "terminal",
+        "friendly",
+        "orange_jacket_friendly",
+        "crown",
+        "charmer",
+        "analyst",
+        "visor_commander",
+        "opportunist",
+        "pink_victim_mask",
+        "mask",
+        "shadow",
+        "striped_skull_mask",
+        "blue_demon_trickster",
+        "beanie_charmer",
+        "spiked_knight_analyst",
+        "skeptic",
+        "paradox",
+        "joker",
+        "patchwork_skull_rebel",
+        "terminal_plush_ivory"
+      ],
+      "background": "final_stage",
+      "layout": "boss_sequence",
+      "entry_shot": "ensemble",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E01": {
+      "focus": "heart",
+      "cast": [
+        "heart",
+        "terminal"
+      ],
+      "background": "pink_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E02": {
+      "focus": "crown",
+      "cast": [
+        "crown",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E03": {
+      "focus": "impulse",
+      "cast": [
+        "impulse",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E04": {
+      "focus": "clown",
+      "cast": [
+        "clown",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E05": {
+      "focus": "shadow",
+      "cast": [
+        "shadow",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E06": {
+      "focus": "heart",
+      "cast": [
+        "heart",
+        "terminal"
+      ],
+      "background": "pink_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E07": {
+      "focus": "crown",
+      "cast": [
+        "crown",
+        "terminal"
+      ],
+      "background": "amber_room",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E08": {
+      "focus": "clown",
+      "cast": [
+        "clown",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E09": {
+      "focus": "impulse",
+      "cast": [
+        "impulse",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "E10": {
+      "focus": "shadow",
+      "cast": [
+        "shadow",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X01": {
+      "focus": "terminal_plush_ivory",
+      "cast": [
+        "terminal_plush_ivory",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X02": {
+      "focus": "flower_skeptic_crimson",
+      "cast": [
+        "flower_skeptic_crimson",
+        "terminal"
+      ],
+      "background": "pink_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X03": {
+      "focus": "cap_smile_shadow",
+      "cast": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "background": "graphite",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X04": {
+      "focus": "patchwork_skull_rebel",
+      "cast": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X05": {
+      "focus": "pink_victim_mask",
+      "cast": [
+        "pink_victim_mask",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "torso_closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X06": {
+      "focus": "neon_goblin_charmer",
+      "cast": [
+        "neon_goblin_charmer",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X07": {
+      "focus": "blue_demon_trickster",
+      "cast": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "background": "black_stage",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X08": {
+      "focus": "striped_skull_mask",
+      "cast": [
+        "striped_skull_mask",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X09": {
+      "focus": "visor_commander",
+      "cast": [
+        "visor_commander",
+        "terminal"
+      ],
+      "background": "silver_studio",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X10": {
+      "focus": "spiked_knight_analyst",
+      "cast": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X11": {
+      "focus": "beanie_charmer",
+      "cast": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "background": "blue_glass",
+      "layout": "dialogue",
+      "entry_shot": "closeup",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X12": {
+      "focus": "orange_jacket_friendly",
+      "cast": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "background": "white_studio",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    },
+    "X13": {
+      "focus": "skater_joker",
+      "cast": [
+        "skater_joker",
+        "terminal"
+      ],
+      "background": "neuro_lab",
+      "layout": "dialogue",
+      "entry_shot": "full_body",
+      "speaking_shot": "speaker_profile",
+      "reaction_shot": "speaker_profile",
+      "transition": "cut_or_220ms_crossfade",
+      "camera_policy": "fit_set_envelope",
+      "dialogue_overlay": "below_stage",
+      "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+    }
+  },
+  "other_screens": {
+    "home": {
+      "layout": "terminal_device",
+      "background": "terminal_dark",
+      "shot": "device_medium",
+      "notes": "Physical device is interactive menu; fit entire device, cables may continue offscreen intentionally; pixel face reflects last mission only and can be disabled."
+    },
+    "arena": {
+      "layout": "duel",
+      "background": "graphite",
+      "shot": "ensemble_then_closeup"
+    },
+    "unmask": {
+      "layout": "evidence_board",
+      "background": "graphite",
+      "shot": "evidence_then_closeup"
+    },
+    "neuro_lab": {
+      "layout": "task_focus",
+      "background": "neuro_lab",
+      "shot": "small_mascot_or_none"
+    },
+    "archive": {
+      "layout": "reading",
+      "background": "white_studio",
+      "shot": "small_mascot_or_none"
+    },
+    "debrief": {
+      "layout": "terminal_device",
+      "background": "terminal_dark",
+      "shot": "device_medium"
+    }
+  },
+  "directing_rules": {
+    "false_impression": "Never bind morality or manipulation role to appearance. Cute, stylish, full-body or attractive characters may manipulate, guilt-trip or hide motives; demonic or severe-looking characters may be honest and fair.",
+    "expansion_pack_use": "Use new expansion characters as situational cast, bonus episodes, chapter flavor NPCs, or alternates. Keep large closeups or torso framing; full-body only when body language matters."
+  }
+}

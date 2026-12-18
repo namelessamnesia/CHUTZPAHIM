@@ -1,0 +1,2933 @@
+{
+  "version": "1.0",
+  "project": "CHUTZPAH",
+  "asset_count": 172,
+  "format": "WebP lossless with alpha",
+  "asset_root": "assets",
+  "assets": [
+    {
+      "id": "01_retro_macro_console/console_9_keys",
+      "path": "assets/01_retro_macro_console/console_9_keys.webp",
+      "pack": "01_retro_macro_console",
+      "name": "console_9_keys",
+      "width": 364,
+      "height": 459,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        26,
+        50,
+        368,
+        488
+      ],
+      "bytes": 144102
+    },
+    {
+      "id": "01_retro_macro_console/console_8_keys",
+      "path": "assets/01_retro_macro_console/console_8_keys.webp",
+      "pack": "01_retro_macro_console",
+      "name": "console_8_keys",
+      "width": 403,
+      "height": 402,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        396,
+        75,
+        778,
+        456
+      ],
+      "bytes": 142806
+    },
+    {
+      "id": "01_retro_macro_console/console_wide_keys",
+      "path": "assets/01_retro_macro_console/console_wide_keys.webp",
+      "pack": "01_retro_macro_console",
+      "name": "console_wide_keys",
+      "width": 377,
+      "height": 454,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        809,
+        56,
+        1166,
+        488
+      ],
+      "bytes": 141824
+    },
+    {
+      "id": "01_retro_macro_console/key_cream",
+      "path": "assets/01_retro_macro_console/key_cream.webp",
+      "pack": "01_retro_macro_console",
+      "name": "key_cream",
+      "width": 231,
+      "height": 233,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        69,
+        550,
+        280,
+        762
+      ],
+      "bytes": 38348
+    },
+    {
+      "id": "01_retro_macro_console/key_blue",
+      "path": "assets/01_retro_macro_console/key_blue.webp",
+      "pack": "01_retro_macro_console",
+      "name": "key_blue",
+      "width": 232,
+      "height": 234,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        353,
+        550,
+        564,
+        762
+      ],
+      "bytes": 41438
+    },
+    {
+      "id": "01_retro_macro_console/key_yellow",
+      "path": "assets/01_retro_macro_console/key_yellow.webp",
+      "pack": "01_retro_macro_console",
+      "name": "key_yellow",
+      "width": 230,
+      "height": 233,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        635,
+        550,
+        844,
+        762
+      ],
+      "bytes": 40618
+    },
+    {
+      "id": "01_retro_macro_console/key_green",
+      "path": "assets/01_retro_macro_console/key_green.webp",
+      "pack": "01_retro_macro_console",
+      "name": "key_green",
+      "width": 232,
+      "height": 233,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        917,
+        550,
+        1128,
+        762
+      ],
+      "bytes": 43702
+    },
+    {
+      "id": "01_retro_macro_console/answer_lilac",
+      "path": "assets/01_retro_macro_console/answer_lilac.webp",
+      "pack": "01_retro_macro_console",
+      "name": "answer_lilac",
+      "width": 379,
+      "height": 189,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        37,
+        819,
+        394,
+        988
+      ],
+      "bytes": 51128
+    },
+    {
+      "id": "01_retro_macro_console/answer_cream",
+      "path": "assets/01_retro_macro_console/answer_cream.webp",
+      "pack": "01_retro_macro_console",
+      "name": "answer_cream",
+      "width": 377,
+      "height": 189,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        421,
+        819,
+        778,
+        988
+      ],
+      "bytes": 48334
+    },
+    {
+      "id": "01_retro_macro_console/answer_coral",
+      "path": "assets/01_retro_macro_console/answer_coral.webp",
+      "pack": "01_retro_macro_console",
+      "name": "answer_coral",
+      "width": 383,
+      "height": 189,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        804,
+        819,
+        1167,
+        988
+      ],
+      "bytes": 55156
+    },
+    {
+      "id": "01_retro_macro_console/dial_blue_ring",
+      "path": "assets/01_retro_macro_console/dial_blue_ring.webp",
+      "pack": "01_retro_macro_console",
+      "name": "dial_blue_ring",
+      "width": 247,
+      "height": 255,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        167,
+        1046,
+        393,
+        1280
+      ],
+      "bytes": 49076
+    },
+    {
+      "id": "01_retro_macro_console/display_dot_matrix",
+      "path": "assets/01_retro_macro_console/display_dot_matrix.webp",
+      "pack": "01_retro_macro_console",
+      "name": "display_dot_matrix",
+      "width": 525,
+      "height": 228,
+      "format": "webp_lossless",
+      "source_sheet": "01_retro_macro_console.png",
+      "source_core_bbox_xyxy": [
+        511,
+        1059,
+        1014,
+        1267
+      ],
+      "bytes": 99094
+    },
+    {
+      "id": "02_plush_crystal/plush_home",
+      "path": "assets/02_plush_crystal/plush_home.webp",
+      "pack": "02_plush_crystal",
+      "name": "plush_home",
+      "width": 277,
+      "height": 284,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        62,
+        34,
+        309,
+        285
+      ],
+      "bytes": 88258
+    },
+    {
+      "id": "02_plush_crystal/plush_dialogue",
+      "path": "assets/02_plush_crystal/plush_dialogue.webp",
+      "pack": "02_plush_crystal",
+      "name": "plush_dialogue",
+      "width": 277,
+      "height": 284,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        373,
+        35,
+        619,
+        286
+      ],
+      "bytes": 88858
+    },
+    {
+      "id": "02_plush_crystal/plush_search",
+      "path": "assets/02_plush_crystal/plush_search.webp",
+      "pack": "02_plush_crystal",
+      "name": "plush_search",
+      "width": 277,
+      "height": 284,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        685,
+        34,
+        931,
+        285
+      ],
+      "bytes": 87410
+    },
+    {
+      "id": "02_plush_crystal/plush_settings",
+      "path": "assets/02_plush_crystal/plush_settings.webp",
+      "pack": "02_plush_crystal",
+      "name": "plush_settings",
+      "width": 279,
+      "height": 284,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        998,
+        34,
+        1245,
+        285
+      ],
+      "bytes": 88828
+    },
+    {
+      "id": "02_plush_crystal/glass_confirm",
+      "path": "assets/02_plush_crystal/glass_confirm.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_confirm",
+      "width": 286,
+      "height": 290,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        57,
+        319,
+        311,
+        576
+      ],
+      "bytes": 74484
+    },
+    {
+      "id": "02_plush_crystal/glass_back",
+      "path": "assets/02_plush_crystal/glass_back.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_back",
+      "width": 286,
+      "height": 290,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        368,
+        319,
+        622,
+        576
+      ],
+      "bytes": 75452
+    },
+    {
+      "id": "02_plush_crystal/glass_eye",
+      "path": "assets/02_plush_crystal/glass_eye.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_eye",
+      "width": 289,
+      "height": 291,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        681,
+        318,
+        938,
+        576
+      ],
+      "bytes": 79240
+    },
+    {
+      "id": "02_plush_crystal/glass_unlock",
+      "path": "assets/02_plush_crystal/glass_unlock.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_unlock",
+      "width": 289,
+      "height": 291,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        995,
+        318,
+        1252,
+        576
+      ],
+      "bytes": 77138
+    },
+    {
+      "id": "02_plush_crystal/plush_answer_cream",
+      "path": "assets/02_plush_crystal/plush_answer_cream.webp",
+      "pack": "02_plush_crystal",
+      "name": "plush_answer_cream",
+      "width": 345,
+      "height": 180,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        18,
+        618,
+        336,
+        764
+      ],
+      "bytes": 75962
+    },
+    {
+      "id": "02_plush_crystal/plush_answer_teal",
+      "path": "assets/02_plush_crystal/plush_answer_teal.webp",
+      "pack": "02_plush_crystal",
+      "name": "plush_answer_teal",
+      "width": 336,
+      "height": 179,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        342,
+        618,
+        656,
+        764
+      ],
+      "bytes": 81852
+    },
+    {
+      "id": "02_plush_crystal/glass_answer_amber",
+      "path": "assets/02_plush_crystal/glass_answer_amber.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_answer_amber",
+      "width": 330,
+      "height": 176,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        662,
+        620,
+        967,
+        762
+      ],
+      "bytes": 55118
+    },
+    {
+      "id": "02_plush_crystal/glass_answer_teal",
+      "path": "assets/02_plush_crystal/glass_answer_teal.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_answer_teal",
+      "width": 348,
+      "height": 178,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        977,
+        618,
+        1294,
+        762
+      ],
+      "bytes": 58316
+    },
+    {
+      "id": "02_plush_crystal/plush_card",
+      "path": "assets/02_plush_crystal/plush_card.webp",
+      "pack": "02_plush_crystal",
+      "name": "plush_card",
+      "width": 390,
+      "height": 372,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        34,
+        808,
+        391,
+        1153
+      ],
+      "bytes": 198238
+    },
+    {
+      "id": "02_plush_crystal/glass_vertical_slider",
+      "path": "assets/02_plush_crystal/glass_vertical_slider.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_vertical_slider",
+      "width": 168,
+      "height": 378,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        438,
+        805,
+        574,
+        1150
+      ],
+      "bytes": 59662
+    },
+    {
+      "id": "02_plush_crystal/glass_teal_round",
+      "path": "assets/02_plush_crystal/glass_teal_round.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_teal_round",
+      "width": 234,
+      "height": 228,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        612,
+        894,
+        814,
+        1090
+      ],
+      "bytes": 47598
+    },
+    {
+      "id": "02_plush_crystal/glass_card",
+      "path": "assets/02_plush_crystal/glass_card.webp",
+      "pack": "02_plush_crystal",
+      "name": "glass_card",
+      "width": 461,
+      "height": 315,
+      "format": "webp_lossless",
+      "source_sheet": "02_plush_crystal.png",
+      "source_core_bbox_xyxy": [
+        848,
+        837,
+        1279,
+        1119
+      ],
+      "bytes": 119012
+    },
+    {
+      "id": "03_light_dark_liquid_glass/light_clear",
+      "path": "assets/03_light_dark_liquid_glass/light_clear.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "light_clear",
+      "width": 362,
+      "height": 171,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        30,
+        112,
+        372,
+        261
+      ],
+      "bytes": 53802
+    },
+    {
+      "id": "03_light_dark_liquid_glass/light_orange",
+      "path": "assets/03_light_dark_liquid_glass/light_orange.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "light_orange",
+      "width": 363,
+      "height": 171,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        390,
+        112,
+        731,
+        261
+      ],
+      "bytes": 54472
+    },
+    {
+      "id": "03_light_dark_liquid_glass/light_blue",
+      "path": "assets/03_light_dark_liquid_glass/light_blue.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "light_blue",
+      "width": 348,
+      "height": 171,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        744,
+        112,
+        1070,
+        261
+      ],
+      "bytes": 51574
+    },
+    {
+      "id": "03_light_dark_liquid_glass/light_champagne",
+      "path": "assets/03_light_dark_liquid_glass/light_champagne.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "light_champagne",
+      "width": 357,
+      "height": 171,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        1086,
+        112,
+        1422,
+        261
+      ],
+      "bytes": 54182
+    },
+    {
+      "id": "03_light_dark_liquid_glass/light_wide",
+      "path": "assets/03_light_dark_liquid_glass/light_wide.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "light_wide",
+      "width": 569,
+      "height": 158,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        25,
+        343,
+        572,
+        478
+      ],
+      "bytes": 72062
+    },
+    {
+      "id": "03_light_dark_liquid_glass/light_square",
+      "path": "assets/03_light_dark_liquid_glass/light_square.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "light_square",
+      "width": 194,
+      "height": 189,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        609,
+        324,
+        782,
+        492
+      ],
+      "bytes": 36688
+    },
+    {
+      "id": "03_light_dark_liquid_glass/light_switch_clear",
+      "path": "assets/03_light_dark_liquid_glass/light_switch_clear.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "light_switch_clear",
+      "width": 293,
+      "height": 158,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        822,
+        343,
+        1094,
+        479
+      ],
+      "bytes": 44114
+    },
+    {
+      "id": "03_light_dark_liquid_glass/light_switch_teal",
+      "path": "assets/03_light_dark_liquid_glass/light_switch_teal.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "light_switch_teal",
+      "width": 298,
+      "height": 158,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        1142,
+        344,
+        1420,
+        479
+      ],
+      "bytes": 45332
+    },
+    {
+      "id": "03_light_dark_liquid_glass/dark_blue",
+      "path": "assets/03_light_dark_liquid_glass/dark_blue.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "dark_blue",
+      "width": 368,
+      "height": 172,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        22,
+        564,
+        370,
+        716
+      ],
+      "bytes": 56422
+    },
+    {
+      "id": "03_light_dark_liquid_glass/dark_magenta_orange",
+      "path": "assets/03_light_dark_liquid_glass/dark_magenta_orange.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "dark_magenta_orange",
+      "width": 364,
+      "height": 171,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        388,
+        564,
+        731,
+        714
+      ],
+      "bytes": 57854
+    },
+    {
+      "id": "03_light_dark_liquid_glass/dark_green_gold",
+      "path": "assets/03_light_dark_liquid_glass/dark_green_gold.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "dark_green_gold",
+      "width": 351,
+      "height": 169,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        747,
+        564,
+        1076,
+        714
+      ],
+      "bytes": 57138
+    },
+    {
+      "id": "03_light_dark_liquid_glass/dark_purple",
+      "path": "assets/03_light_dark_liquid_glass/dark_purple.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "dark_purple",
+      "width": 360,
+      "height": 170,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        1088,
+        564,
+        1426,
+        714
+      ],
+      "bytes": 55846
+    },
+    {
+      "id": "03_light_dark_liquid_glass/dark_wide",
+      "path": "assets/03_light_dark_liquid_glass/dark_wide.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "dark_wide",
+      "width": 530,
+      "height": 155,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        31,
+        819,
+        540,
+        954
+      ],
+      "bytes": 64074
+    },
+    {
+      "id": "03_light_dark_liquid_glass/dark_card",
+      "path": "assets/03_light_dark_liquid_glass/dark_card.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "dark_card",
+      "width": 322,
+      "height": 228,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        563,
+        779,
+        865,
+        987
+      ],
+      "bytes": 56186
+    },
+    {
+      "id": "03_light_dark_liquid_glass/dark_switch_blue",
+      "path": "assets/03_light_dark_liquid_glass/dark_switch_blue.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "dark_switch_blue",
+      "width": 314,
+      "height": 155,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        888,
+        819,
+        1181,
+        953
+      ],
+      "bytes": 47252
+    },
+    {
+      "id": "03_light_dark_liquid_glass/dark_square",
+      "path": "assets/03_light_dark_liquid_glass/dark_square.webp",
+      "pack": "03_light_dark_liquid_glass",
+      "name": "dark_square",
+      "width": 226,
+      "height": 224,
+      "format": "webp_lossless",
+      "source_sheet": "03_light_dark_liquid_glass.png",
+      "source_core_bbox_xyxy": [
+        1206,
+        783,
+        1412,
+        985
+      ],
+      "bytes": 41454
+    },
+    {
+      "id": "04_lime_pixel_keycaps/face_happy",
+      "path": "assets/04_lime_pixel_keycaps/face_happy.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "face_happy",
+      "width": 291,
+      "height": 298,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        49,
+        32,
+        320,
+        310
+      ],
+      "bytes": 70588
+    },
+    {
+      "id": "04_lime_pixel_keycaps/face_neutral",
+      "path": "assets/04_lime_pixel_keycaps/face_neutral.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "face_neutral",
+      "width": 290,
+      "height": 299,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        346,
+        32,
+        617,
+        310
+      ],
+      "bytes": 69402
+    },
+    {
+      "id": "04_lime_pixel_keycaps/face_sad",
+      "path": "assets/04_lime_pixel_keycaps/face_sad.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "face_sad",
+      "width": 293,
+      "height": 299,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        644,
+        32,
+        917,
+        310
+      ],
+      "bytes": 70460
+    },
+    {
+      "id": "04_lime_pixel_keycaps/face_confused",
+      "path": "assets/04_lime_pixel_keycaps/face_confused.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "face_confused",
+      "width": 290,
+      "height": 299,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        943,
+        32,
+        1214,
+        310
+      ],
+      "bytes": 70176
+    },
+    {
+      "id": "04_lime_pixel_keycaps/face_angry",
+      "path": "assets/04_lime_pixel_keycaps/face_angry.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "face_angry",
+      "width": 290,
+      "height": 296,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        49,
+        334,
+        319,
+        611
+      ],
+      "bytes": 70542
+    },
+    {
+      "id": "04_lime_pixel_keycaps/face_surprised",
+      "path": "assets/04_lime_pixel_keycaps/face_surprised.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "face_surprised",
+      "width": 290,
+      "height": 296,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        346,
+        334,
+        617,
+        611
+      ],
+      "bytes": 71002
+    },
+    {
+      "id": "04_lime_pixel_keycaps/face_smile",
+      "path": "assets/04_lime_pixel_keycaps/face_smile.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "face_smile",
+      "width": 292,
+      "height": 296,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        644,
+        334,
+        917,
+        611
+      ],
+      "bytes": 71124
+    },
+    {
+      "id": "04_lime_pixel_keycaps/face_wink",
+      "path": "assets/04_lime_pixel_keycaps/face_wink.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "face_wink",
+      "width": 292,
+      "height": 296,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        943,
+        334,
+        1215,
+        610
+      ],
+      "bytes": 70530
+    },
+    {
+      "id": "04_lime_pixel_keycaps/play",
+      "path": "assets/04_lime_pixel_keycaps/play.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "play",
+      "width": 291,
+      "height": 297,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        48,
+        634,
+        320,
+        911
+      ],
+      "bytes": 70172
+    },
+    {
+      "id": "04_lime_pixel_keycaps/back",
+      "path": "assets/04_lime_pixel_keycaps/back.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "back",
+      "width": 291,
+      "height": 297,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        346,
+        634,
+        618,
+        911
+      ],
+      "bytes": 70426
+    },
+    {
+      "id": "04_lime_pixel_keycaps/confirm",
+      "path": "assets/04_lime_pixel_keycaps/confirm.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "confirm",
+      "width": 292,
+      "height": 297,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        645,
+        634,
+        917,
+        911
+      ],
+      "bytes": 70736
+    },
+    {
+      "id": "04_lime_pixel_keycaps/cancel",
+      "path": "assets/04_lime_pixel_keycaps/cancel.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "cancel",
+      "width": 291,
+      "height": 297,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        943,
+        634,
+        1215,
+        911
+      ],
+      "bytes": 70938
+    },
+    {
+      "id": "04_lime_pixel_keycaps/question",
+      "path": "assets/04_lime_pixel_keycaps/question.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "question",
+      "width": 292,
+      "height": 299,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        48,
+        937,
+        321,
+        1215
+      ],
+      "bytes": 70744
+    },
+    {
+      "id": "04_lime_pixel_keycaps/pause",
+      "path": "assets/04_lime_pixel_keycaps/pause.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "pause",
+      "width": 291,
+      "height": 299,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        347,
+        937,
+        618,
+        1215
+      ],
+      "bytes": 69922
+    },
+    {
+      "id": "04_lime_pixel_keycaps/retry",
+      "path": "assets/04_lime_pixel_keycaps/retry.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "retry",
+      "width": 293,
+      "height": 299,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        644,
+        937,
+        918,
+        1215
+      ],
+      "bytes": 71526
+    },
+    {
+      "id": "04_lime_pixel_keycaps/blank",
+      "path": "assets/04_lime_pixel_keycaps/blank.webp",
+      "pack": "04_lime_pixel_keycaps",
+      "name": "blank",
+      "width": 293,
+      "height": 299,
+      "format": "webp_lossless",
+      "source_sheet": "04_lime_pixel_keycaps.png",
+      "source_core_bbox_xyxy": [
+        943,
+        937,
+        1215,
+        1215
+      ],
+      "bytes": 69682
+    },
+    {
+      "id": "05_mechanical_keycap_variants/molded_run_orange",
+      "path": "assets/05_mechanical_keycap_variants/molded_run_orange.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "molded_run_orange",
+      "width": 305,
+      "height": 324,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        54,
+        15,
+        339,
+        321
+      ],
+      "bytes": 63648
+    },
+    {
+      "id": "05_mechanical_keycap_variants/molded_smile_lilac",
+      "path": "assets/05_mechanical_keycap_variants/molded_smile_lilac.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "molded_smile_lilac",
+      "width": 305,
+      "height": 318,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        356,
+        19,
+        640,
+        319
+      ],
+      "bytes": 62658
+    },
+    {
+      "id": "05_mechanical_keycap_variants/molded_spiral_purple",
+      "path": "assets/05_mechanical_keycap_variants/molded_spiral_purple.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "molded_spiral_purple",
+      "width": 312,
+      "height": 327,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        658,
+        11,
+        949,
+        320
+      ],
+      "bytes": 70890
+    },
+    {
+      "id": "05_mechanical_keycap_variants/molded_arrow_cream",
+      "path": "assets/05_mechanical_keycap_variants/molded_arrow_cream.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "molded_arrow_cream",
+      "width": 303,
+      "height": 320,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        963,
+        17,
+        1247,
+        320
+      ],
+      "bytes": 52496
+    },
+    {
+      "id": "05_mechanical_keycap_variants/glossy_chat_red",
+      "path": "assets/05_mechanical_keycap_variants/glossy_chat_red.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "glossy_chat_red",
+      "width": 307,
+      "height": 280,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        46,
+        339,
+        331,
+        598
+      ],
+      "bytes": 72266
+    },
+    {
+      "id": "05_mechanical_keycap_variants/glossy_announce_cyan",
+      "path": "assets/05_mechanical_keycap_variants/glossy_announce_cyan.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "glossy_announce_cyan",
+      "width": 303,
+      "height": 282,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        350,
+        340,
+        633,
+        602
+      ],
+      "bytes": 73490
+    },
+    {
+      "id": "05_mechanical_keycap_variants/glossy_idea_navy",
+      "path": "assets/05_mechanical_keycap_variants/glossy_idea_navy.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "glossy_idea_navy",
+      "width": 305,
+      "height": 281,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        652,
+        340,
+        936,
+        601
+      ],
+      "bytes": 71694
+    },
+    {
+      "id": "05_mechanical_keycap_variants/glossy_chart_red",
+      "path": "assets/05_mechanical_keycap_variants/glossy_chart_red.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "glossy_chart_red",
+      "width": 305,
+      "height": 283,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        956,
+        340,
+        1242,
+        602
+      ],
+      "bytes": 71858
+    },
+    {
+      "id": "05_mechanical_keycap_variants/classic_ask_black",
+      "path": "assets/05_mechanical_keycap_variants/classic_ask_black.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "classic_ask_black",
+      "width": 335,
+      "height": 298,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        29,
+        615,
+        344,
+        893
+      ],
+      "bytes": 82076
+    },
+    {
+      "id": "05_mechanical_keycap_variants/classic_check_cream",
+      "path": "assets/05_mechanical_keycap_variants/classic_check_cream.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "classic_check_cream",
+      "width": 340,
+      "height": 301,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        333,
+        615,
+        651,
+        895
+      ],
+      "bytes": 68096
+    },
+    {
+      "id": "05_mechanical_keycap_variants/classic_wait_red",
+      "path": "assets/05_mechanical_keycap_variants/classic_wait_red.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "classic_wait_red",
+      "width": 336,
+      "height": 300,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        634,
+        616,
+        949,
+        895
+      ],
+      "bytes": 89850
+    },
+    {
+      "id": "05_mechanical_keycap_variants/classic_next_clear",
+      "path": "assets/05_mechanical_keycap_variants/classic_next_clear.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "classic_next_clear",
+      "width": 339,
+      "height": 303,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        946,
+        615,
+        1263,
+        897
+      ],
+      "bytes": 78174
+    },
+    {
+      "id": "05_mechanical_keycap_variants/contrast_back_black",
+      "path": "assets/05_mechanical_keycap_variants/contrast_back_black.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "contrast_back_black",
+      "width": 338,
+      "height": 313,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        26,
+        906,
+        343,
+        1201
+      ],
+      "bytes": 87472
+    },
+    {
+      "id": "05_mechanical_keycap_variants/contrast_end_cream",
+      "path": "assets/05_mechanical_keycap_variants/contrast_end_cream.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "contrast_end_cream",
+      "width": 336,
+      "height": 314,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        327,
+        907,
+        642,
+        1203
+      ],
+      "bytes": 68522
+    },
+    {
+      "id": "05_mechanical_keycap_variants/contrast_happy_orange",
+      "path": "assets/05_mechanical_keycap_variants/contrast_happy_orange.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "contrast_happy_orange",
+      "width": 340,
+      "height": 312,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        628,
+        909,
+        946,
+        1204
+      ],
+      "bytes": 83736
+    },
+    {
+      "id": "05_mechanical_keycap_variants/contrast_sad_smoke",
+      "path": "assets/05_mechanical_keycap_variants/contrast_sad_smoke.webp",
+      "pack": "05_mechanical_keycap_variants",
+      "name": "contrast_sad_smoke",
+      "width": 350,
+      "height": 317,
+      "format": "webp_lossless",
+      "source_sheet": "05_mechanical_keycap_variants.png",
+      "source_core_bbox_xyxy": [
+        938,
+        909,
+        1268,
+        1207
+      ],
+      "bytes": 93720
+    },
+    {
+      "id": "06_hardware_display_transport/display_small",
+      "path": "assets/06_hardware_display_transport/display_small.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "display_small",
+      "width": 452,
+      "height": 241,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        107,
+        26,
+        539,
+        246
+      ],
+      "bytes": 72290
+    },
+    {
+      "id": "06_hardware_display_transport/display_extra_wide",
+      "path": "assets/06_hardware_display_transport/display_extra_wide.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "display_extra_wide",
+      "width": 858,
+      "height": 239,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        617,
+        28,
+        1455,
+        246
+      ],
+      "bytes": 124066
+    },
+    {
+      "id": "06_hardware_display_transport/display_square",
+      "path": "assets/06_hardware_display_transport/display_square.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "display_square",
+      "width": 343,
+      "height": 299,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        162,
+        269,
+        485,
+        547
+      ],
+      "bytes": 68726
+    },
+    {
+      "id": "06_hardware_display_transport/display_wide",
+      "path": "assets/06_hardware_display_transport/display_wide.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "display_wide",
+      "width": 732,
+      "height": 256,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        679,
+        289,
+        1391,
+        525
+      ],
+      "bytes": 117224
+    },
+    {
+      "id": "06_hardware_display_transport/keypad_3",
+      "path": "assets/06_hardware_display_transport/keypad_3.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "keypad_3",
+      "width": 409,
+      "height": 220,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        59,
+        572,
+        448,
+        772
+      ],
+      "bytes": 72246
+    },
+    {
+      "id": "06_hardware_display_transport/keypad_4",
+      "path": "assets/06_hardware_display_transport/keypad_4.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "keypad_4",
+      "width": 496,
+      "height": 218,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        506,
+        573,
+        982,
+        771
+      ],
+      "bytes": 84636
+    },
+    {
+      "id": "06_hardware_display_transport/transport_group",
+      "path": "assets/06_hardware_display_transport/transport_group.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "transport_group",
+      "width": 466,
+      "height": 216,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        1037,
+        569,
+        1483,
+        765
+      ],
+      "bytes": 76484
+    },
+    {
+      "id": "06_hardware_display_transport/play_green",
+      "path": "assets/06_hardware_display_transport/play_green.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "play_green",
+      "width": 179,
+      "height": 184,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        62,
+        827,
+        221,
+        991
+      ],
+      "bytes": 23854
+    },
+    {
+      "id": "06_hardware_display_transport/pause_yellow",
+      "path": "assets/06_hardware_display_transport/pause_yellow.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "pause_yellow",
+      "width": 177,
+      "height": 184,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        258,
+        827,
+        415,
+        991
+      ],
+      "bytes": 24036
+    },
+    {
+      "id": "06_hardware_display_transport/stop_red",
+      "path": "assets/06_hardware_display_transport/stop_red.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "stop_red",
+      "width": 177,
+      "height": 184,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        452,
+        827,
+        609,
+        991
+      ],
+      "bytes": 22850
+    },
+    {
+      "id": "06_hardware_display_transport/enter_black",
+      "path": "assets/06_hardware_display_transport/enter_black.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "enter_black",
+      "width": 178,
+      "height": 183,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        645,
+        827,
+        803,
+        991
+      ],
+      "bytes": 24790
+    },
+    {
+      "id": "06_hardware_display_transport/cable_magenta",
+      "path": "assets/06_hardware_display_transport/cable_magenta.webp",
+      "pack": "06_hardware_display_transport",
+      "name": "cable_magenta",
+      "width": 629,
+      "height": 214,
+      "format": "webp_lossless",
+      "source_sheet": "06_hardware_display_transport.png",
+      "source_core_bbox_xyxy": [
+        866,
+        809,
+        1476,
+        1003
+      ],
+      "bytes": 91094
+    },
+    {
+      "id": "07_robot_expressions/friendly",
+      "path": "assets/07_robot_expressions/friendly.webp",
+      "pack": "07_robot_expressions",
+      "name": "friendly",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        31,
+        38,
+        335,
+        320
+      ],
+      "bytes": 69840
+    },
+    {
+      "id": "07_robot_expressions/happy",
+      "path": "assets/07_robot_expressions/happy.webp",
+      "pack": "07_robot_expressions",
+      "name": "happy",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        393,
+        38,
+        697,
+        320
+      ],
+      "bytes": 67248
+    },
+    {
+      "id": "07_robot_expressions/laughing",
+      "path": "assets/07_robot_expressions/laughing.webp",
+      "pack": "07_robot_expressions",
+      "name": "laughing",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        755,
+        38,
+        1059,
+        320
+      ],
+      "bytes": 69206
+    },
+    {
+      "id": "07_robot_expressions/skeptical",
+      "path": "assets/07_robot_expressions/skeptical.webp",
+      "pack": "07_robot_expressions",
+      "name": "skeptical",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        1117,
+        38,
+        1421,
+        320
+      ],
+      "bytes": 67706
+    },
+    {
+      "id": "07_robot_expressions/mischievous",
+      "path": "assets/07_robot_expressions/mischievous.webp",
+      "pack": "07_robot_expressions",
+      "name": "mischievous",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        31,
+        402,
+        335,
+        682
+      ],
+      "bytes": 68334
+    },
+    {
+      "id": "07_robot_expressions/bored",
+      "path": "assets/07_robot_expressions/bored.webp",
+      "pack": "07_robot_expressions",
+      "name": "bored",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        393,
+        401,
+        697,
+        682
+      ],
+      "bytes": 66906
+    },
+    {
+      "id": "07_robot_expressions/sad",
+      "path": "assets/07_robot_expressions/sad.webp",
+      "pack": "07_robot_expressions",
+      "name": "sad",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        755,
+        401,
+        1059,
+        682
+      ],
+      "bytes": 66934
+    },
+    {
+      "id": "07_robot_expressions/error",
+      "path": "assets/07_robot_expressions/error.webp",
+      "pack": "07_robot_expressions",
+      "name": "error",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        1117,
+        401,
+        1421,
+        682
+      ],
+      "bytes": 67608
+    },
+    {
+      "id": "07_robot_expressions/angry",
+      "path": "assets/07_robot_expressions/angry.webp",
+      "pack": "07_robot_expressions",
+      "name": "angry",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        31,
+        763,
+        335,
+        1044
+      ],
+      "bytes": 67400
+    },
+    {
+      "id": "07_robot_expressions/surprised",
+      "path": "assets/07_robot_expressions/surprised.webp",
+      "pack": "07_robot_expressions",
+      "name": "surprised",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        393,
+        763,
+        697,
+        1044
+      ],
+      "bytes": 68818
+    },
+    {
+      "id": "07_robot_expressions/confused",
+      "path": "assets/07_robot_expressions/confused.webp",
+      "pack": "07_robot_expressions",
+      "name": "confused",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        755,
+        763,
+        1059,
+        1044
+      ],
+      "bytes": 67820
+    },
+    {
+      "id": "07_robot_expressions/questioning",
+      "path": "assets/07_robot_expressions/questioning.webp",
+      "pack": "07_robot_expressions",
+      "name": "questioning",
+      "width": 324,
+      "height": 302,
+      "format": "webp_lossless",
+      "source_sheet": "07_robot_expressions.png",
+      "source_core_bbox_xyxy": [
+        1117,
+        763,
+        1421,
+        1044
+      ],
+      "bytes": 68004
+    },
+    {
+      "id": "08_charcoal_inset/lock",
+      "path": "assets/08_charcoal_inset/lock.webp",
+      "pack": "08_charcoal_inset",
+      "name": "lock",
+      "width": 282,
+      "height": 284,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        56,
+        82,
+        318,
+        347
+      ],
+      "bytes": 53312
+    },
+    {
+      "id": "08_charcoal_inset/unlock",
+      "path": "assets/08_charcoal_inset/unlock.webp",
+      "pack": "08_charcoal_inset",
+      "name": "unlock",
+      "width": 281,
+      "height": 285,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        354,
+        82,
+        615,
+        347
+      ],
+      "bytes": 52362
+    },
+    {
+      "id": "08_charcoal_inset/confirm",
+      "path": "assets/08_charcoal_inset/confirm.webp",
+      "pack": "08_charcoal_inset",
+      "name": "confirm",
+      "width": 281,
+      "height": 285,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        651,
+        82,
+        912,
+        347
+      ],
+      "bytes": 51596
+    },
+    {
+      "id": "08_charcoal_inset/cancel",
+      "path": "assets/08_charcoal_inset/cancel.webp",
+      "pack": "08_charcoal_inset",
+      "name": "cancel",
+      "width": 284,
+      "height": 285,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        948,
+        82,
+        1211,
+        347
+      ],
+      "bytes": 52930
+    },
+    {
+      "id": "08_charcoal_inset/eye",
+      "path": "assets/08_charcoal_inset/eye.webp",
+      "pack": "08_charcoal_inset",
+      "name": "eye",
+      "width": 284,
+      "height": 286,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        55,
+        383,
+        318,
+        649
+      ],
+      "bytes": 54100
+    },
+    {
+      "id": "08_charcoal_inset/search",
+      "path": "assets/08_charcoal_inset/search.webp",
+      "pack": "08_charcoal_inset",
+      "name": "search",
+      "width": 281,
+      "height": 286,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        353,
+        383,
+        615,
+        650
+      ],
+      "bytes": 53078
+    },
+    {
+      "id": "08_charcoal_inset/settings",
+      "path": "assets/08_charcoal_inset/settings.webp",
+      "pack": "08_charcoal_inset",
+      "name": "settings",
+      "width": 283,
+      "height": 286,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        650,
+        383,
+        912,
+        650
+      ],
+      "bytes": 53458
+    },
+    {
+      "id": "08_charcoal_inset/help",
+      "path": "assets/08_charcoal_inset/help.webp",
+      "pack": "08_charcoal_inset",
+      "name": "help",
+      "width": 285,
+      "height": 287,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        947,
+        383,
+        1211,
+        650
+      ],
+      "bytes": 53602
+    },
+    {
+      "id": "08_charcoal_inset/answer_01",
+      "path": "assets/08_charcoal_inset/answer_01.webp",
+      "pack": "08_charcoal_inset",
+      "name": "answer_01",
+      "width": 309,
+      "height": 197,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        39,
+        718,
+        326,
+        896
+      ],
+      "bytes": 38442
+    },
+    {
+      "id": "08_charcoal_inset/answer_02",
+      "path": "assets/08_charcoal_inset/answer_02.webp",
+      "pack": "08_charcoal_inset",
+      "name": "answer_02",
+      "width": 303,
+      "height": 197,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        344,
+        718,
+        626,
+        896
+      ],
+      "bytes": 37094
+    },
+    {
+      "id": "08_charcoal_inset/answer_03",
+      "path": "assets/08_charcoal_inset/answer_03.webp",
+      "pack": "08_charcoal_inset",
+      "name": "answer_03",
+      "width": 304,
+      "height": 197,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        643,
+        718,
+        927,
+        897
+      ],
+      "bytes": 37692
+    },
+    {
+      "id": "08_charcoal_inset/answer_04",
+      "path": "assets/08_charcoal_inset/answer_04.webp",
+      "pack": "08_charcoal_inset",
+      "name": "answer_04",
+      "width": 306,
+      "height": 196,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        943,
+        719,
+        1228,
+        897
+      ],
+      "bytes": 38814
+    },
+    {
+      "id": "08_charcoal_inset/text_field",
+      "path": "assets/08_charcoal_inset/text_field.webp",
+      "pack": "08_charcoal_inset",
+      "name": "text_field",
+      "width": 411,
+      "height": 200,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        40,
+        973,
+        431,
+        1152
+      ],
+      "bytes": 51802
+    },
+    {
+      "id": "08_charcoal_inset/blank_square",
+      "path": "assets/08_charcoal_inset/blank_square.webp",
+      "pack": "08_charcoal_inset",
+      "name": "blank_square",
+      "width": 224,
+      "height": 229,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        451,
+        956,
+        657,
+        1167
+      ],
+      "bytes": 32366
+    },
+    {
+      "id": "08_charcoal_inset/switch_left",
+      "path": "assets/08_charcoal_inset/switch_left.webp",
+      "pack": "08_charcoal_inset",
+      "name": "switch_left",
+      "width": 285,
+      "height": 200,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        677,
+        973,
+        941,
+        1153
+      ],
+      "bytes": 37538
+    },
+    {
+      "id": "08_charcoal_inset/switch_right",
+      "path": "assets/08_charcoal_inset/switch_right.webp",
+      "pack": "08_charcoal_inset",
+      "name": "switch_right",
+      "width": 284,
+      "height": 200,
+      "format": "webp_lossless",
+      "source_sheet": "08_charcoal_inset.png",
+      "source_core_bbox_xyxy": [
+        961,
+        972,
+        1224,
+        1153
+      ],
+      "bytes": 37900
+    },
+    {
+      "id": "09_frosted_neon_rgb/eye",
+      "path": "assets/09_frosted_neon_rgb/eye.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "eye",
+      "width": 282,
+      "height": 194,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        49,
+        83,
+        309,
+        255
+      ],
+      "bytes": 42678
+    },
+    {
+      "id": "09_frosted_neon_rgb/brain",
+      "path": "assets/09_frosted_neon_rgb/brain.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "brain",
+      "width": 276,
+      "height": 252,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        355,
+        54,
+        610,
+        283
+      ],
+      "bytes": 54334
+    },
+    {
+      "id": "09_frosted_neon_rgb/speech",
+      "path": "assets/09_frosted_neon_rgb/speech.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "speech",
+      "width": 273,
+      "height": 238,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        661,
+        60,
+        912,
+        276
+      ],
+      "bytes": 47032
+    },
+    {
+      "id": "09_frosted_neon_rgb/shield",
+      "path": "assets/09_frosted_neon_rgb/shield.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "shield",
+      "width": 250,
+      "height": 268,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        976,
+        41,
+        1203,
+        285
+      ],
+      "bytes": 46358
+    },
+    {
+      "id": "09_frosted_neon_rgb/target",
+      "path": "assets/09_frosted_neon_rgb/target.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "target",
+      "width": 262,
+      "height": 256,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        60,
+        329,
+        298,
+        563
+      ],
+      "bytes": 56202
+    },
+    {
+      "id": "09_frosted_neon_rgb/star",
+      "path": "assets/09_frosted_neon_rgb/star.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "star",
+      "width": 280,
+      "height": 260,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        348,
+        321,
+        604,
+        558
+      ],
+      "bytes": 46482
+    },
+    {
+      "id": "09_frosted_neon_rgb/heart",
+      "path": "assets/09_frosted_neon_rgb/heart.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "heart",
+      "width": 289,
+      "height": 244,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        652,
+        340,
+        917,
+        563
+      ],
+      "bytes": 49050
+    },
+    {
+      "id": "09_frosted_neon_rgb/question",
+      "path": "assets/09_frosted_neon_rgb/question.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "question",
+      "width": 200,
+      "height": 279,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        997,
+        316,
+        1174,
+        572
+      ],
+      "bytes": 37104
+    },
+    {
+      "id": "09_frosted_neon_rgb/key_confirm",
+      "path": "assets/09_frosted_neon_rgb/key_confirm.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "key_confirm",
+      "width": 288,
+      "height": 278,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        45,
+        624,
+        311,
+        879
+      ],
+      "bytes": 52732
+    },
+    {
+      "id": "09_frosted_neon_rgb/key_cancel",
+      "path": "assets/09_frosted_neon_rgb/key_cancel.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "key_cancel",
+      "width": 285,
+      "height": 278,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        346,
+        624,
+        609,
+        879
+      ],
+      "bytes": 52638
+    },
+    {
+      "id": "09_frosted_neon_rgb/key_back",
+      "path": "assets/09_frosted_neon_rgb/key_back.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "key_back",
+      "width": 290,
+      "height": 278,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        642,
+        624,
+        909,
+        880
+      ],
+      "bytes": 52330
+    },
+    {
+      "id": "09_frosted_neon_rgb/key_next",
+      "path": "assets/09_frosted_neon_rgb/key_next.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "key_next",
+      "width": 290,
+      "height": 279,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        945,
+        624,
+        1213,
+        880
+      ],
+      "bytes": 53118
+    },
+    {
+      "id": "09_frosted_neon_rgb/key_pause",
+      "path": "assets/09_frosted_neon_rgb/key_pause.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "key_pause",
+      "width": 290,
+      "height": 282,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        40,
+        922,
+        308,
+        1180
+      ],
+      "bytes": 53336
+    },
+    {
+      "id": "09_frosted_neon_rgb/key_retry",
+      "path": "assets/09_frosted_neon_rgb/key_retry.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "key_retry",
+      "width": 291,
+      "height": 282,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        340,
+        922,
+        609,
+        1180
+      ],
+      "bytes": 55032
+    },
+    {
+      "id": "09_frosted_neon_rgb/key_help",
+      "path": "assets/09_frosted_neon_rgb/key_help.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "key_help",
+      "width": 294,
+      "height": 282,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        639,
+        923,
+        910,
+        1180
+      ],
+      "bytes": 55002
+    },
+    {
+      "id": "09_frosted_neon_rgb/key_blank",
+      "path": "assets/09_frosted_neon_rgb/key_blank.webp",
+      "pack": "09_frosted_neon_rgb",
+      "name": "key_blank",
+      "width": 293,
+      "height": 281,
+      "format": "webp_lossless",
+      "source_sheet": "09_frosted_neon_rgb.png",
+      "source_core_bbox_xyxy": [
+        944,
+        923,
+        1214,
+        1180
+      ],
+      "bytes": 52536
+    },
+    {
+      "id": "10_notifications_dialogue/notice_person",
+      "path": "assets/10_notifications_dialogue/notice_person.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "notice_person",
+      "width": 766,
+      "height": 181,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        60,
+        65,
+        806,
+        227
+      ],
+      "bytes": 115912
+    },
+    {
+      "id": "10_notifications_dialogue/notice_group",
+      "path": "assets/10_notifications_dialogue/notice_group.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "notice_group",
+      "width": 766,
+      "height": 182,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        59,
+        250,
+        805,
+        412
+      ],
+      "bytes": 117608
+    },
+    {
+      "id": "10_notifications_dialogue/notice_alert",
+      "path": "assets/10_notifications_dialogue/notice_alert.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "notice_alert",
+      "width": 765,
+      "height": 181,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        60,
+        434,
+        805,
+        594
+      ],
+      "bytes": 117608
+    },
+    {
+      "id": "10_notifications_dialogue/notice_info",
+      "path": "assets/10_notifications_dialogue/notice_info.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "notice_info",
+      "width": 766,
+      "height": 179,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        60,
+        619,
+        806,
+        778
+      ],
+      "bytes": 118788
+    },
+    {
+      "id": "10_notifications_dialogue/answer_glow",
+      "path": "assets/10_notifications_dialogue/answer_glow.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "answer_glow",
+      "width": 764,
+      "height": 105,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        60,
+        814,
+        804,
+        897
+      ],
+      "bytes": 58612
+    },
+    {
+      "id": "10_notifications_dialogue/answer_plain",
+      "path": "assets/10_notifications_dialogue/answer_plain.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "answer_plain",
+      "width": 764,
+      "height": 104,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        60,
+        915,
+        804,
+        998
+      ],
+      "bytes": 59790
+    },
+    {
+      "id": "10_notifications_dialogue/speech_pair",
+      "path": "assets/10_notifications_dialogue/speech_pair.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "speech_pair",
+      "width": 457,
+      "height": 309,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        916,
+        20,
+        1353,
+        309
+      ],
+      "bytes": 75606
+    },
+    {
+      "id": "10_notifications_dialogue/speech_left",
+      "path": "assets/10_notifications_dialogue/speech_left.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "speech_left",
+      "width": 308,
+      "height": 198,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        864,
+        327,
+        1153,
+        507
+      ],
+      "bytes": 32162
+    },
+    {
+      "id": "10_notifications_dialogue/speech_right",
+      "path": "assets/10_notifications_dialogue/speech_right.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "speech_right",
+      "width": 310,
+      "height": 200,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        1185,
+        331,
+        1475,
+        513
+      ],
+      "bytes": 34070
+    },
+    {
+      "id": "10_notifications_dialogue/speech_typing",
+      "path": "assets/10_notifications_dialogue/speech_typing.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "speech_typing",
+      "width": 294,
+      "height": 194,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        865,
+        523,
+        1140,
+        699
+      ],
+      "bytes": 33510
+    },
+    {
+      "id": "10_notifications_dialogue/speech_wide_left",
+      "path": "assets/10_notifications_dialogue/speech_wide_left.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "speech_wide_left",
+      "width": 620,
+      "height": 165,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        865,
+        717,
+        1466,
+        863
+      ],
+      "bytes": 53772
+    },
+    {
+      "id": "10_notifications_dialogue/speech_wide_right",
+      "path": "assets/10_notifications_dialogue/speech_wide_right.webp",
+      "pack": "10_notifications_dialogue",
+      "name": "speech_wide_right",
+      "width": 631,
+      "height": 158,
+      "format": "webp_lossless",
+      "source_sheet": "10_notifications_dialogue.png",
+      "source_core_bbox_xyxy": [
+        868,
+        871,
+        1479,
+        1010
+      ],
+      "bytes": 53648
+    },
+    {
+      "id": "11_violet_cloud_emotions/sparkle",
+      "path": "assets/11_violet_cloud_emotions/sparkle.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "sparkle",
+      "width": 287,
+      "height": 259,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        48,
+        58,
+        313,
+        295
+      ],
+      "bytes": 54482
+    },
+    {
+      "id": "11_violet_cloud_emotions/calm",
+      "path": "assets/11_violet_cloud_emotions/calm.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "calm",
+      "width": 297,
+      "height": 246,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        354,
+        65,
+        631,
+        290
+      ],
+      "bytes": 48498
+    },
+    {
+      "id": "11_violet_cloud_emotions/dizzy",
+      "path": "assets/11_violet_cloud_emotions/dizzy.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "dizzy",
+      "width": 277,
+      "height": 249,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        682,
+        65,
+        938,
+        293
+      ],
+      "bytes": 48596
+    },
+    {
+      "id": "11_violet_cloud_emotions/idea",
+      "path": "assets/11_violet_cloud_emotions/idea.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "idea",
+      "width": 291,
+      "height": 245,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        979,
+        62,
+        1249,
+        285
+      ],
+      "bytes": 53764
+    },
+    {
+      "id": "11_violet_cloud_emotions/confused",
+      "path": "assets/11_violet_cloud_emotions/confused.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "confused",
+      "width": 291,
+      "height": 246,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        47,
+        348,
+        315,
+        573
+      ],
+      "bytes": 49324
+    },
+    {
+      "id": "11_violet_cloud_emotions/angry",
+      "path": "assets/11_violet_cloud_emotions/angry.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "angry",
+      "width": 296,
+      "height": 250,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        353,
+        350,
+        626,
+        579
+      ],
+      "bytes": 50304
+    },
+    {
+      "id": "11_violet_cloud_emotions/quiet",
+      "path": "assets/11_violet_cloud_emotions/quiet.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "quiet",
+      "width": 291,
+      "height": 233,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        665,
+        358,
+        935,
+        569
+      ],
+      "bytes": 44474
+    },
+    {
+      "id": "11_violet_cloud_emotions/sigh",
+      "path": "assets/11_violet_cloud_emotions/sigh.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "sigh",
+      "width": 301,
+      "height": 246,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        968,
+        354,
+        1247,
+        579
+      ],
+      "bytes": 50846
+    },
+    {
+      "id": "11_violet_cloud_emotions/frustrated",
+      "path": "assets/11_violet_cloud_emotions/frustrated.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "frustrated",
+      "width": 291,
+      "height": 247,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        44,
+        639,
+        313,
+        865
+      ],
+      "bytes": 47076
+    },
+    {
+      "id": "11_violet_cloud_emotions/neutral",
+      "path": "assets/11_violet_cloud_emotions/neutral.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "neutral",
+      "width": 295,
+      "height": 242,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        354,
+        639,
+        627,
+        859
+      ],
+      "bytes": 47546
+    },
+    {
+      "id": "11_violet_cloud_emotions/happy",
+      "path": "assets/11_violet_cloud_emotions/happy.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "happy",
+      "width": 307,
+      "height": 241,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        665,
+        639,
+        950,
+        858
+      ],
+      "bytes": 50450
+    },
+    {
+      "id": "11_violet_cloud_emotions/sleepy",
+      "path": "assets/11_violet_cloud_emotions/sleepy.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "sleepy",
+      "width": 289,
+      "height": 243,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        983,
+        639,
+        1250,
+        860
+      ],
+      "bytes": 47506
+    },
+    {
+      "id": "11_violet_cloud_emotions/confirm",
+      "path": "assets/11_violet_cloud_emotions/confirm.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "confirm",
+      "width": 301,
+      "height": 255,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        46,
+        914,
+        325,
+        1149
+      ],
+      "bytes": 49638
+    },
+    {
+      "id": "11_violet_cloud_emotions/question",
+      "path": "assets/11_violet_cloud_emotions/question.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "question",
+      "width": 299,
+      "height": 255,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        354,
+        917,
+        631,
+        1150
+      ],
+      "bytes": 50726
+    },
+    {
+      "id": "11_violet_cloud_emotions/dialogue",
+      "path": "assets/11_violet_cloud_emotions/dialogue.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "dialogue",
+      "width": 295,
+      "height": 243,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        668,
+        923,
+        941,
+        1144
+      ],
+      "bytes": 48864
+    },
+    {
+      "id": "11_violet_cloud_emotions/blank",
+      "path": "assets/11_violet_cloud_emotions/blank.webp",
+      "pack": "11_violet_cloud_emotions",
+      "name": "blank",
+      "width": 301,
+      "height": 250,
+      "format": "webp_lossless",
+      "source_sheet": "11_violet_cloud_emotions.png",
+      "source_core_bbox_xyxy": [
+        976,
+        925,
+        1256,
+        1153
+      ],
+      "bytes": 45866
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/yellow_display",
+      "path": "assets/12_retro_lcd_yellow_orange/yellow_display.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "yellow_display",
+      "width": 516,
+      "height": 447,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        37,
+        53,
+        534,
+        480
+      ],
+      "bytes": 242906
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/yellow_input",
+      "path": "assets/12_retro_lcd_yellow_orange/yellow_input.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "yellow_input",
+      "width": 509,
+      "height": 200,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        558,
+        82,
+        1046,
+        262
+      ],
+      "bytes": 112176
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/yellow_two_choices",
+      "path": "assets/12_retro_lcd_yellow_orange/yellow_two_choices.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "yellow_two_choices",
+      "width": 514,
+      "height": 174,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        554,
+        310,
+        1048,
+        464
+      ],
+      "bytes": 94700
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/yellow_battery",
+      "path": "assets/12_retro_lcd_yellow_orange/yellow_battery.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "yellow_battery",
+      "width": 312,
+      "height": 209,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        46,
+        517,
+        340,
+        706
+      ],
+      "bytes": 70224
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/yellow_chat",
+      "path": "assets/12_retro_lcd_yellow_orange/yellow_chat.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "yellow_chat",
+      "width": 302,
+      "height": 208,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        408,
+        518,
+        689,
+        707
+      ],
+      "bytes": 67554
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/yellow_back",
+      "path": "assets/12_retro_lcd_yellow_orange/yellow_back.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "yellow_back",
+      "width": 296,
+      "height": 208,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        764,
+        518,
+        1041,
+        707
+      ],
+      "bytes": 64992
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/orange_display",
+      "path": "assets/12_retro_lcd_yellow_orange/orange_display.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "orange_display",
+      "width": 517,
+      "height": 442,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        37,
+        752,
+        534,
+        1175
+      ],
+      "bytes": 226736
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/orange_input",
+      "path": "assets/12_retro_lcd_yellow_orange/orange_input.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "orange_input",
+      "width": 510,
+      "height": 202,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        557,
+        780,
+        1046,
+        962
+      ],
+      "bytes": 109890
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/orange_two_choices",
+      "path": "assets/12_retro_lcd_yellow_orange/orange_two_choices.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "orange_two_choices",
+      "width": 514,
+      "height": 173,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        554,
+        1007,
+        1047,
+        1161
+      ],
+      "bytes": 89480
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/orange_battery",
+      "path": "assets/12_retro_lcd_yellow_orange/orange_battery.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "orange_battery",
+      "width": 314,
+      "height": 209,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        44,
+        1208,
+        339,
+        1398
+      ],
+      "bytes": 68090
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/orange_chat",
+      "path": "assets/12_retro_lcd_yellow_orange/orange_chat.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "orange_chat",
+      "width": 303,
+      "height": 210,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        407,
+        1208,
+        689,
+        1399
+      ],
+      "bytes": 66164
+    },
+    {
+      "id": "12_retro_lcd_yellow_orange/orange_back",
+      "path": "assets/12_retro_lcd_yellow_orange/orange_back.webp",
+      "pack": "12_retro_lcd_yellow_orange",
+      "name": "orange_back",
+      "width": 297,
+      "height": 210,
+      "format": "webp_lossless",
+      "source_sheet": "12_retro_lcd_yellow_orange.png",
+      "source_core_bbox_xyxy": [
+        764,
+        1208,
+        1042,
+        1399
+      ],
+      "bytes": 63338
+    }
+  ]
+}

@@ -1,0 +1,4419 @@
+{
+  "schema_version": 1,
+  "content_version": "0.3.0",
+  "locale": "ru",
+  "mission_count": 153,
+  "missions": [
+    {
+      "id": "M01",
+      "chapter": 1,
+      "title": "Автопилот",
+      "type": "main",
+      "character_ids": [
+        "friendly",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M01.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M02",
+      "chapter": 1,
+      "title": "Чужая оценка",
+      "type": "main",
+      "character_ids": [
+        "friendly",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M01"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M02.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M03",
+      "chapter": 1,
+      "title": "Импульс",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M02"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M03.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M04",
+      "chapter": 1,
+      "title": "Что я знаю?",
+      "type": "main",
+      "character_ids": [
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M03"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M04.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M05",
+      "chapter": 1,
+      "title": "Неопределённость",
+      "type": "main",
+      "character_ids": [
+        "friendly",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M04"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M05.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M06",
+      "chapter": 1,
+      "title": "Мои приоритеты",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M05"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M06.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A01",
+      "chapter": 1,
+      "title": "Автопилот — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M01"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A01.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A02",
+      "chapter": 1,
+      "title": "Чужая оценка — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "clown",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M02"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A02.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A03",
+      "chapter": 1,
+      "title": "Импульс — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M03"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A03.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A04",
+      "chapter": 1,
+      "title": "Что я знаю? — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "shadow",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M04"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A04.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A05",
+      "chapter": 1,
+      "title": "Неопределённость — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "flower_skeptic_crimson",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M05"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A05.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A06",
+      "chapter": 1,
+      "title": "Мои приоритеты — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "crown",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M06"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A06.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B01",
+      "chapter": 1,
+      "title": "THE MIRROR",
+      "type": "boss",
+      "character_ids": [
+        "friendly",
+        "joker",
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "M01",
+          "M02",
+          "M03",
+          "M04",
+          "M05",
+          "M06"
+        ]
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 5,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B01.json",
+      "node_count": 24,
+      "ending_count": 3,
+      "boss_phase_count": 5
+    },
+    {
+      "id": "E01",
+      "chapter": 1,
+      "title": "Доверие и просьба",
+      "type": "bonus",
+      "character_ids": [
+        "heart",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "B01"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E01.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X01",
+      "chapter": 1,
+      "title": "Домашний разбор",
+      "type": "expansion",
+      "character_ids": [
+        "terminal_plush_ivory",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "B01"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X01.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X02",
+      "chapter": 1,
+      "title": "Социальная усталость",
+      "type": "expansion",
+      "character_ids": [
+        "flower_skeptic_crimson",
+        "terminal"
+      ],
+      "difficulty": 1,
+      "unlock_conditions": {
+        "all_of": [
+          "B01"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Emotional Regulation",
+        "Observation",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X02.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M07",
+      "chapter": 2,
+      "title": "Слово «нет»",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "B01"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M07.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M08",
+      "chapter": 2,
+      "title": "Право спросить",
+      "type": "main",
+      "character_ids": [
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M07"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M08.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M09",
+      "chapter": 2,
+      "title": "Несогласие",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M08"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M09.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M10",
+      "chapter": 2,
+      "title": "Просьба",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M09"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M10.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M11",
+      "chapter": 2,
+      "title": "Авторитет",
+      "type": "main",
+      "character_ids": [
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M10"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M11.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M12",
+      "chapter": 2,
+      "title": "Неловкость",
+      "type": "main",
+      "character_ids": [
+        "charmer",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M11"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M12.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A07",
+      "chapter": 2,
+      "title": "Слово «нет» — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M07"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A07.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A08",
+      "chapter": 2,
+      "title": "Право спросить — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M08"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A08.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A09",
+      "chapter": 2,
+      "title": "Несогласие — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "neon_goblin_charmer",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M09"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A09.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A10",
+      "chapter": 2,
+      "title": "Просьба — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "heart",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M10"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A10.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A11",
+      "chapter": 2,
+      "title": "Авторитет — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "visor_commander",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M11"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A11.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A12",
+      "chapter": 2,
+      "title": "Неловкость — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M12"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A12.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B02",
+      "chapter": 2,
+      "title": "THE CROWD",
+      "type": "boss",
+      "character_ids": [
+        "crown",
+        "beanie_charmer",
+        "patchwork_skull_rebel",
+        "opportunist",
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 5,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B02.json",
+      "node_count": 24,
+      "ending_count": 3,
+      "boss_phase_count": 5
+    },
+    {
+      "id": "E02",
+      "chapter": 2,
+      "title": "Авторитет и критерии",
+      "type": "bonus",
+      "character_ids": [
+        "crown",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "B02"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E02.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X04",
+      "chapter": 2,
+      "title": "Триба и давление",
+      "type": "expansion",
+      "character_ids": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "B02"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X04.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X12",
+      "chapter": 2,
+      "title": "Обычная жизнь",
+      "type": "expansion",
+      "character_ids": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "difficulty": 2,
+      "unlock_conditions": {
+        "all_of": [
+          "B02"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Chutzpah",
+        "Independence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X12.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M13",
+      "chapter": 3,
+      "title": "Первый шаг",
+      "type": "main",
+      "character_ids": [
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "B02"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M13.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M14",
+      "chapter": 3,
+      "title": "Перфекционист",
+      "type": "main",
+      "character_ids": [
+        "skeptic",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M13"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M14.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M15",
+      "chapter": 3,
+      "title": "Если — то",
+      "type": "main",
+      "character_ids": [
+        "impulse",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M14"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M15.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M16",
+      "chapter": 3,
+      "title": "Неудачная попытка",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M15"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M16.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M17",
+      "chapter": 3,
+      "title": "Новый опыт",
+      "type": "main",
+      "character_ids": [
+        "skater_joker",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M16"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M17.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M18",
+      "chapter": 3,
+      "title": "Противоречивые цели",
+      "type": "main",
+      "character_ids": [
+        "friendly",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M17"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M18.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A13",
+      "chapter": 3,
+      "title": "Первый шаг — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "skater_joker",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M13"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A13.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A14",
+      "chapter": 3,
+      "title": "Перфекционист — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M14"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A14.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A15",
+      "chapter": 3,
+      "title": "Если — то — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "terminal_plush_ivory",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M15"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A15.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A16",
+      "chapter": 3,
+      "title": "Неудачная попытка — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "skater_joker",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M16"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A16.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A17",
+      "chapter": 3,
+      "title": "Новый опыт — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M17"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A17.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A18",
+      "chapter": 3,
+      "title": "Противоречивые цели — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M18"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A18.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B03",
+      "chapter": 3,
+      "title": "THE LOOP",
+      "type": "boss",
+      "character_ids": [
+        "terminal",
+        "skeptic",
+        "skater_joker",
+        "spiked_knight_analyst",
+        "impulse",
+        "terminal_plush_ivory"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "M13",
+          "M14",
+          "M15",
+          "M16",
+          "M17",
+          "M18"
+        ]
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 6,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B03.json",
+      "node_count": 28,
+      "ending_count": 3,
+      "boss_phase_count": 6
+    },
+    {
+      "id": "E03",
+      "chapter": 3,
+      "title": "Первая попытка",
+      "type": "bonus",
+      "character_ids": [
+        "impulse",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "B03"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E03.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X13",
+      "chapter": 3,
+      "title": "Пробуй",
+      "type": "expansion",
+      "character_ids": [
+        "skater_joker",
+        "terminal"
+      ],
+      "difficulty": 3,
+      "unlock_conditions": {
+        "all_of": [
+          "B03"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Initiative",
+        "Decision Making",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X13.json",
+      "node_count": 10,
+      "ending_count": 3,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M19",
+      "chapter": 4,
+      "title": "Ложная дилемма",
+      "type": "main",
+      "character_ids": [
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "B03"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M19.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M20",
+      "chapter": 4,
+      "title": "Подмена тезиса",
+      "type": "main",
+      "character_ids": [
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M19"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M20.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M21",
+      "chapter": 4,
+      "title": "Скрытая предпосылка",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M20"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M21.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M22",
+      "chapter": 4,
+      "title": "Контрпример",
+      "type": "main",
+      "character_ids": [
+        "skeptic",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M21"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M22.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M23",
+      "chapter": 4,
+      "title": "Двойной стандарт",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M22"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M23.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M24",
+      "chapter": 4,
+      "title": "THE OTHER SIDE",
+      "type": "main",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M23"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M24.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A19",
+      "chapter": 4,
+      "title": "Ложная дилемма — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M19"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A19.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A20",
+      "chapter": 4,
+      "title": "Подмена тезиса — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M20"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A20.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A21",
+      "chapter": 4,
+      "title": "Скрытая предпосылка — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "striped_skull_mask",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M21"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A21.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A22",
+      "chapter": 4,
+      "title": "Контрпример — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M22"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A22.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A23",
+      "chapter": 4,
+      "title": "Двойной стандарт — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "crown",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M23"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A23.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A24",
+      "chapter": 4,
+      "title": "THE OTHER SIDE — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M24"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A24.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B04",
+      "chapter": 4,
+      "title": "THE PARADOX",
+      "type": "boss",
+      "character_ids": [
+        "analyst",
+        "paradox",
+        "opportunist",
+        "skeptic",
+        "crown",
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "M19",
+          "M20",
+          "M21",
+          "M22",
+          "M23",
+          "M24"
+        ]
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B04.json",
+      "node_count": 36,
+      "ending_count": 3,
+      "boss_phase_count": 8
+    },
+    {
+      "id": "E09",
+      "chapter": 4,
+      "title": "Ответ до проверки",
+      "type": "bonus",
+      "character_ids": [
+        "impulse",
+        "terminal"
+      ],
+      "difficulty": 4,
+      "unlock_conditions": {
+        "all_of": [
+          "B04"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E09.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M25",
+      "chapter": 5,
+      "title": "Слова и интересы",
+      "type": "main",
+      "character_ids": [
+        "charmer",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "B04"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M25.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M26",
+      "chapter": 5,
+      "title": "Переговорная позиция",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M25"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M26.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M27",
+      "chapter": 5,
+      "title": "Убедительная подача",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M26"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M27.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M28",
+      "chapter": 5,
+      "title": "Инициатива в разговоре",
+      "type": "main",
+      "character_ids": [
+        "charmer",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M27"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M28.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M29",
+      "chapter": 5,
+      "title": "Сильная позиция",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M28"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M29.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M30",
+      "chapter": 5,
+      "title": "Репутация",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M29"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M30.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A25",
+      "chapter": 5,
+      "title": "Слова и интересы — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M25"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A25.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A26",
+      "chapter": 5,
+      "title": "Переговорная позиция — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "crown",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M26"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A26.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A27",
+      "chapter": 5,
+      "title": "Убедительная подача — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M27"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A27.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A28",
+      "chapter": 5,
+      "title": "Инициатива в разговоре — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "neon_goblin_charmer",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M28"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A28.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A29",
+      "chapter": 5,
+      "title": "Сильная позиция — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M29"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A29.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A30",
+      "chapter": 5,
+      "title": "Репутация — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M30"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A30.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B05",
+      "chapter": 5,
+      "title": "THE DEAL",
+      "type": "boss",
+      "character_ids": [
+        "opportunist",
+        "cap_smile_shadow",
+        "blue_demon_trickster",
+        "analyst",
+        "crown",
+        "heart",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "M25",
+          "M26",
+          "M27",
+          "M28",
+          "M29",
+          "M30"
+        ]
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 7,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B05.json",
+      "node_count": 32,
+      "ending_count": 3,
+      "boss_phase_count": 7
+    },
+    {
+      "id": "E07",
+      "chapter": 5,
+      "title": "Лидер и альтернатива",
+      "type": "bonus",
+      "character_ids": [
+        "crown",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "B05"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E07.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X03",
+      "chapter": 5,
+      "title": "Холодная вежливость",
+      "type": "expansion",
+      "character_ids": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "B05"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X03.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X08",
+      "chapter": 5,
+      "title": "Холодное доминирование",
+      "type": "expansion",
+      "character_ids": [
+        "striped_skull_mask",
+        "terminal"
+      ],
+      "difficulty": 5,
+      "unlock_conditions": {
+        "all_of": [
+          "B05"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Negotiation",
+        "Social Intelligence",
+        "Verbal Precision"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X08.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M31",
+      "chapter": 6,
+      "title": "Лесть",
+      "type": "main",
+      "character_ids": [
+        "trickster",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "B05"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M31.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M32",
+      "chapter": 6,
+      "title": "Чувство вины",
+      "type": "main",
+      "character_ids": [
+        "friendly",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M31"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M32.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M33",
+      "chapter": 6,
+      "title": "Ложная срочность",
+      "type": "main",
+      "character_ids": [
+        "opportunist",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M32"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M33.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M34",
+      "chapter": 6,
+      "title": "Подмена реальности",
+      "type": "main",
+      "character_ids": [
+        "mask",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M33"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M34.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M35",
+      "chapter": 6,
+      "title": "Провокация",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M34"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M35.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M36",
+      "chapter": 6,
+      "title": "Переворот ответственности",
+      "type": "main",
+      "character_ids": [
+        "mask",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M35"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M36.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A31",
+      "chapter": 6,
+      "title": "Лесть — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "neon_goblin_charmer",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M31"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A31.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A32",
+      "chapter": 6,
+      "title": "Чувство вины — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "pink_victim_mask",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M32"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A32.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A33",
+      "chapter": 6,
+      "title": "Ложная срочность — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "visor_commander",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M33"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A33.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A34",
+      "chapter": 6,
+      "title": "Подмена реальности — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "striped_skull_mask",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M34"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A34.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A35",
+      "chapter": 6,
+      "title": "Провокация — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M35"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A35.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A36",
+      "chapter": 6,
+      "title": "Переворот ответственности — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M36"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A36.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B06",
+      "chapter": 6,
+      "title": "THE MASK",
+      "type": "boss",
+      "character_ids": [
+        "charmer",
+        "visor_commander",
+        "pink_victim_mask",
+        "mask",
+        "joker",
+        "friendly",
+        "striped_skull_mask",
+        "blue_demon_trickster",
+        "beanie_charmer",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "M31",
+          "M32",
+          "M33",
+          "M34",
+          "M35",
+          "M36"
+        ]
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 10,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B06.json",
+      "node_count": 44,
+      "ending_count": 3,
+      "boss_phase_count": 10
+    },
+    {
+      "id": "E06",
+      "chapter": 6,
+      "title": "Благодарность без долга",
+      "type": "bonus",
+      "character_ids": [
+        "heart",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "B06"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E06.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X05",
+      "chapter": 6,
+      "title": "Жертва или давление?",
+      "type": "expansion",
+      "character_ids": [
+        "pink_victim_mask",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "B06"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X05.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X06",
+      "chapter": 6,
+      "title": "Очарование и насмешка",
+      "type": "expansion",
+      "character_ids": [
+        "neon_goblin_charmer",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "B06"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X06.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X07",
+      "chapter": 6,
+      "title": "Запугивание",
+      "type": "expansion",
+      "character_ids": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "B06"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X07.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X09",
+      "chapter": 6,
+      "title": "Ложная срочность 2.0",
+      "type": "expansion",
+      "character_ids": [
+        "visor_commander",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "B06"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X09.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X11",
+      "chapter": 6,
+      "title": "Милая маска",
+      "type": "expansion",
+      "character_ids": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "difficulty": 6,
+      "unlock_conditions": {
+        "all_of": [
+          "B06"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Manipulation Recognition",
+        "Independence",
+        "Emotional Regulation"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X11.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M37",
+      "chapter": 7,
+      "title": "Слова против поступков",
+      "type": "main",
+      "character_ids": [
+        "mask",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "B06"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M37.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M38",
+      "chapter": 7,
+      "title": "Недостающая информация",
+      "type": "main",
+      "character_ids": [
+        "skeptic",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M37"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M38.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M39",
+      "chapter": 7,
+      "title": "Обман или волнение?",
+      "type": "main",
+      "character_ids": [
+        "friendly",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M38"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M39.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M40",
+      "chapter": 7,
+      "title": "Одна история — три личности",
+      "type": "main",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M39"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M40.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M41",
+      "chapter": 7,
+      "title": "Слепая зона",
+      "type": "main",
+      "character_ids": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M40"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M41.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M42",
+      "chapter": 7,
+      "title": "Прогноз поведения",
+      "type": "main",
+      "character_ids": [
+        "skeptic",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M41"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M42.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A37",
+      "chapter": 7,
+      "title": "Слова против поступков — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "crown",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M37"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A37.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A38",
+      "chapter": 7,
+      "title": "Недостающая информация — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "shadow",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M38"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A38.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A39",
+      "chapter": 7,
+      "title": "Обман или волнение? — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M39"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A39.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A40",
+      "chapter": 7,
+      "title": "Одна история — три личности — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "flower_skeptic_crimson",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M40"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A40.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A41",
+      "chapter": 7,
+      "title": "Слепая зона — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M41"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A41.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A42",
+      "chapter": 7,
+      "title": "Прогноз поведения — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "visor_commander",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M42"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A42.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B07",
+      "chapter": 7,
+      "title": "WHO IS WHO?",
+      "type": "boss",
+      "character_ids": [
+        "skeptic",
+        "friendly",
+        "cap_smile_shadow",
+        "shadow",
+        "striped_skull_mask",
+        "flower_skeptic_crimson",
+        "analyst",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "M37",
+          "M38",
+          "M39",
+          "M40",
+          "M41",
+          "M42"
+        ]
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B07.json",
+      "node_count": 36,
+      "ending_count": 3,
+      "boss_phase_count": 8
+    },
+    {
+      "id": "E05",
+      "chapter": 7,
+      "title": "Тишина не доказательство",
+      "type": "bonus",
+      "character_ids": [
+        "shadow",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "B07"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E05.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "X10",
+      "chapter": 7,
+      "title": "Жёсткая критика",
+      "type": "expansion",
+      "character_ids": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "difficulty": 7,
+      "unlock_conditions": {
+        "all_of": [
+          "B07"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Observation",
+        "Intellectual Honesty",
+        "Cognitive Flexibility"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/X10.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M43",
+      "chapter": 8,
+      "title": "Наблюдение",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "B07"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M43.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M44",
+      "chapter": 8,
+      "title": "Неожиданный ракурс",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M43"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M44.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M45",
+      "chapter": 8,
+      "title": "Искусство короткой речи",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M44"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M45.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M46",
+      "chapter": 8,
+      "title": "Остроумный ответ",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M45"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M46.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M47",
+      "chapter": 8,
+      "title": "Собственный стандарт",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M46"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M47.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M48",
+      "chapter": 8,
+      "title": "PERSONA",
+      "type": "main",
+      "character_ids": [
+        "joker",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M47"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M48.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A43",
+      "chapter": 8,
+      "title": "Наблюдение — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "clown",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M43"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A43.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A44",
+      "chapter": 8,
+      "title": "Неожиданный ракурс — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M44"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A44.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A45",
+      "chapter": 8,
+      "title": "Искусство короткой речи — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M45"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A45.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A46",
+      "chapter": 8,
+      "title": "Остроумный ответ — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "clown",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M46"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A46.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A47",
+      "chapter": 8,
+      "title": "Собственный стандарт — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M47"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A47.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A48",
+      "chapter": 8,
+      "title": "PERSONA — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M48"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A48.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B08",
+      "chapter": 8,
+      "title": "THE CONVERSATION",
+      "type": "boss",
+      "character_ids": [
+        "orange_jacket_friendly",
+        "joker",
+        "clown",
+        "beanie_charmer",
+        "analyst",
+        "skater_joker",
+        "friendly",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "M43",
+          "M44",
+          "M45",
+          "M46",
+          "M47",
+          "M48"
+        ]
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B08.json",
+      "node_count": 36,
+      "ending_count": 3,
+      "boss_phase_count": 8
+    },
+    {
+      "id": "E04",
+      "chapter": 8,
+      "title": "Шутка или выпад",
+      "type": "bonus",
+      "character_ids": [
+        "clown",
+        "terminal"
+      ],
+      "difficulty": 8,
+      "unlock_conditions": {
+        "all_of": [
+          "B08"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Humor",
+        "Verbal Precision",
+        "Social Intelligence"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E04.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M49",
+      "chapter": 9,
+      "title": "Кто придумал правило?",
+      "type": "main",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "B08"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M49.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M50",
+      "chapter": 9,
+      "title": "Необязательное одобрение",
+      "type": "main",
+      "character_ids": [
+        "friendly",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M49"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M50.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M51",
+      "chapter": 9,
+      "title": "Принцип или упрямство?",
+      "type": "main",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M50"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M51.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M52",
+      "chapter": 9,
+      "title": "Цена маленького конфликта",
+      "type": "main",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M51"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M52.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M53",
+      "chapter": 9,
+      "title": "LARRY WAS WRONG",
+      "type": "main",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M52"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M53.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M54",
+      "chapter": 9,
+      "title": "Творческая независимость",
+      "type": "main",
+      "character_ids": [
+        "paradox",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M53"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M54.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A49",
+      "chapter": 9,
+      "title": "Кто придумал правило? — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "striped_skull_mask",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M49"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A49.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A50",
+      "chapter": 9,
+      "title": "Необязательное одобрение — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "flower_skeptic_crimson",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M50"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A50.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A51",
+      "chapter": 9,
+      "title": "Принцип или упрямство? — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "blue_demon_trickster",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M51"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A51.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A52",
+      "chapter": 9,
+      "title": "Цена маленького конфликта — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "orange_jacket_friendly",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M52"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A52.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A53",
+      "chapter": 9,
+      "title": "LARRY WAS WRONG — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M53"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A53.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A54",
+      "chapter": 9,
+      "title": "Творческая независимость — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "skater_joker",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M54"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A54.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B09",
+      "chapter": 9,
+      "title": "THE UNWRITTEN RULE",
+      "type": "boss",
+      "character_ids": [
+        "paradox",
+        "crown",
+        "flower_skeptic_crimson",
+        "clown",
+        "friendly",
+        "patchwork_skull_rebel",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "M49",
+          "M50",
+          "M51",
+          "M52",
+          "M53",
+          "M54"
+        ]
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B09.json",
+      "node_count": 36,
+      "ending_count": 3,
+      "boss_phase_count": 8
+    },
+    {
+      "id": "E08",
+      "chapter": 9,
+      "title": "Неловкое правило",
+      "type": "bonus",
+      "character_ids": [
+        "clown",
+        "terminal"
+      ],
+      "difficulty": 9,
+      "unlock_conditions": {
+        "all_of": [
+          "B09"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Independence",
+        "Cognitive Flexibility",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E08.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M55",
+      "chapter": 10,
+      "title": "Неизвестный собеседник",
+      "type": "main",
+      "character_ids": [
+        "trickster",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "B09"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M55.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M56",
+      "chapter": 10,
+      "title": "Конфликт версий",
+      "type": "main",
+      "character_ids": [
+        "mask",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M55"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M56.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M57",
+      "chapter": 10,
+      "title": "Сильный оппонент",
+      "type": "main",
+      "character_ids": [
+        "skeptic",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M56"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M57.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M58",
+      "chapter": 10,
+      "title": "Несколько ходов вперёд",
+      "type": "main",
+      "character_ids": [
+        "trickster",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M57"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M58.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M59",
+      "chapter": 10,
+      "title": "Выбрать свои сражения",
+      "type": "main",
+      "character_ids": [
+        "trickster",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M58"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M59.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "M60",
+      "chapter": 10,
+      "title": "Кто ты?",
+      "type": "main",
+      "character_ids": [
+        "terminal_plush_ivory",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M59"
+        ],
+        "completion": "finished_or_recovered_or_qualified_exit"
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/M60.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A55",
+      "chapter": 10,
+      "title": "Неизвестный собеседник — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "beanie_charmer",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M55"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A55.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A56",
+      "chapter": 10,
+      "title": "Конфликт версий — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "shadow",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M56"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A56.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A57",
+      "chapter": 10,
+      "title": "Сильный оппонент — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "spiked_knight_analyst",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M57"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A57.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A58",
+      "chapter": 10,
+      "title": "Несколько ходов вперёд — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "visor_commander",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M58"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A58.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A59",
+      "chapter": 10,
+      "title": "Выбрать свои сражения — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "cap_smile_shadow",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M59"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A59.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "A60",
+      "chapter": 10,
+      "title": "Кто ты? — другой случай",
+      "type": "alternate",
+      "character_ids": [
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M60"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/A60.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    },
+    {
+      "id": "B10",
+      "chapter": 10,
+      "title": "THE GAME OF MASKS",
+      "type": "boss",
+      "character_ids": [
+        "terminal",
+        "friendly",
+        "orange_jacket_friendly",
+        "crown",
+        "charmer",
+        "analyst",
+        "visor_commander",
+        "opportunist",
+        "pink_victim_mask",
+        "mask",
+        "shadow",
+        "striped_skull_mask",
+        "blue_demon_trickster",
+        "beanie_charmer",
+        "spiked_knight_analyst",
+        "skeptic",
+        "paradox",
+        "joker",
+        "patchwork_skull_rebel",
+        "terminal_plush_ivory"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "M55",
+          "M56",
+          "M57",
+          "M58",
+          "M59",
+          "M60"
+        ]
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 20,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/B10.json",
+      "node_count": 84,
+      "ending_count": 3,
+      "boss_phase_count": 20
+    },
+    {
+      "id": "E10",
+      "chapter": 10,
+      "title": "Неизвестная сторона",
+      "type": "bonus",
+      "character_ids": [
+        "shadow",
+        "terminal"
+      ],
+      "difficulty": 10,
+      "unlock_conditions": {
+        "all_of": [
+          "B10"
+        ],
+        "optional": true
+      },
+      "skills": [
+        "Logical Thinking",
+        "Negotiation",
+        "Manipulation Recognition",
+        "Intellectual Honesty",
+        "Decision Making"
+      ],
+      "max_decisions": 8,
+      "status": "scripted_static_validated_not_runtime",
+      "path": "content/dialogues/E10.json",
+      "node_count": 12,
+      "ending_count": 4,
+      "boss_phase_count": 0
+    }
+  ]
+}

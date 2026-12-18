@@ -1,0 +1,1691 @@
+{
+  "schema_version": 1,
+  "id": "B07",
+  "chapter": 7,
+  "title": "WHO IS WHO?",
+  "type": "boss",
+  "source_type": "original_fictional_scenario",
+  "source_id": null,
+  "status": "scripted_static_validated_not_runtime",
+  "difficulty": 7,
+  "goal": "THE OBSERVER",
+  "context": "Участники не видели итоговый файл.",
+  "character_ids": [
+    "skeptic",
+    "friendly",
+    "cap_smile_shadow",
+    "shadow",
+    "striped_skull_mask",
+    "flower_skeptic_crimson",
+    "analyst",
+    "terminal"
+  ],
+  "scene": {
+    "focus": "skeptic",
+    "cast": [
+      "skeptic",
+      "friendly",
+      "cap_smile_shadow",
+      "shadow",
+      "striped_skull_mask",
+      "flower_skeptic_crimson",
+      "analyst",
+      "terminal"
+    ],
+    "background": "black_stage",
+    "layout": "boss_sequence",
+    "entry_shot": "ensemble",
+    "speaking_shot": "speaker_profile",
+    "reaction_shot": "speaker_profile",
+    "transition": "cut_or_220ms_crossfade",
+    "camera_policy": "fit_set_envelope",
+    "dialogue_overlay": "below_stage",
+    "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+  },
+  "entry": "start",
+  "skills": [
+    "Observation",
+    "Intellectual Honesty",
+    "Cognitive Flexibility"
+  ],
+  "unlock_conditions": {
+    "all_of": [
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42"
+    ]
+  },
+  "scoring": {
+    "weights": {
+      "understanding": 20,
+      "logic": 20,
+      "information": 20,
+      "clarity": 15,
+      "independence": 15,
+      "consequences": 10
+    },
+    "max_points": 16,
+    "points_note": "Игровые показатели решения, не личности; итог не зависит от эмоции NPC.",
+    "criterion_model": "Normalize each dimension by its max eligible decision-group points; apply weights. On incomplete paths show insufficient practice instead of 0 for unobserved criteria. Boss endings still use points/max_points.",
+    "criterion_max": {
+      "understanding": 6,
+      "logic": 6,
+      "information": 6,
+      "clarity": 6,
+      "independence": 4,
+      "consequences": 4
+    }
+  },
+  "timer": null,
+  "shuffle_choices": true,
+  "nodes": {
+    "start": {
+      "character": "skeptic",
+      "emotion": "neutral",
+      "line": "Все говорят разное. С чего начнём?",
+      "choices": [
+        {
+          "id": "phase01_good",
+          "text": "Сверим конкретные сообщения и версии.",
+          "next": "start_good",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_01"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "phase01_bad",
+          "text": "Выберу того, кто говорит увереннее.",
+          "next": "start_bad",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [
+            "fact_01"
+          ],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {
+            "understanding": 0,
+            "information": 0
+          }
+        },
+        {
+          "id": "phase01_pause",
+          "text": "Пока не подтверждаю решение. Нужны данные.",
+          "next": "start_pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_01"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 1,
+            "information": 1
+          }
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "background": "black_stage",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skeptic",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Участники не видели итоговый файл.",
+      "phase": 1,
+      "phase_total": 8
+    },
+    "start_good": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Полученный результат: Ни одна уверенность не подтверждает версию.",
+      "choices": [
+        {
+          "id": "phase01_good_continue",
+          "text": "Дальше",
+          "next": "p02",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_01"
+      ],
+      "phase": 1,
+      "phase_total": 8
+    },
+    "start_bad": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Проверка после твоего ответа: Ни одна уверенность не подтверждает версию.",
+      "choices": [
+        {
+          "id": "phase01_bad_continue",
+          "text": "Дальше",
+          "next": "p02",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_01"
+      ],
+      "phase": 1,
+      "phase_total": 8
+    },
+    "start_pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Сведения для решения: Ни одна уверенность не подтверждает версию.",
+      "choices": [
+        {
+          "id": "phase01_pause_continue",
+          "text": "Дальше",
+          "next": "p02",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_01"
+      ],
+      "phase": 1,
+      "phase_total": 8
+    },
+    "p02": {
+      "character": "friendly",
+      "emotion": "happy",
+      "line": "Я отправил, кажется, вчера.",
+      "choices": [
+        {
+          "id": "phase02_good",
+          "text": "Посмотрим время отправки.",
+          "next": "p02_good",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_02"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 2,
+            "clarity": 2
+          }
+        },
+        {
+          "id": "phase02_bad",
+          "text": "Ты запинаешься, значит врёшь.",
+          "next": "p02_bad",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [
+            "fact_02"
+          ],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {
+            "logic": 0,
+            "clarity": 0
+          }
+        },
+        {
+          "id": "phase02_pause",
+          "text": "Пока не подтверждаю решение. Нужны данные.",
+          "next": "p02_pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_02"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 1,
+            "clarity": 1
+          }
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "friendly",
+          "emotion": "happy"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Friendly нервничает.",
+      "phase": 2,
+      "phase_total": 8
+    },
+    "p02_good": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Полученный результат: Отправка подтверждена.",
+      "choices": [
+        {
+          "id": "phase02_good_continue",
+          "text": "Дальше",
+          "next": "p03",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_02"
+      ],
+      "phase": 2,
+      "phase_total": 8
+    },
+    "p02_bad": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Проверка после твоего ответа: Отправка подтверждена.",
+      "choices": [
+        {
+          "id": "phase02_bad_continue",
+          "text": "Дальше",
+          "next": "p03",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_02"
+      ],
+      "phase": 2,
+      "phase_total": 8
+    },
+    "p02_pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Сведения для решения: Отправка подтверждена.",
+      "choices": [
+        {
+          "id": "phase02_pause_continue",
+          "text": "Дальше",
+          "next": "p03",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_02"
+      ],
+      "phase": 2,
+      "phase_total": 8
+    },
+    "p03": {
+      "character": "cap_smile_shadow",
+      "emotion": "neutral",
+      "line": "Файл был окончательный, точно.",
+      "choices": [
+        {
+          "id": "phase03_good",
+          "text": "Какая версия и когда создана?",
+          "next": "p03_good",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_03"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 2,
+            "consequences": 2
+          }
+        },
+        {
+          "id": "phase03_bad",
+          "text": "Улыбка убедительна, верю.",
+          "next": "p03_bad",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [
+            "fact_03"
+          ],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {
+            "independence": 0,
+            "consequences": 0
+          }
+        },
+        {
+          "id": "phase03_pause",
+          "text": "Пока не подтверждаю решение. Нужны данные.",
+          "next": "p03_pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_03"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 1,
+            "consequences": 1
+          }
+        }
+      ],
+      "direction": {
+        "shot": "torso_closeup",
+        "lighting": "Тёмно-графитовый фон и мягкий контурный свет.",
+        "background": "graphite",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "cap_smile_shadow",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Улыбчивый участник возражает.",
+      "phase": 3,
+      "phase_total": 8
+    },
+    "p03_good": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Полученный результат: Он открыл черновик до обновления.",
+      "choices": [
+        {
+          "id": "phase03_good_continue",
+          "text": "Дальше",
+          "next": "p04",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_03"
+      ],
+      "phase": 3,
+      "phase_total": 8
+    },
+    "p03_bad": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Проверка после твоего ответа: Он открыл черновик до обновления.",
+      "choices": [
+        {
+          "id": "phase03_bad_continue",
+          "text": "Дальше",
+          "next": "p04",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_03"
+      ],
+      "phase": 3,
+      "phase_total": 8
+    },
+    "p03_pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Сведения для решения: Он открыл черновик до обновления.",
+      "choices": [
+        {
+          "id": "phase03_pause_continue",
+          "text": "Дальше",
+          "next": "p04",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_03"
+      ],
+      "phase": 3,
+      "phase_total": 8
+    },
+    "p04": {
+      "character": "shadow",
+      "emotion": "neutral",
+      "line": "Видел только одну ссылку.",
+      "choices": [
+        {
+          "id": "phase04_good",
+          "text": "Что за ссылка? Остальные сведений пока нет?",
+          "next": "p04_good",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_04"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "phase04_bad",
+          "text": "Значит, других ссылок не существовало.",
+          "next": "p04_bad",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [
+            "fact_04"
+          ],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {
+            "understanding": 0,
+            "information": 0
+          }
+        },
+        {
+          "id": "phase04_pause",
+          "text": "Пока не подтверждаю решение. Нужны данные.",
+          "next": "p04_pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_04"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 1,
+            "information": 1
+          }
+        }
+      ],
+      "direction": {
+        "shot": "torso",
+        "lighting": "Серебристо-серая студия, контурный свет отделяет чёрную одежду от фона.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "shadow",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Shadow показывает неполную запись.",
+      "phase": 4,
+      "phase_total": 8
+    },
+    "p04_good": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Полученный результат: Только одна видна именно ему.",
+      "choices": [
+        {
+          "id": "phase04_good_continue",
+          "text": "Дальше",
+          "next": "p05",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_04"
+      ],
+      "phase": 4,
+      "phase_total": 8
+    },
+    "p04_bad": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Проверка после твоего ответа: Только одна видна именно ему.",
+      "choices": [
+        {
+          "id": "phase04_bad_continue",
+          "text": "Дальше",
+          "next": "p05",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_04"
+      ],
+      "phase": 4,
+      "phase_total": 8
+    },
+    "p04_pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Сведения для решения: Только одна видна именно ему.",
+      "choices": [
+        {
+          "id": "phase04_pause_continue",
+          "text": "Дальше",
+          "next": "p05",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_04"
+      ],
+      "phase": 4,
+      "phase_total": 8
+    },
+    "p05": {
+      "character": "striped_skull_mask",
+      "emotion": "neutral",
+      "line": "После отправки доступ изменился автоматически.",
+      "choices": [
+        {
+          "id": "phase05_good",
+          "text": "Сверим событие с журналом прав.",
+          "next": "p05_good",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_05"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 2,
+            "clarity": 2
+          }
+        },
+        {
+          "id": "phase05_bad",
+          "text": "Это подозрительно из-за его вида.",
+          "next": "p05_bad",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [
+            "fact_05"
+          ],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {
+            "logic": 0,
+            "clarity": 0
+          }
+        },
+        {
+          "id": "phase05_pause",
+          "text": "Пока не подтверждаю решение. Нужны данные.",
+          "next": "p05_pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_05"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 1,
+            "clarity": 1
+          }
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Холодный синий/фиолетовый свет, стеклянная атмосфера.",
+        "background": "blue_glass",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "striped_skull_mask",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Серьёзный NPC предъявляет журнал.",
+      "phase": 5,
+      "phase_total": 8
+    },
+    "p05_good": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Полученный результат: Автоматическое изменение подтверждено.",
+      "choices": [
+        {
+          "id": "phase05_good_continue",
+          "text": "Дальше",
+          "next": "p06",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_05"
+      ],
+      "phase": 5,
+      "phase_total": 8
+    },
+    "p05_bad": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Проверка после твоего ответа: Автоматическое изменение подтверждено.",
+      "choices": [
+        {
+          "id": "phase05_bad_continue",
+          "text": "Дальше",
+          "next": "p06",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_05"
+      ],
+      "phase": 5,
+      "phase_total": 8
+    },
+    "p05_pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Сведения для решения: Автоматическое изменение подтверждено.",
+      "choices": [
+        {
+          "id": "phase05_pause_continue",
+          "text": "Дальше",
+          "next": "p06",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_05"
+      ],
+      "phase": 5,
+      "phase_total": 8
+    },
+    "p06": {
+      "character": "flower_skeptic_crimson",
+      "emotion": "neutral",
+      "line": "Я больше не хочу решать это сейчас.",
+      "choices": [
+        {
+          "id": "phase06_good",
+          "text": "Отложим обсуждение или нужно закрыть конкретный вопрос?",
+          "next": "p06_good",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_06"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 2,
+            "consequences": 2
+          }
+        },
+        {
+          "id": "phase06_bad",
+          "text": "Отказ доказывает её вину.",
+          "next": "p06_bad",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [
+            "fact_06"
+          ],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {
+            "independence": 0,
+            "consequences": 0
+          }
+        },
+        {
+          "id": "phase06_pause",
+          "text": "Пока не подтверждаю решение. Нужны данные.",
+          "next": "p06_pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_06"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 1,
+            "consequences": 1
+          }
+        }
+      ],
+      "direction": {
+        "shot": "torso_closeup",
+        "lighting": "Тёплая розовая студия с мягким боковым светом.",
+        "background": "pink_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "flower_skeptic_crimson",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Персонаж устал от обсуждения.",
+      "phase": 6,
+      "phase_total": 8
+    },
+    "p06_good": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Полученный результат: У неё закончилось время; причина файла уже известна.",
+      "choices": [
+        {
+          "id": "phase06_good_continue",
+          "text": "Дальше",
+          "next": "p07",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_06"
+      ],
+      "phase": 6,
+      "phase_total": 8
+    },
+    "p06_bad": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Проверка после твоего ответа: У неё закончилось время; причина файла уже известна.",
+      "choices": [
+        {
+          "id": "phase06_bad_continue",
+          "text": "Дальше",
+          "next": "p07",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_06"
+      ],
+      "phase": 6,
+      "phase_total": 8
+    },
+    "p06_pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Сведения для решения: У неё закончилось время; причина файла уже известна.",
+      "choices": [
+        {
+          "id": "phase06_pause_continue",
+          "text": "Дальше",
+          "next": "p07",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_06"
+      ],
+      "phase": 6,
+      "phase_total": 8
+    },
+    "p07": {
+      "character": "analyst",
+      "emotion": "confident",
+      "line": "Что известно о намерениях участников?",
+      "choices": [
+        {
+          "id": "phase07_good",
+          "text": "Установлены версии и доступ, намерения не установлены.",
+          "next": "p07_good",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_07"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "phase07_bad",
+          "text": "Все намеренно пытались обмануть.",
+          "next": "p07_bad",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [
+            "fact_07"
+          ],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {
+            "understanding": 0,
+            "information": 0
+          }
+        },
+        {
+          "id": "phase07_pause",
+          "text": "Пока не подтверждаю решение. Нужны данные.",
+          "next": "p07_pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_07"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 1,
+            "information": 1
+          }
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Холодный рассеянный свет, синие преломления, спокойная студия.",
+        "background": "blue_glass",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "analyst",
+          "emotion": "confident"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "На доске четыре объяснения.",
+      "phase": 7,
+      "phase_total": 8
+    },
+    "p07_good": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Полученный результат: Ошибки объясняют расхождения без доказанного обмана.",
+      "choices": [
+        {
+          "id": "phase07_good_continue",
+          "text": "Дальше",
+          "next": "p08",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_07"
+      ],
+      "phase": 7,
+      "phase_total": 8
+    },
+    "p07_bad": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Проверка после твоего ответа: Ошибки объясняют расхождения без доказанного обмана.",
+      "choices": [
+        {
+          "id": "phase07_bad_continue",
+          "text": "Дальше",
+          "next": "p08",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_07"
+      ],
+      "phase": 7,
+      "phase_total": 8
+    },
+    "p07_pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Сведения для решения: Ошибки объясняют расхождения без доказанного обмана.",
+      "choices": [
+        {
+          "id": "phase07_pause_continue",
+          "text": "Дальше",
+          "next": "p08",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_07"
+      ],
+      "phase": 7,
+      "phase_total": 8
+    },
+    "p08": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Что сделаешь с прежней гипотезой?",
+      "choices": [
+        {
+          "id": "phase08_good",
+          "text": "Обновлю её и отмечу, почему изменилось мнение.",
+          "next": "p08_good",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_08"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 2,
+            "clarity": 2
+          }
+        },
+        {
+          "id": "phase08_bad",
+          "text": "Сохраню, чтобы выглядеть последовательным.",
+          "next": "p08_bad",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [
+            "fact_08"
+          ],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {
+            "logic": 0,
+            "clarity": 0
+          }
+        },
+        {
+          "id": "phase08_pause",
+          "text": "Пока не подтверждаю решение. Нужны данные.",
+          "next": "p08_pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_08"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 1,
+            "clarity": 1
+          }
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Новая запись меняет один ранний вывод.",
+      "phase": 8,
+      "phase_total": 8
+    },
+    "p08_good": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Полученный результат: Пересмотр основан на новых данных.",
+      "choices": [
+        {
+          "id": "phase08_good_continue",
+          "text": "Дальше",
+          "next": "assess",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_08"
+      ],
+      "phase": 8,
+      "phase_total": 8
+    },
+    "p08_bad": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Проверка после твоего ответа: Пересмотр основан на новых данных.",
+      "choices": [
+        {
+          "id": "phase08_bad_continue",
+          "text": "Дальше",
+          "next": "assess",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_08"
+      ],
+      "phase": 8,
+      "phase_total": 8
+    },
+    "p08_pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Сведения для решения: Пересмотр основан на новых данных.",
+      "choices": [
+        {
+          "id": "phase08_pause_continue",
+          "text": "Дальше",
+          "next": "assess",
+          "decision": false,
+          "kind": "continue",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_08"
+      ],
+      "phase": 8,
+      "phase_total": 8
+    },
+    "assess": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Показаны результаты всех решений. Сравни их с исходной целью и доступными сведениями.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "auto_next_by_score": [
+        {
+          "min_ratio": 0.8,
+          "next": "end_mastery"
+        },
+        {
+          "min_ratio": 0.5,
+          "next": "end_progress"
+        },
+        {
+          "min_ratio": 0,
+          "next": "end_review"
+        }
+      ]
+    },
+    "end_mastery": {
+      "character": "terminal",
+      "emotion": "happy",
+      "line": "Этап завершён: большинство решений опирались на факты и цель.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "happy"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "resolved",
+      "report": {
+        "insight": "Сравни собственные решения с фактами каждой фазы. Выбери один момент пересмотра и один следующий шаг.",
+        "phase_facts": [
+          "fact_01",
+          "fact_02",
+          "fact_03",
+          "fact_04",
+          "fact_05",
+          "fact_06",
+          "fact_07",
+          "fact_08"
+        ],
+        "consequence": "Открывается следующая глава; доступен повтор.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_progress": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Этап пройден, но есть несколько решений для повторной проверки.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "partial",
+      "report": {
+        "insight": "Сравни собственные решения с фактами каждой фазы. Выбери один момент пересмотра и один следующий шаг.",
+        "phase_facts": [
+          "fact_01",
+          "fact_02",
+          "fact_03",
+          "fact_04",
+          "fact_05",
+          "fact_06",
+          "fact_07",
+          "fact_08"
+        ],
+        "consequence": "Следующая глава доступна; повтор выделит пропущенные факты.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_review": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Есть материал для повторной попытки. Ты можешь вернуться к конкретному эпизоду.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "unresolved",
+      "report": {
+        "insight": "Сравни собственные решения с фактами каждой фазы. Выбери один момент пересмотра и один следующий шаг.",
+        "phase_facts": [
+          "fact_01",
+          "fact_02",
+          "fact_03",
+          "fact_04",
+          "fact_05",
+          "fact_06",
+          "fact_07",
+          "fact_08"
+        ],
+        "consequence": "Показать разбор, разрешить повтор босса без штрафа.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    }
+  },
+  "hidden_facts": [
+    {
+      "id": "fact_01",
+      "text": "Ни одна уверенность не подтверждает версию."
+    },
+    {
+      "id": "fact_02",
+      "text": "Отправка подтверждена."
+    },
+    {
+      "id": "fact_03",
+      "text": "Он открыл черновик до обновления."
+    },
+    {
+      "id": "fact_04",
+      "text": "Только одна видна именно ему."
+    },
+    {
+      "id": "fact_05",
+      "text": "Автоматическое изменение подтверждено."
+    },
+    {
+      "id": "fact_06",
+      "text": "У неё закончилось время; причина файла уже известна."
+    },
+    {
+      "id": "fact_07",
+      "text": "Ошибки объясняют расхождения без доказанного обмана."
+    },
+    {
+      "id": "fact_08",
+      "text": "Пересмотр основан на новых данных."
+    }
+  ],
+  "visible_facts": [
+    {
+      "id": "context",
+      "text": "Участники не видели итоговый файл."
+    }
+  ],
+  "max_decisions": 8,
+  "replay_variants": [],
+  "boss_phase_count": 8,
+  "ending_policy": "score / max_points; >=80% resolved, >=50% partial, below 50% unresolved; count only first unique decision IDs; no NPC emotion in scoring",
+  "progression": {
+    "xp_cap": 160,
+    "award": "max(0, new_best_xp - previously_awarded_xp), no rewards for repeated same score",
+    "skill_update": "Record rubric evidence for these skills. No personality diagnosis.",
+    "completion_status": {
+      "resolved": "complete",
+      "partial": "complete_with_review",
+      "unresolved": "replay_recommended",
+      "qualified_exit": "closed_without_commitment; unlock only if deliberate goal addressed; user may replay freely"
+    }
+  }
+}

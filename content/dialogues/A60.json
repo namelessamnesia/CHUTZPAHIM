@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "id": "A60",
+  "chapter": 10,
+  "title": "Кто ты? — другой случай",
+  "type": "alternate",
+  "source_type": "original_fictional_scenario",
+  "source_id": null,
+  "status": "scripted_static_validated_not_runtime",
+  "difficulty": 10,
+  "goal": "Интеграция",
+  "context": "Новый тест без названий изученных приёмов.",
+  "character_ids": [
+    "terminal"
+  ],
+  "scene": {
+    "focus": "terminal",
+    "cast": [
+      "terminal"
+    ],
+    "background": "terminal_dark",
+    "layout": "dialogue",
+    "entry_shot": "terminal_device",
+    "speaking_shot": "speaker_profile",
+    "reaction_shot": "speaker_profile",
+    "transition": "cut_or_220ms_crossfade",
+    "camera_policy": "fit_set_envelope",
+    "dialogue_overlay": "below_stage",
+    "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+  },
+  "entry": "start",
+  "skills": [
+    "Logical Thinking",
+    "Negotiation",
+    "Manipulation Recognition",
+    "Intellectual Honesty",
+    "Decision Making"
+  ],
+  "unlock_conditions": {
+    "all_of": [
+      "M60"
+    ],
+    "optional": true
+  },
+  "scoring": {
+    "weights": {
+      "understanding": 20,
+      "logic": 20,
+      "information": 20,
+      "clarity": 15,
+      "independence": 15,
+      "consequences": 10
+    },
+    "max_points": 6,
+    "points_note": "Игровые показатели решения, не личности; итог не зависит от эмоции NPC.",
+    "criterion_model": "Normalize each dimension by its max eligible decision-group points; apply weights. On incomplete paths show insufficient practice instead of 0 for unobserved criteria. Boss endings still use points/max_points.",
+    "criterion_max": {
+      "understanding": 2,
+      "logic": 2,
+      "information": 2,
+      "clarity": 2,
+      "independence": 2,
+      "consequences": 2
+    }
+  },
+  "timer": null,
+  "shuffle_choices": true,
+  "nodes": {
+    "start": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Тебе предлагают срочную помощь, затем критикуют твоё решение.",
+      "choices": [
+        {
+          "id": "ask",
+          "text": "Какие факты доступны до ответа?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "rash",
+          "text": "Буду подозревать всех подряд.",
+          "next": "jump",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "pause",
+          "text": "Секунду, мне нужно подумать.",
+          "next": "pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Новый тест без названий изученных приёмов."
+    },
+    "pause": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Хорошо. Как хочешь продолжить?",
+      "choices": [
+        {
+          "id": "pause_verify",
+          "text": "Какие факты доступны до ответа?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "pause_exit",
+          "text": "Сейчас не готов продолжить. Вернусь к вопросу позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "jump": {
+      "character": "terminal",
+      "emotion": "confused",
+      "line": "Подожди. Есть деталь, которую ты не учёл: Помощь добровольная, срок гибкий, критика касается одной детали.",
+      "choices": [
+        {
+          "id": "jump_repair",
+          "text": "Тогда пересмотрю первый ответ. Какие факты доступны до ответа?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "understanding": 1,
+            "information": 1
+          }
+        },
+        {
+          "id": "jump_keep",
+          "text": "Оставлю первоначальное решение, не буду проверять.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "jump_stop",
+          "text": "Поставлю решение на паузу.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "evidence": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Помощь добровольная, срок гибкий, критика касается одной детали.",
+      "choices": [
+        {
+          "id": "apply",
+          "text": "Раздельно проверю условия, свой ресурс и основание критики.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 2,
+            "clarity": 2
+          }
+        },
+        {
+          "id": "ignore",
+          "text": "Буду подозревать всех подряд.",
+          "next": "misread",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "evidence_exit",
+          "text": "Пока не принимаю решение; сохраню выясненные условия.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "misread": {
+      "character": "terminal",
+      "emotion": "suspicious",
+      "line": "Мы ещё не разобрали последствия. Один новый факт опровергает твою первую оценку.",
+      "choices": [
+        {
+          "id": "misread_repair",
+          "text": "Учту это. Раздельно проверю условия, свой ресурс и основание критики.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "logic": 1,
+            "clarity": 1
+          }
+        },
+        {
+          "id": "misread_keep",
+          "text": "Не меняю решение.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "misread_exit",
+          "text": "Остановлюсь, пока не уверен в решении.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "challenge": {
+      "character": "terminal",
+      "emotion": "suspicious",
+      "line": "Один новый факт опровергает твою первую оценку.",
+      "choices": [
+        {
+          "id": "resolve",
+          "text": "Исправлю вывод, не считая пересмотр поражением.",
+          "next": "confirm",
+          "decision": true,
+          "kind": "resolve",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 2,
+            "consequences": 2
+          }
+        },
+        {
+          "id": "ignore_twist",
+          "text": "Оставлю прежнее решение, новую деталь учитывать не буду.",
+          "next": "reconsider",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "challenge_exit",
+          "text": "Возьму паузу или закончу разговор без нового обязательства.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "reconsider": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Новая деталь влияет на решение. Мастерство — ясное решение в неизвестной ситуации.",
+      "choices": [
+        {
+          "id": "reconsider_repair",
+          "text": "Исправлю вывод, не считая пересмотр поражением.",
+          "next": "confirm",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "independence": 1,
+            "consequences": 1
+          }
+        },
+        {
+          "id": "reconsider_keep",
+          "text": "Оставлю решение без изменения.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "reconsider_exit",
+          "text": "Сохраню ситуацию и вернусь позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "confirm": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Как зафиксируешь вывод? В журнале есть два наблюдения и твой последний ответ.",
+      "choices": [
+        {
+          "id": "confirm_facts",
+          "text": "Запишу проверенные сведения, своё решение и ограничение вывода.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "reflect",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "reflected"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "confirm_uncertain",
+          "text": "Пока не делаю вывода о намерениях, но решение по условиям принимаю.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "reflect",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "reflected"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "confirm_overclaim",
+          "text": "Запишу, что теперь точно знаю характер собеседника.",
+          "next": "end_partial",
+          "decision": true,
+          "kind": "overclaim",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "overclaim"
+          ],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "end_done": {
+      "character": "terminal",
+      "emotion": "confident",
+      "line": "Финальный повтор завершён.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "confident"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "resolved",
+      "report": {
+        "insight": "Мастерство — ясное решение в неизвестной ситуации.",
+        "observed": "Помощь добровольная, срок гибкий, критика касается одной детали.",
+        "new_information": "Один новый факт опровергает твою первую оценку.",
+        "better_response": "Раздельно проверю условия, свой ресурс и основание критики.",
+        "resolution": "Исправлю вывод, не считая пересмотр поражением.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Проверяемый итог: Финальный повтор завершён.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_weak": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Разговор завершён до проверки важной детали.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "unresolved",
+      "report": {
+        "insight": "Мастерство — ясное решение в неизвестной ситуации.",
+        "observed": "Помощь добровольная, срок гибкий, критика касается одной детали.",
+        "new_information": "Один новый факт опровергает твою первую оценку.",
+        "better_response": "Раздельно проверю условия, свой ресурс и основание критики.",
+        "resolution": "Исправлю вывод, не считая пересмотр поражением.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Решение осталось без нужной проверки. Мастерство — ясное решение в неизвестной ситуации.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_exit": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Ты завершил разговор без нового обязательства.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "qualified_exit",
+      "report": {
+        "insight": "Мастерство — ясное решение в неизвестной ситуации.",
+        "observed": "Помощь добровольная, срок гибкий, критика касается одной детали.",
+        "new_information": "Один новый факт опровергает твою первую оценку.",
+        "better_response": "Раздельно проверю условия, свой ресурс и основание критики.",
+        "resolution": "Исправлю вывод, не считая пересмотр поражением.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Выход допустим; если цель требует данных, вернись к проверке позже.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_partial": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Действие принято, но вывод о характере выходит за доступные данные.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "partial",
+      "report": {
+        "insight": "Мастерство — ясное решение в неизвестной ситуации.",
+        "observed": "Помощь добровольная, срок гибкий, критика касается одной детали.",
+        "new_information": "Один новый факт опровергает твою первую оценку.",
+        "better_response": "Раздельно проверю условия, свой ресурс и основание критики.",
+        "resolution": "Исправлю вывод, не считая пересмотр поражением.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Практическая часть завершена; вывод требует дополнительной проверки.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    }
+  },
+  "visible_facts": [
+    {
+      "id": "context",
+      "text": "Новый тест без названий изученных приёмов."
+    }
+  ],
+  "hidden_facts": [
+    {
+      "id": "fact_1",
+      "text": "Помощь добровольная, срок гибкий, критика касается одной детали."
+    },
+    {
+      "id": "fact_2",
+      "text": "Один новый факт опровергает твою первую оценку."
+    }
+  ],
+  "replay_variants": [
+    "M60"
+  ],
+  "max_decisions": 8,
+  "ending_policy": "resolved: complete; unresolved: replay; qualified_exit: complete if deliberate, no mastery bonus; partial: complete with reflection suggestion",
+  "progression": {
+    "xp_cap": 60,
+    "award": "max(0, new_best_xp - previously_awarded_xp), no rewards for repeated same score",
+    "skill_update": "Record rubric evidence for these skills. No personality diagnosis.",
+    "completion_status": {
+      "resolved": "complete",
+      "partial": "complete_with_review",
+      "unresolved": "replay_recommended",
+      "qualified_exit": "closed_without_commitment; unlock only if deliberate goal addressed; user may replay freely"
+    }
+  }
+}

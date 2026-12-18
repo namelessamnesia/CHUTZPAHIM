@@ -1,0 +1,30 @@
+{
+  "archive_entries": 372,
+  "unique_webp_hashes": 372,
+  "cast": 31,
+  "emotion_keys": [
+    "neutral",
+    "joy",
+    "surprise",
+    "sadness",
+    "anger",
+    "confusion",
+    "skepticism",
+    "nervous",
+    "confidence",
+    "annoyance",
+    "thoughtful",
+    "empathy"
+  ],
+  "catalog_missions": 38,
+  "scripted_prototypes": 13,
+  "concepts": 25,
+  "total_graph_nodes": 130,
+  "decision_nodes": 26,
+  "verified_cast_coverage": 31,
+  "reachable_all_nodes": true,
+  "valid_speaker_and_emotion_refs": true,
+  "runtime_tested": false,
+  "visuals_added": false,
+  "pending_pair_assets": true
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "white_studio",
+    "path": "assets/backgrounds/white_studio.png",
+    "center": "#f7f7f5",
+    "edge": "#dedfdf",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "silver_studio",
+    "path": "assets/backgrounds/silver_studio.png",
+    "center": "#b8b8b8",
+    "edge": "#929395",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "graphite",
+    "path": "assets/backgrounds/graphite.png",
+    "center": "#34363a",
+    "edge": "#111215",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "black_stage",
+    "path": "assets/backgrounds/black_stage.png",
+    "center": "#19181e",
+    "edge": "#050505",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "amber_room",
+    "path": "assets/backgrounds/amber_room.png",
+    "center": "#382b24",
+    "edge": "#151213",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "neuro_lab",
+    "path": "assets/backgrounds/neuro_lab.png",
+    "center": "#e2e9e7",
+    "edge": "#b7c7c6",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "pink_studio",
+    "path": "assets/backgrounds/pink_studio.png",
+    "center": "#f3d9e2",
+    "edge": "#cfa4b9",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "blue_glass",
+    "path": "assets/backgrounds/blue_glass.png",
+    "center": "#dce7f0",
+    "edge": "#8499ae",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "terminal_dark",
+    "path": "assets/backgrounds/terminal_dark.png",
+    "center": "#242426",
+    "edge": "#08090b",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  },
+  {
+    "id": "final_stage",
+    "path": "assets/backgrounds/final_stage.png",
+    "center": "#302536",
+    "edge": "#09090d",
+    "kind": "portrait_gradient",
+    "size": [
+      810,
+      1440
+    ]
+  }
+]

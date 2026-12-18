@@ -1,0 +1,3497 @@
+{
+  "schema_version": 1,
+  "bundle_id": "CHUTZPAH_ASSETS_v0.3.1",
+  "scenario_version": "0.3.0",
+  "source_version": "0.3.0",
+  "files": [
+    {
+      "source": "assets/backgrounds/amber_room.png",
+      "path": "assets/backgrounds/amber_room.png",
+      "original_sha256": "4008d36477f09c026853e36e9e017c318c4b4f0ec681e3aed828a54ae8f50d20",
+      "sha256": "4008d36477f09c026853e36e9e017c318c4b4f0ec681e3aed828a54ae8f50d20",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 52089,
+      "bytes": 52089
+    },
+    {
+      "source": "assets/backgrounds/black_stage.png",
+      "path": "assets/backgrounds/black_stage.png",
+      "original_sha256": "9df61f0d57047a768bd18187dfb60208e2bf3b7d22fda5cc2e176aa2be44114c",
+      "sha256": "9df61f0d57047a768bd18187dfb60208e2bf3b7d22fda5cc2e176aa2be44114c",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 45726,
+      "bytes": 45726
+    },
+    {
+      "source": "assets/backgrounds/blue_glass.png",
+      "path": "assets/backgrounds/blue_glass.png",
+      "original_sha256": "973a378cdbba3105512817fa560d71eef28899df70ebff3496218ed3de0bff34",
+      "sha256": "973a378cdbba3105512817fa560d71eef28899df70ebff3496218ed3de0bff34",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 101691,
+      "bytes": 101691
+    },
+    {
+      "source": "assets/backgrounds/final_stage.png",
+      "path": "assets/backgrounds/final_stage.png",
+      "original_sha256": "a5252cb6ec6f35cdee51a7a91e23fd0d1e985391fc3efe736c41217446accfe2",
+      "sha256": "a5252cb6ec6f35cdee51a7a91e23fd0d1e985391fc3efe736c41217446accfe2",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 65722,
+      "bytes": 65722
+    },
+    {
+      "source": "assets/backgrounds/graphite.png",
+      "path": "assets/backgrounds/graphite.png",
+      "original_sha256": "a4d55d07b60a182da4de573c477c923553b740546e883631680816f72bab0bff",
+      "sha256": "a4d55d07b60a182da4de573c477c923553b740546e883631680816f72bab0bff",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 64693,
+      "bytes": 64693
+    },
+    {
+      "source": "assets/backgrounds/neuro_lab.png",
+      "path": "assets/backgrounds/neuro_lab.png",
+      "original_sha256": "fabd834c846c370e68cccebd9bb1c9bfa020c81d9026690d8d971f933cf8efc8",
+      "sha256": "fabd834c846c370e68cccebd9bb1c9bfa020c81d9026690d8d971f933cf8efc8",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 66311,
+      "bytes": 66311
+    },
+    {
+      "source": "assets/backgrounds/pink_studio.png",
+      "path": "assets/backgrounds/pink_studio.png",
+      "original_sha256": "861a95cf171167e8c521825df1ff72f47f868469662028ea99d5c108be96c53b",
+      "sha256": "861a95cf171167e8c521825df1ff72f47f868469662028ea99d5c108be96c53b",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 74994,
+      "bytes": 74994
+    },
+    {
+      "source": "assets/backgrounds/silver_studio.png",
+      "path": "assets/backgrounds/silver_studio.png",
+      "original_sha256": "1a16c92ba1155506dc1a31edaf4b84d6456be9465aefa84a1744a1120ccfc0d8",
+      "sha256": "1a16c92ba1155506dc1a31edaf4b84d6456be9465aefa84a1744a1120ccfc0d8",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 66932,
+      "bytes": 66932
+    },
+    {
+      "source": "assets/backgrounds/terminal_dark.png",
+      "path": "assets/backgrounds/terminal_dark.png",
+      "original_sha256": "c178af19f05dddc65dcb049d66ed408f4a708edca626ffab3527ee0078d122d1",
+      "sha256": "c178af19f05dddc65dcb049d66ed408f4a708edca626ffab3527ee0078d122d1",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 44320,
+      "bytes": 44320
+    },
+    {
+      "source": "assets/backgrounds/white_studio.png",
+      "path": "assets/backgrounds/white_studio.png",
+      "original_sha256": "8dbd509601eaf705a18c04f1975109a00009343ddb77e299e6bb20a5f9486273",
+      "sha256": "8dbd509601eaf705a18c04f1975109a00009343ddb77e299e6bb20a5f9486273",
+      "size": [
+        810,
+        1440
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "original_png",
+      "quality": null,
+      "original_bytes": 49827,
+      "bytes": 49827
+    },
+    {
+      "source": "assets/references/01_glass_mixed.png",
+      "path": "assets/references/01_glass_mixed.webp",
+      "original_sha256": "f45fd1a3db8605059478052d622117f3d3714d5bfa363988958a966229eb320a",
+      "sha256": "adc8c06cedf67acb575a7bb9c31b32f997a9ef27690c092534026d252e7a4654",
+      "size": [
+        736,
+        414
+      ],
+      "alpha_sha256": "c2dd50acfddb266b1439efca2035494c23580f8abd0cc1ead3d38b93e7d5dfe0",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 169121,
+      "bytes": 20022
+    },
+    {
+      "source": "assets/references/02_friendly.png",
+      "path": "assets/references/02_friendly.webp",
+      "original_sha256": "1daa0a49a9110b66da51c5261bb8cd6360705a33d017000a59811a9b551d0b97",
+      "sha256": "14baab9c0c979cfd5db46bac977685cf9959246b477f890daac2484bdb8cc6f0",
+      "size": [
+        680,
+        680
+      ],
+      "alpha_sha256": "d4a3daff8e8e03b734002d4492627af435cf6f518d3aea13b11d977aba661945",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 386619,
+      "bytes": 46414
+    },
+    {
+      "source": "assets/references/03_charmer.png",
+      "path": "assets/references/03_charmer.webp",
+      "original_sha256": "19a6a7abdf7aedd3e2ca343620f5a9193e212aace027be8ebb74f5efd9ec4e7b",
+      "sha256": "c84ae96c0e874a26fe95dc2749df7580058288ba0955ee7da1e884f8d1b31fdf",
+      "size": [
+        736,
+        920
+      ],
+      "alpha_sha256": "fcd685577c0f69a3e30ce14f33c8f8c68f9a99e29de91cdb290feab44d3ca52f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 198940,
+      "bytes": 23360
+    },
+    {
+      "source": "assets/references/04_mask.png",
+      "path": "assets/references/04_mask.webp",
+      "original_sha256": "5e3bee8abdeb81c71b2cd040e15ed0bdc3451433e971691c971d47b39d3b65b7",
+      "sha256": "9b6a7820bd6b835773f7cb225bef2a0335970427e783d135edcf4b625185ccb6",
+      "size": [
+        719,
+        1280
+      ],
+      "alpha_sha256": "73bed9c4912c3a814a6074147ce4fc2d2d24869747508e36ef3f7491f7500030",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 320963,
+      "bytes": 36518
+    },
+    {
+      "source": "assets/references/05_joker.png",
+      "path": "assets/references/05_joker.webp",
+      "original_sha256": "25954ea54cb4572bd63f865a39a798813e02001794c2d0aae604ea3a334937c9",
+      "sha256": "95ae1df9a77224f4802e9742a2d7a70e8cc89380182a40914987fa150ca449e1",
+      "size": [
+        659,
+        1200
+      ],
+      "alpha_sha256": "7ffd854f74c2a360a0fe6d5690b002b78542ddbdb07e8647e420ce1da7a1dc37",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 408971,
+      "bytes": 43710
+    },
+    {
+      "source": "assets/references/06_skeptic.png",
+      "path": "assets/references/06_skeptic.webp",
+      "original_sha256": "9f2cb7b08d7dc51c6559bf0404ada54ab5410ef579772527232f5cc8357dde10",
+      "sha256": "080d9ac7950645f5450261fc3150e97b28b1f381810bd7fdee4b206c9a06d48e",
+      "size": [
+        1200,
+        1200
+      ],
+      "alpha_sha256": "680a1c22a8e114ea0c637847e8cc506794073a55f4350364c8a0421e7dbcc8f0",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 1360846,
+      "bytes": 169962
+    },
+    {
+      "source": "assets/references/07_paradox.png",
+      "path": "assets/references/07_paradox.webp",
+      "original_sha256": "57b90d23ed6d44c7f3a50ebd1c83901e6ea252739dd4be7d924941bf100e32fe",
+      "sha256": "aa9744b676063c64051e665511d553d9a1cb6529a3cdb3797efdc95805e23456",
+      "size": [
+        360,
+        640
+      ],
+      "alpha_sha256": "1516b21572cdecd2baad775e49c4a2d235b7ce37c9692d90df6b9e0df92f820c",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 171520,
+      "bytes": 25162
+    },
+    {
+      "source": "assets/references/08_trickster.png",
+      "path": "assets/references/08_trickster.webp",
+      "original_sha256": "d23a5e6be7a29dadb3e56d8ff58253a3a7c4bc0d159473e9a635899115ea3361",
+      "sha256": "b11c9e074112d5ba25901f7a2f37cf0ca1c447af9c5d8330d2bfcf87a22ce648",
+      "size": [
+        1200,
+        1500
+      ],
+      "alpha_sha256": "e0ad4c6deecf2a2f4133fe15a46e8af2b03c3adc2c01b061be7212985fdcda36",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 710471,
+      "bytes": 72518
+    },
+    {
+      "source": "assets/references/09_terminal_home.png",
+      "path": "assets/references/09_terminal_home.webp",
+      "original_sha256": "5a9ead2935f8a753c72d49a3596265e74e701a506634d3bfe676da5adcee6f9f",
+      "sha256": "3294dbe0c20471ba3dee0b91af654491f297c83b25bfead9640646901fb77a69",
+      "size": [
+        736,
+        736
+      ],
+      "alpha_sha256": "e74a2869d4d036934ab81fd441619a77b1406465d0cfb715a442f43638916bfe",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 361496,
+      "bytes": 41572
+    },
+    {
+      "source": "assets/references/10_heart.png",
+      "path": "assets/references/10_heart.webp",
+      "original_sha256": "30a76c86efd3aee155345b78fb5104213bb5c60501db8b09eb99cc8ab13d57b3",
+      "sha256": "710111d299075c3e40c0278bb195bf57204b118655b7cd01c72633bfbfcfdb90",
+      "size": [
+        736,
+        736
+      ],
+      "alpha_sha256": "e74a2869d4d036934ab81fd441619a77b1406465d0cfb715a442f43638916bfe",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 285947,
+      "bytes": 29272
+    },
+    {
+      "source": "assets/references/11_crown.png",
+      "path": "assets/references/11_crown.webp",
+      "original_sha256": "6efe9791b696c1f3aadf2383c7814608c0a78fcbf11eae366014c67eab74efdf",
+      "sha256": "84abe368557f4625fb9211648c1e655282dd03c7a3c66a8b34ecc1b29809e94d",
+      "size": [
+        736,
+        1308
+      ],
+      "alpha_sha256": "21ce580d4dde47998ab65d87908a23535cecc60f24d0d84d65b19f000d3d6188",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 517649,
+      "bytes": 45316
+    },
+    {
+      "source": "assets/references/12_clown.png",
+      "path": "assets/references/12_clown.webp",
+      "original_sha256": "95e9bdc58414b2549ad9b303690c9a9b8a9fc773e34cd3b9fbc0094d456e19f5",
+      "sha256": "d76774b5877ef966f675748e71efff07175775d15a22881964aa454f01e5d24c",
+      "size": [
+        1080,
+        1080
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 735341,
+      "bytes": 64490
+    },
+    {
+      "source": "assets/references/13_impulse.png",
+      "path": "assets/references/13_impulse.webp",
+      "original_sha256": "af098c6e4db7730c38016e0e872d598a1752780c048cd6e7273678a8e4562fe0",
+      "sha256": "69da430b9cdb11296f1bebac47fb4a3d079365193afdba3ab625173a5ecc8afd",
+      "size": [
+        1080,
+        1080
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 607193,
+      "bytes": 53894
+    },
+    {
+      "source": "assets/references/14_shadow.png",
+      "path": "assets/references/14_shadow.webp",
+      "original_sha256": "4ab47135f16d5c446e7c3f988a1a8d454d0f7286fadc9d20e1b8c2747a63a3e5",
+      "sha256": "82d0291994a6e65ae08ce0866600522a08987b12f778ac1d8bbbc6657022e61f",
+      "size": [
+        1080,
+        1080
+      ],
+      "alpha_sha256": "2428cd8f50d25b78e14cb80955b459218443dcbd2652c1a4deab809f50df44d9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 380703,
+      "bytes": 43952
+    },
+    {
+      "source": "assets/references/15_gray_background.png",
+      "path": "assets/references/15_gray_background.webp",
+      "original_sha256": "0a5c0871c18693e7b4d511694b9650db83e2ee14cb26eb785473e9c3e6cf326d",
+      "sha256": "e0c3728982c0ed365b21840bdb28b741f29dfbc4b20cf31f1aed5892ea5abab6",
+      "size": [
+        153,
+        210
+      ],
+      "alpha_sha256": "396c464b112bed329612470a644a4656a435e760582914cdc9227cf24f5ce85c",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 1190,
+      "bytes": 172
+    },
+    {
+      "source": "assets/references/16_closeup_reference.png",
+      "path": "assets/references/16_closeup_reference.webp",
+      "original_sha256": "8fce3fa559f8d14640c8abecc48e7ef8b1958b1518ab84ea294622beb4977509",
+      "sha256": "4404ce3afd8f43aaab8e6860d7a3f380f6a1cb53248574596b55ad315831defa",
+      "size": [
+        360,
+        640
+      ],
+      "alpha_sha256": "1516b21572cdecd2baad775e49c4a2d235b7ce37c9692d90df6b9e0df92f820c",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 171349,
+      "bytes": 25176
+    },
+    {
+      "source": "assets/references/17_terminal_framing_reference.png",
+      "path": "assets/references/17_terminal_framing_reference.webp",
+      "original_sha256": "5a9ead2935f8a753c72d49a3596265e74e701a506634d3bfe676da5adcee6f9f",
+      "sha256": "3294dbe0c20471ba3dee0b91af654491f297c83b25bfead9640646901fb77a69",
+      "size": [
+        736,
+        736
+      ],
+      "alpha_sha256": "e74a2869d4d036934ab81fd441619a77b1406465d0cfb715a442f43638916bfe",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 361496,
+      "bytes": 41572
+    },
+    {
+      "source": "assets/references/18_terminal_plush_ivory.png",
+      "path": "assets/references/18_terminal_plush_ivory.webp",
+      "original_sha256": "de4279e4f38b3215305c53e8d6579cf5c3596ce2e9eb9bc0976e027607744313",
+      "sha256": "50819c24988ce3c695ff06795c3d71f0703552456544034ee9443271b94f7246",
+      "size": [
+        420,
+        420
+      ],
+      "alpha_sha256": "a2f7db6d841532e0b247730601c502f3b10e9b5617d384ce5267032cfc2ef993",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 175306,
+      "bytes": 17922
+    },
+    {
+      "source": "assets/references/19_flower_skeptic_crimson.png",
+      "path": "assets/references/19_flower_skeptic_crimson.webp",
+      "original_sha256": "30e7485d829182b92a3598c9da4cc6bbf440415451feec2e4e308f348528c85d",
+      "sha256": "ad349aea793459befbf29134a81481488e74250822c47892677c7c5b42451396",
+      "size": [
+        736,
+        736
+      ],
+      "alpha_sha256": "e74a2869d4d036934ab81fd441619a77b1406465d0cfb715a442f43638916bfe",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 626808,
+      "bytes": 65448
+    },
+    {
+      "source": "assets/references/20_cap_smile_shadow.png",
+      "path": "assets/references/20_cap_smile_shadow.webp",
+      "original_sha256": "2582c47c5db50944bd795352e14801a1412a3c3c0ab1f1955d53c0a02b8848c9",
+      "sha256": "a0e36c62aa5e9d99fa790cb77b1d988421e1cb63a52e023aba732e6b172a7e7a",
+      "size": [
+        736,
+        736
+      ],
+      "alpha_sha256": "e74a2869d4d036934ab81fd441619a77b1406465d0cfb715a442f43638916bfe",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 416488,
+      "bytes": 41758
+    },
+    {
+      "source": "assets/references/21_patchwork_skull_rebel.png",
+      "path": "assets/references/21_patchwork_skull_rebel.webp",
+      "original_sha256": "a1d7d8bba6a02b63a6d7788aff56a80387faaca6c7e9190152cbc415683beaa0",
+      "sha256": "6eff87b93a8f0159ecb2cc437c53eb6e7a148364df047f4d20adab87114b4c00",
+      "size": [
+        720,
+        691
+      ],
+      "alpha_sha256": "4cdb326ca1902fef0853a58fa62e89c0f025afe15a8d58b0524ee83f15ff05dc",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 777883,
+      "bytes": 92870
+    },
+    {
+      "source": "assets/references/22_pink_victim_mask.png",
+      "path": "assets/references/22_pink_victim_mask.webp",
+      "original_sha256": "730d5c709683a1bfddecb017c77715d633fd4c78860d777d9d4c7184a5c0d757",
+      "sha256": "4dc80041dcc484df2e1dff3ceb4bc918e4bec8e960a55e87f08ed4d8e0f0fee8",
+      "size": [
+        600,
+        600
+      ],
+      "alpha_sha256": "6f689f11a9a4fe7a0d0bde03833e2129c8eef8aec06a000aa75cd5cc0ec385b0",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 450998,
+      "bytes": 46898
+    },
+    {
+      "source": "assets/references/23_neon_goblin_charmer.png",
+      "path": "assets/references/23_neon_goblin_charmer.webp",
+      "original_sha256": "c9ab7e516e243bb24e39fac9918cad3515ce5e0d7f2d66bf08eb6cea29969003",
+      "sha256": "df415f9d618deb2a52561af052e73e325058285614f005056a5622a40df7b47f",
+      "size": [
+        736,
+        1314
+      ],
+      "alpha_sha256": "197713dff9f7facfe379908febf7919ae9a9530fb2f31f75f6ea9cfb4a5f7852",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 1088075,
+      "bytes": 94436
+    },
+    {
+      "source": "assets/references/24_blue_demon_trickster.png",
+      "path": "assets/references/24_blue_demon_trickster.webp",
+      "original_sha256": "8873a098b1a51c415b2eda08ffd6391b7a5f48d133d639cc1b7df3fd1cb0f1b8",
+      "sha256": "ff96dcd5ffd8614bf6f79507e180020e5634de116a99617b7a6a2fe90e451149",
+      "size": [
+        736,
+        1314
+      ],
+      "alpha_sha256": "197713dff9f7facfe379908febf7919ae9a9530fb2f31f75f6ea9cfb4a5f7852",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 1236222,
+      "bytes": 115480
+    },
+    {
+      "source": "assets/references/25_striped_skull_mask.png",
+      "path": "assets/references/25_striped_skull_mask.webp",
+      "original_sha256": "ec73e3d32d6595113645c61f286ef051153def5b7348eb9c9047dddf49741932",
+      "sha256": "e3e99e51fabc0e85661b54605374675131ab4e25e7ebd59aecc2b46633b14cfc",
+      "size": [
+        736,
+        1314
+      ],
+      "alpha_sha256": "197713dff9f7facfe379908febf7919ae9a9530fb2f31f75f6ea9cfb4a5f7852",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 1468836,
+      "bytes": 146064
+    },
+    {
+      "source": "assets/references/26_visor_commander.png",
+      "path": "assets/references/26_visor_commander.webp",
+      "original_sha256": "a90697edfdb758a50b44c5bc1c9025e876493ec2dbcd3f4a7d59a7b2dd450f4b",
+      "sha256": "654bc07b93d0a9edab4994014250fd5b0ef6ff4404a9baa53c672e6be5d75867",
+      "size": [
+        736,
+        1308
+      ],
+      "alpha_sha256": "21ce580d4dde47998ab65d87908a23535cecc60f24d0d84d65b19f000d3d6188",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 1105761,
+      "bytes": 98674
+    },
+    {
+      "source": "assets/references/27_spiked_knight_analyst.png",
+      "path": "assets/references/27_spiked_knight_analyst.webp",
+      "original_sha256": "454be2972e70a8bc1f25d7d00b40cb4838c39c27c64a4e3a76884a114c86bf60",
+      "sha256": "12a782e99d71f689cdf87d3680d49e5c23890f5b3feb5479478b21214b344cf3",
+      "size": [
+        736,
+        1097
+      ],
+      "alpha_sha256": "911ccfcd1c702a818c1bf24b31c466b33da2f8ed4074eb5cdbd3f275878614ef",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 1371978,
+      "bytes": 144332
+    },
+    {
+      "source": "assets/references/28_beanie_charmer.png",
+      "path": "assets/references/28_beanie_charmer.webp",
+      "original_sha256": "a4c078dd398fe685ddf9ccb949aecf6fccb350f63067df55b4293d680267dade",
+      "sha256": "9d1e3803804da5374da3ed2822a42ea273f5f7fd9a6417a24109df5ac2c3cedb",
+      "size": [
+        735,
+        746
+      ],
+      "alpha_sha256": "0a05e7d1ef152aea1b8ca94caa4560e7b7bab25b78e1f3c5bf15d355f98a9e7a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 633744,
+      "bytes": 62240
+    },
+    {
+      "source": "assets/references/29_orange_jacket_friendly.png",
+      "path": "assets/references/29_orange_jacket_friendly.webp",
+      "original_sha256": "ba06e736c5f52e6c7b73286fcded0abe19d470fbd0c2ccdc298db5adf3c8bec1",
+      "sha256": "4ff74fc4a4abd92e42aab179dd6b5df4421ce5efc61da918b72d8d012fd399b9",
+      "size": [
+        632,
+        974
+      ],
+      "alpha_sha256": "598eb1b3cde18349d7ba9ea11ae120da17631a9855901c5f28d85e6aa0be7dce",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 370746,
+      "bytes": 33742
+    },
+    {
+      "source": "assets/references/30_skater_joker.png",
+      "path": "assets/references/30_skater_joker.webp",
+      "original_sha256": "f9848263e000f73c9dab8c82c70a8879fb2bedb7b806f064115ad5a6d663715d",
+      "sha256": "523a013db1b82deb225821e281d4d2aa313c8bf4a52e7bef28de4ef3e22ee2ef",
+      "size": [
+        735,
+        981
+      ],
+      "alpha_sha256": "366526f54e781e2985d82a8b95f9ab12c0379c4c2eec0c261834f33cd4aa1845",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 90,
+      "original_bytes": 489518,
+      "bytes": 45294
+    },
+    {
+      "source": "assets/sheets/charmer.png",
+      "path": "assets/sheets/charmer.webp",
+      "original_sha256": "c3c92d43d7f2f73907cbda314a07c87678e0b918f86e19adc154ab01be260792",
+      "sha256": "e910f36c3f7fab037768f9db8a792aa6d1ae2c5abb09ad176c4e9fb140c738aa",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha_sha256": "7fc4ede8d41379a8ecdc0a7ac1592b146266775c34f2ca07336ae27ad8060e0d",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 1511647,
+      "bytes": 370728
+    },
+    {
+      "source": "assets/sheets/clown.png",
+      "path": "assets/sheets/clown.webp",
+      "original_sha256": "d58d2062d1d2a95347c5acdfc7f42b73fd39e5693d3fa1512fce6045b82cd30d",
+      "sha256": "f6b2528da19970f33cb383b1b6e93a8b82ef12bd0dbc7f475d9593c77735978d",
+      "size": [
+        690,
+        344
+      ],
+      "alpha_sha256": "ef8c94a84592d20bff2c8ffe655f019f67d6fe1058aecf7305b453677552eb5a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 483848,
+      "bytes": 107852
+    },
+    {
+      "source": "assets/sheets/crown.png",
+      "path": "assets/sheets/crown.webp",
+      "original_sha256": "d80b0e200836566eecc9ded9e9e7e0a7c0fcc3f694d2da1ea939b30fd7da190a",
+      "sha256": "b40dbb016dbd9fb7a4e660bc2ae3ab9c75b424cdd844cdddaaf9951eb702f37e",
+      "size": [
+        680,
+        404
+      ],
+      "alpha_sha256": "8a027043b62b0787553ff7e7f61c828d07ef0d73ef2eb16d8526aecb1c36f417",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 567051,
+      "bytes": 129368
+    },
+    {
+      "source": "assets/sheets/friendly.png",
+      "path": "assets/sheets/friendly.webp",
+      "original_sha256": "f087a2f77b6cd8ec098d92b3b282f9fc3a1573927acb389827212ef7acfaedd7",
+      "sha256": "5e86a41ce8f83727173df209a5861134eafc2cf37be7c9f5d8751b84d05de83a",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha_sha256": "ed08e5bf7aa9d103c3c90212af466d593cea1c9f4afaa947c1b622bc9200d607",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 2326211,
+      "bytes": 484172
+    },
+    {
+      "source": "assets/sheets/glass_mixed.png",
+      "path": "assets/sheets/glass_mixed.webp",
+      "original_sha256": "128655349185bceda61fcacb83a69a801a1881f239f80e75c34da921962f9c92",
+      "sha256": "589fa355af9534c4dd80f2d907444ddd1a1ac408f9ffcd4366b6c59dc8f44d8a",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha_sha256": "35bff92225010b75c34c653cd5aa88c9faa59cc5dc289ac90af7c9edb3f90f10",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 1743340,
+      "bytes": 389052
+    },
+    {
+      "source": "assets/sheets/heart.png",
+      "path": "assets/sheets/heart.webp",
+      "original_sha256": "4083a833f9051f10243d6a4517aec05d1a90424abf50cea0157811f8228ffb0d",
+      "sha256": "f6ef89a1da45cc83537c1d0e207982eabbbf61e2325f0cf6fb10eaef34e3c4ea",
+      "size": [
+        1402,
+        1122
+      ],
+      "alpha_sha256": "43627db4d08c8fd319a91d548e3e65900c015c63a84e626650d10dbf3ed262e7",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 2276881,
+      "bytes": 523090
+    },
+    {
+      "source": "assets/sheets/impulse.png",
+      "path": "assets/sheets/impulse.webp",
+      "original_sha256": "14cb9a21db7ac7ba8c2e468901b8898f677217188aa1fd16efc5125dd1b1e3b2",
+      "sha256": "6eb3ca5df48c15091ae3df41aca7bb3c995072fde3a97b080e0e2378edeb6ca8",
+      "size": [
+        682,
+        344
+      ],
+      "alpha_sha256": "7ce04ee4372d7b00bf38882d7e1dea5402bce405ccf41bc81333acee1a085e4b",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 440636,
+      "bytes": 97468
+    },
+    {
+      "source": "assets/sheets/joker.png",
+      "path": "assets/sheets/joker.webp",
+      "original_sha256": "d14fab2131bf87ab9f33d05835bc94fe9ba87d648ef7eae0f57930ab7797bcf6",
+      "sha256": "5e469a9e48035a1be56eaf8d09cc95b6709f1a13a30aa96b3f4f501465cac0ed",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha_sha256": "e0270938c9f75bcaa8371e6e6bac64206b6c511a9a4878e868dd6e34581e3ef1",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 2156896,
+      "bytes": 582384
+    },
+    {
+      "source": "assets/sheets/mask.png",
+      "path": "assets/sheets/mask.webp",
+      "original_sha256": "44061970a9f49b974f8e28786c4db83b5c110064df5b167ed72a9fb34edf828d",
+      "sha256": "45b0840f894b709d5ff75b4908f0b4b8f800bd84c35fd848f1df21d5b978d840",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha_sha256": "d028e8137d83e2bd35bfa847a2ed7bc204b16ba44fd7a6b9fa405c1635693a7c",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 1962116,
+      "bytes": 457384
+    },
+    {
+      "source": "assets/sheets/new_cast_composite.png",
+      "path": "assets/sheets/new_cast_composite.webp",
+      "original_sha256": "6dc1646b583442dfe54c923951355ec044d76b80ab18ca6231824baa4e5fd547",
+      "sha256": "e177d750c4e907319c04b830f129ef13f76ab9e30c23d61d8e4bd9b624fae1d7",
+      "size": [
+        1448,
+        1086
+      ],
+      "alpha_sha256": "bfd2159eed63b65d0fc53b80e57938a455788cd7127f7a44edc0be7869e9df63",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 2577713,
+      "bytes": 593942
+    },
+    {
+      "source": "assets/sheets/paradox.png",
+      "path": "assets/sheets/paradox.webp",
+      "original_sha256": "f931774727e222fcff7d5ee9f96f62e9258fdfdd341324daf641bcdae3394d8f",
+      "sha256": "a310ab1de8a51f845124dd8f9a7043b1970308eb89a7eae0a5762e7eb4dbd91a",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha_sha256": "8dd9f5cac20313f8704433fc437ae73c8c61d14185580dc03488d737d1b6c0e5",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 2829221,
+      "bytes": 793050
+    },
+    {
+      "source": "assets/sheets/shadow.png",
+      "path": "assets/sheets/shadow.webp",
+      "original_sha256": "0407f3cbfec3582d717dcde9ab4beb3931b96816a267b495c3663e0ab6c3ad28",
+      "sha256": "d9b4f7e818aeceb420e90238dd72feafa1bea25871eb7bcb280a6bb6df4cbba0",
+      "size": [
+        710,
+        308
+      ],
+      "alpha_sha256": "83420976d6e5a7af311b724c4523560148e0b52114dcc07df32b24424329dce7",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 390112,
+      "bytes": 80504
+    },
+    {
+      "source": "assets/sheets/skeptic.png",
+      "path": "assets/sheets/skeptic.webp",
+      "original_sha256": "8f1671692e41e1f2d6947fc880bd0d1c3e463500ea0a06fba3b21705acc0af73",
+      "sha256": "426aed6e68c19aa04f41055b51c8abce2dd17d75aa7cf04d8131df2d4e95aa4f",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha_sha256": "69a32822447f36151b284d7a6c789d12f734fc2177b0e7aa8a7ef065b687593e",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 2307688,
+      "bytes": 577276
+    },
+    {
+      "source": "assets/sheets/trickster.png",
+      "path": "assets/sheets/trickster.webp",
+      "original_sha256": "005d0490c2f0ee0e9408b0aa0e7841ccfcd63816edc5162eed233f503dcfcbbd",
+      "sha256": "2aa02b9ff3d487535433f3bb2c0acc5c7db6ad7d015748141450f2c525e0a095",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha_sha256": "b0946743082d4365fe563017b58f6b51d414e9dc263d81385565308f0ce44cf4",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 87,
+      "original_bytes": 1969747,
+      "bytes": 407932
+    },
+    {
+      "source": "assets/sprites/analyst/angry.png",
+      "path": "assets/sprites/analyst/angry.webp",
+      "original_sha256": "a43d302dddfbca853bc7de4243527edcd25bf95191a4d332a7e7183f00c4ce5f",
+      "sha256": "1a7605bef3b813e998f3d8c1936e6c6663fa95387b24604c2d70f7e2a445dff5",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "cdbc4c26eb2ff4316ca1a58e2eaab112c1521b2fb13168c4b928a7710b32f1c2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 218802,
+      "bytes": 50890
+    },
+    {
+      "source": "assets/sprites/analyst/laughing.png",
+      "path": "assets/sprites/analyst/laughing.webp",
+      "original_sha256": "d0a1d3deab189ca42e372d8fbd151135a49e50d0d6bce27d97a0d6cfe6cbd00b",
+      "sha256": "f9e2b96e7f7f458eb55bb6650476eb6adc60a1df3107e4fbaa124c3c53734139",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b71f7321af21be2015304179be1e2e1f01b07c83e0435aeaf4291c0e2010102c",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 224267,
+      "bytes": 53584
+    },
+    {
+      "source": "assets/sprites/analyst/neutral.png",
+      "path": "assets/sprites/analyst/neutral.webp",
+      "original_sha256": "72ef8148bcf39bff5e3a9760e9032a8d765d8afe51d2d8a2eaab076de53e521e",
+      "sha256": "864bf8ab37b1b31e710496cb422ceccac64fb6fb43bd54ed571fab232469b97d",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "bd465673df05391b28d10e7be98b61d457f89ce090907ce500a0666f43783fb2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 198033,
+      "bytes": 45472
+    },
+    {
+      "source": "assets/sprites/analyst/sad.png",
+      "path": "assets/sprites/analyst/sad.webp",
+      "original_sha256": "e9b0641b3f729ddeba0438ecbde6753872182dac00c8f040ad0bba41e27cbd60",
+      "sha256": "7073605e803a9e386cb91cb72460cf35fabb1bf43d49cd3a71b7efbe61555336",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "80e6d22eacb4692a9c14c3f1fad3ccd1ba91dc117bca0590b763e3afc97efe4c",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 220968,
+      "bytes": 52030
+    },
+    {
+      "source": "assets/sprites/analyst/shocked.png",
+      "path": "assets/sprites/analyst/shocked.webp",
+      "original_sha256": "f8a137c8e37c09e3bd8b720ebe92b88a18b492a9965213b8aa034ed70f9155ab",
+      "sha256": "0f534fa944bc5910384f934ea12b0bc01adfd53ce0844f1d48ce1f0329abf1cb",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "fcde5b802b1e5f9864211311172d380f1dfe478ba6e5cff88a558652749c473f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 221072,
+      "bytes": 52244
+    },
+    {
+      "source": "assets/sprites/analyst/suspicious.png",
+      "path": "assets/sprites/analyst/suspicious.webp",
+      "original_sha256": "47f27697fb1bc1b28d9fcc4e666c445aa5f01246b0b6e613ab150ad7606b38ae",
+      "sha256": "3f24dfd6de77b760afd12337a95594dc14568db2cacbf00914e3a83e73b7fa75",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "4177a77577038cee24046d0d691d98c806eddd8bfffe1134c39d01021a102162",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 209025,
+      "bytes": 48914
+    },
+    {
+      "source": "assets/sprites/beanie_charmer/neutral.png",
+      "path": "assets/sprites/beanie_charmer/neutral.webp",
+      "original_sha256": "a4c078dd398fe685ddf9ccb949aecf6fccb350f63067df55b4293d680267dade",
+      "sha256": "ced5e615f62d86fa545622938dd5074103596090ef9625f8d85d043cbd426688",
+      "size": [
+        735,
+        746
+      ],
+      "alpha_sha256": "0a05e7d1ef152aea1b8ca94caa4560e7b7bab25b78e1f3c5bf15d355f98a9e7a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 633744,
+      "bytes": 77330
+    },
+    {
+      "source": "assets/sprites/blue_demon_trickster/neutral.png",
+      "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+      "original_sha256": "8873a098b1a51c415b2eda08ffd6391b7a5f48d133d639cc1b7df3fd1cb0f1b8",
+      "sha256": "34fbd8f9be55f2fd849eccbcd8001abfbe6b96513b1fd30e47dee03f1b7cbd43",
+      "size": [
+        736,
+        1314
+      ],
+      "alpha_sha256": "197713dff9f7facfe379908febf7919ae9a9530fb2f31f75f6ea9cfb4a5f7852",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 1236222,
+      "bytes": 148040
+    },
+    {
+      "source": "assets/sprites/cap_smile_shadow/neutral.png",
+      "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+      "original_sha256": "2582c47c5db50944bd795352e14801a1412a3c3c0ab1f1955d53c0a02b8848c9",
+      "sha256": "48f21067c8889692e266ab9324415ee36cb024cfd71bdccdb25f669acba0e608",
+      "size": [
+        736,
+        736
+      ],
+      "alpha_sha256": "e74a2869d4d036934ab81fd441619a77b1406465d0cfb715a442f43638916bfe",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 416488,
+      "bytes": 52548
+    },
+    {
+      "source": "assets/sprites/charmer/angry.png",
+      "path": "assets/sprites/charmer/angry.webp",
+      "original_sha256": "38b6401706db45b3f9740357ad77c223b96634d3ba0e3185ff3359f5199e90f2",
+      "sha256": "ce77efc4291fb961e4b39999c6f8d4778d70e0f6c203e1c65e65ea7e6df1bf7c",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "ae22df4b4659a4ae573f39bedde1d33f9e7c160981d29376b4d4230f8dcc4ef4",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 178813,
+      "bytes": 34114
+    },
+    {
+      "source": "assets/sprites/charmer/confident.png",
+      "path": "assets/sprites/charmer/confident.webp",
+      "original_sha256": "d45c4c32639ea57d2e43e430484d05cf63eeaafe6a2bcad7f72e6d892135ce96",
+      "sha256": "407b2baeca80b01a98e4bd5a515e1aeb20bf42642d5353bc1bd98fd5ac3cb56a",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "81b051ac86f0964f4f5899281a35d6947f48e4951a9f9803e735439a566fb9a5",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 177595,
+      "bytes": 34362
+    },
+    {
+      "source": "assets/sprites/charmer/confused.png",
+      "path": "assets/sprites/charmer/confused.webp",
+      "original_sha256": "661555e69b9f24a49f602715e3278fc8252505fa17823d1f83df15cfe0049bdb",
+      "sha256": "c1be8915da257da558decaf9ed04109a3f2c920de747eddd11e21d94a8a17864",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "232fe257826734d9a1bf8afeb6425a515ddd6c30b6afa2f58c8b4e031907591f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 179835,
+      "bytes": 34112
+    },
+    {
+      "source": "assets/sprites/charmer/defeated.png",
+      "path": "assets/sprites/charmer/defeated.webp",
+      "original_sha256": "211beec9112fd342d90c4dc4311e0e344c1340efdce01dce14dfc0e3bdea4dd7",
+      "sha256": "5006e17ba210acbf9ad105c32e2ed01e5e5888e4c97335f9cdfa16fcf90ffb98",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "72891b178f575624d0928a18eaaa1c3235008fe7d5ba38f3546466a44c299689",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 176253,
+      "bytes": 33816
+    },
+    {
+      "source": "assets/sprites/charmer/furious.png",
+      "path": "assets/sprites/charmer/furious.webp",
+      "original_sha256": "e6ba2acaa1907ee047d8a82ecdada226a99047ded03f6b5d2a7ac3bfb4528df0",
+      "sha256": "be2cabae92c31c7b2bddc8e5f775912554df6725ce30467e5405fb49c14c87fb",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "8233a1cfde76d09c3a5371aed2e43b9e803154929e46274c9c5c6cc4f547ac05",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 183203,
+      "bytes": 35416
+    },
+    {
+      "source": "assets/sprites/charmer/happy.png",
+      "path": "assets/sprites/charmer/happy.webp",
+      "original_sha256": "35f8fc45a0fc273a9e6c4cea731d446c2d88baa4685fb33dbfb2c1f2cb11dbbe",
+      "sha256": "3e5242cb309be03517552ddffab81dcba525e70027139cd64e084b4b8ffc2145",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "21cb16b02bedb224078785bff1eed56bd16b80b4592b1a6e7e6d6710fdb36bd7",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 171819,
+      "bytes": 33042
+    },
+    {
+      "source": "assets/sprites/charmer/laughing.png",
+      "path": "assets/sprites/charmer/laughing.webp",
+      "original_sha256": "8de924ca41140d0a9f469fdef7e381312dfb88b8bbc87d5a147a8fe89850c32f",
+      "sha256": "c2e3752c3bd4730d5da23db45a31fb9843290effaa3cc28e55a037c81c6a66b3",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "2dca2204aceadda7308c62581dd6a11d760fc0fbcd89887c4a841608f15efb1b",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 173885,
+      "bytes": 33664
+    },
+    {
+      "source": "assets/sprites/charmer/neutral.png",
+      "path": "assets/sprites/charmer/neutral.webp",
+      "original_sha256": "4d316ee496bbbaebcac8154d97b2ac4bfd86c81f40c20fa9fd0960ca005990b0",
+      "sha256": "5f7dd2c7220314c9b160cff2e944f686b82b468c94f2bda258a4afe59b7476e4",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "cf93ce65eedf849f24990e167c2cee10eb550797748e4c94f8cc2c4965097193",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 167471,
+      "bytes": 32358
+    },
+    {
+      "source": "assets/sprites/charmer/sad.png",
+      "path": "assets/sprites/charmer/sad.webp",
+      "original_sha256": "e31aae1319c14b59658d28cc41094d016a5722ff58a9731c1d022c689618cbbd",
+      "sha256": "65dfabc4dceafbefd593a8c1f7e7440abafe999f5c11f08ac544df37123c0592",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "7d7b5977e0fa70b42599aaa4d28a51e9bd0245c7af5ea768965f8f2d2c43d926",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 177268,
+      "bytes": 34472
+    },
+    {
+      "source": "assets/sprites/charmer/shocked.png",
+      "path": "assets/sprites/charmer/shocked.webp",
+      "original_sha256": "5a015b4cfc687cbad44b87e45672ccb8a5e7862b824757f19ab465d0d2bd1688",
+      "sha256": "4fa516bdda8333194306b98164bd988afd85a662bcd03a3c8a5c5edaf60d4a75",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b2750d42e7b9baf80aa0fe6e27584ad61a8fa5286453a7eacb8fc9f00e5832d2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 181135,
+      "bytes": 35078
+    },
+    {
+      "source": "assets/sprites/charmer/smug.png",
+      "path": "assets/sprites/charmer/smug.webp",
+      "original_sha256": "47a96e627322a0e98c6ea62f5ea7a97c44909ae52a883d1ae82de84bb0549039",
+      "sha256": "fe4253cdd03ef58789a2274f270a518c6bf074b628b96d4aa2dd32aeb42ba8ba",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "80a07914ef54fa6b45a17c9cefbb9e31403c5bea31c95b2c006c8932ab978fd4",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 169298,
+      "bytes": 32586
+    },
+    {
+      "source": "assets/sprites/charmer/suspicious.png",
+      "path": "assets/sprites/charmer/suspicious.webp",
+      "original_sha256": "f7b45cc67f47194516208c1d9079afd95d6fcc079d8d6f16e452a19d68727adf",
+      "sha256": "f1ee41e813162b6e338d9dd153da73d665cf466e9320f8859966eae282bcdd65",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "3703280f25855ef68efa27aa5527bbd6d35471b6db5adfe87c1f4b32644a74b3",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 170845,
+      "bytes": 33298
+    },
+    {
+      "source": "assets/sprites/clown/angry.png",
+      "path": "assets/sprites/clown/angry.webp",
+      "original_sha256": "4eeae9b666f7c764f1b7eb24a3974ba365b0eb29c79d24f34dd613f9b1223bd6",
+      "sha256": "a320b5aa35f1f43621374be62dfc3121f0de9c830bf87263bb1ed71832a08363",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "12461d87290c0637b4fd0114f82b2049300c3c5dc813fac1c716d8f6e8149838",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 141168,
+      "bytes": 41394
+    },
+    {
+      "source": "assets/sprites/clown/confident.png",
+      "path": "assets/sprites/clown/confident.webp",
+      "original_sha256": "6ada37db4e1c6567377436f178a8bc0d592b6a35dde63ab064fcd1f0ce9f5654",
+      "sha256": "2760d7d9bbf61a1d07eba020615120ca2ebca890b3b243ac42831ee78915f6c6",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "db050030d19f241ea03695ae15d7b67ec69f4b215fd1299171c34da9bd34bc87",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 140176,
+      "bytes": 43092
+    },
+    {
+      "source": "assets/sprites/clown/confused.png",
+      "path": "assets/sprites/clown/confused.webp",
+      "original_sha256": "afcd396ba4be9b3a43223ae4dfd0000526242a94bc97a41e57b1f993536b46bc",
+      "sha256": "deb04a4cc2f18af5c451851bd444ca1143d45647a3c9e85d660fdc6d312eeef4",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "638ac2f19182799dba091b7a76dc403efad8eb971773f8c1b35def751420986f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 120014,
+      "bytes": 36464
+    },
+    {
+      "source": "assets/sprites/clown/defeated.png",
+      "path": "assets/sprites/clown/defeated.webp",
+      "original_sha256": "11efc6f6bf5273339f0e64d8e3026a359b29918a51b04a5cfbddad93fa2c54a7",
+      "sha256": "a580bbec6eeb9c6368b769a4d710b88661c8623611990e5c1f76c8eaaa90edeb",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "d0339580f12c1f99737c6b80e37e0a6dfb93369503717bbb42579ebfd15cd3f8",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 114556,
+      "bytes": 37202
+    },
+    {
+      "source": "assets/sprites/clown/furious.png",
+      "path": "assets/sprites/clown/furious.webp",
+      "original_sha256": "c57ed84ae50ca831f8203252c6a437d49f762416cf63ec8521d424c7aed42939",
+      "sha256": "40bd470d3d279c03e1245a5f32663cdb6428aa2b5cacb340e3e024d3f6bc4f0e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "5dfc56ab0850b323707ac9658040cea14f1e86c463bfb61b88ba9cdea58d1038",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 132041,
+      "bytes": 37804
+    },
+    {
+      "source": "assets/sprites/clown/happy.png",
+      "path": "assets/sprites/clown/happy.webp",
+      "original_sha256": "bca718aaee330936ad535da628db7eebaa962ef6e044646cf1b774506bbfc186",
+      "sha256": "dab3c77fbcc730b60b8b286f0a23e58475a9a4a1110f6a65507932603d06e8d0",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "e91a66c6601a75816e456cf0fbea13689e05e8580e8ed2509ee9aa0a17e3bb6d",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 122219,
+      "bytes": 36156
+    },
+    {
+      "source": "assets/sprites/clown/laughing.png",
+      "path": "assets/sprites/clown/laughing.webp",
+      "original_sha256": "258fe088f90203b5157f8bfd255d4e43b66accb0ea055d245bd88f35c712ba6a",
+      "sha256": "b9d0099bcdbc14c402ae7b655d8d89a2a6042e82275d9049b3f8180f034ab844",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "2ece289e3cb2fa6366d1216d71805a5e103071aa0578048cb391e4314d354771",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 129598,
+      "bytes": 36768
+    },
+    {
+      "source": "assets/sprites/clown/neutral.png",
+      "path": "assets/sprites/clown/neutral.webp",
+      "original_sha256": "cefefbb021f882876170127af02f5ee9b93e531064193535259ea93ebbbdba1e",
+      "sha256": "5b98f8c5d80debf81c6c53664d19125b755ec5ad8b171e78599c5e81d6e5b01f",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "1d013c2bbe575f5516b76daa60e239c72baed6dbbb6f601a44229c099a33dba1",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 126142,
+      "bytes": 38640
+    },
+    {
+      "source": "assets/sprites/clown/sad.png",
+      "path": "assets/sprites/clown/sad.webp",
+      "original_sha256": "9411f58bc941d28bd1fd3183f24479907f4c3f536be4951f707c5965af5aa70a",
+      "sha256": "649e9d2f3a993306d2e6990099db632ec8bd1771c5dcfc61834abefa2b61c46f",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "d2a8ecbd9dba1920fbff8b78d84d651959fd597a89756d08dea16c42c3607261",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 116363,
+      "bytes": 36190
+    },
+    {
+      "source": "assets/sprites/clown/shocked.png",
+      "path": "assets/sprites/clown/shocked.webp",
+      "original_sha256": "a04f84579b4e0f2474376e9e9ab26844c3dc6134321b2092a51e2b2f88ed488c",
+      "sha256": "12ce232581bed8623ff2f691e0411cfb074048f074a891c69f4b08f49aec778e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "6a02e62fe8a02c32afc0c64f5c0bcdc5110ffde56cf8e5a1d477c2f8611e034a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 123225,
+      "bytes": 38316
+    },
+    {
+      "source": "assets/sprites/clown/smug.png",
+      "path": "assets/sprites/clown/smug.webp",
+      "original_sha256": "6bd8cb9b0e673143bd3219939f481ed5caf795b9f638554f6ad2f439da1dc097",
+      "sha256": "1d1d7ab54ed9ed99c6103bce622137f237a334e15645b54285583ae3c1d1f78e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b6ef9e70eb9a8478a0de85d6e01a0d1e0fa07b98650c620f5011d7b30435b56f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 112198,
+      "bytes": 33582
+    },
+    {
+      "source": "assets/sprites/clown/suspicious.png",
+      "path": "assets/sprites/clown/suspicious.webp",
+      "original_sha256": "f5f020dd750948fac3ce6f7b7ecef0c160211c9a7c845912aeb09b12fca2d046",
+      "sha256": "423adf79f547c411967cfeab409f3f0e1eb79d84b71085fdb6b156ebe7031a52",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "88cf8f0dba1ace5c030d2c80312b654a6ff83b2c3ebb247d56587c44a6199da3",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 115648,
+      "bytes": 35428
+    },
+    {
+      "source": "assets/sprites/crown/angry.png",
+      "path": "assets/sprites/crown/angry.webp",
+      "original_sha256": "458ddeec45c77cbdd183ecea71ba0607961297bf859e683a358430c277921eb2",
+      "sha256": "86e18f76c8850e94c7760a108e18789d4cd58ffaedfc9d4adc0427522fc9e573",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "f60d7a93b43b25acf12783a3f3d7f1f9a822b5ffaafee15deffc292678c99e49",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 179064,
+      "bytes": 46132
+    },
+    {
+      "source": "assets/sprites/crown/confident.png",
+      "path": "assets/sprites/crown/confident.webp",
+      "original_sha256": "e8614ef4bd6c5490ff07c488619eaa870bb76bce1ea5933f43f5c34f7fb0525b",
+      "sha256": "e8263fcce3c0dadeecd0edffe0604025ace30a23ad9ae647e94e04d5776c8416",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "5f8a75c78bfffbbf5097b826b3df024e4520b33f041a3fb90c4b5dbc03c9ddca",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 174859,
+      "bytes": 46772
+    },
+    {
+      "source": "assets/sprites/crown/confused.png",
+      "path": "assets/sprites/crown/confused.webp",
+      "original_sha256": "9157f8b7277b7541a8553fdf8a00a352c486b4d876f0ec58f13b3483e6b1a5e2",
+      "sha256": "ad418b08b673b12f7554f67e0b7c142cc2eb84d2fe07f54c51f9042f52eb325b",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "6320a9dd979cf156e95b9849c351986151d185a481df9106fe8e8a376d421394",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 183523,
+      "bytes": 50646
+    },
+    {
+      "source": "assets/sprites/crown/defeated.png",
+      "path": "assets/sprites/crown/defeated.webp",
+      "original_sha256": "5f31b95e7a39862c71ddadcfda494d0530e391df7e466a2e005b85adb82eab89",
+      "sha256": "9bcb62ce6c8457e7f177f53b3bdad455a0c18361ed18881391a698fd0bf20d0d",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "f41886fd53dac64aed925081d7ede9b30f74f9e096d9978e87e97c4a513099ba",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 165309,
+      "bytes": 45044
+    },
+    {
+      "source": "assets/sprites/crown/furious.png",
+      "path": "assets/sprites/crown/furious.webp",
+      "original_sha256": "dcf4d65592fa474cade4136846e0eb2218a0217d412bbfd398334fd69bc65c77",
+      "sha256": "23a47046956598e9d7aec784997c2340015524242c77babd44a8a7744d722fd5",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "3d329b98ae7b36ff21c613fc336e3611ea4a50f0e5fed923f0d09b43eec96b51",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 176094,
+      "bytes": 44800
+    },
+    {
+      "source": "assets/sprites/crown/happy.png",
+      "path": "assets/sprites/crown/happy.webp",
+      "original_sha256": "d32bd5742ac5160aa9fc218cc11eee79e2bdea10967a7445b9e1f56632076455",
+      "sha256": "ad8e4d5efd421e4ade94dc8714b030f055f62602861c3ea8fe2db2d939586a48",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "69ba8dfe932f574f9812054fbc6f2b95570476c70ef3a9c53e1993588a69db09",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 184162,
+      "bytes": 48090
+    },
+    {
+      "source": "assets/sprites/crown/laughing.png",
+      "path": "assets/sprites/crown/laughing.webp",
+      "original_sha256": "618bcee26a15e7b8d1709541df154113d40178b24ef3f2ef31c88d4aec6a2a66",
+      "sha256": "97723b7e964bf39d351331dd9977f89a42ffebd55d70c1e863b52c490238c699",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "288a072ea5a80d261b57c8beb481767027f73db6597fc70bc42290dbe1100278",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 188380,
+      "bytes": 49046
+    },
+    {
+      "source": "assets/sprites/crown/neutral.png",
+      "path": "assets/sprites/crown/neutral.webp",
+      "original_sha256": "8c52be97d710265f4cd5560d880c317ab5fe90d94295a12c5caaa3c7b8b05c87",
+      "sha256": "06b97263aa840cda3ac59ecae264091c2200064648ba31bbac4ed770ef7b017e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "739f6f63fb62f05ec07c7c8e45e41cfe4d5f08d4fdc5090fac218bd811e2df46",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 182389,
+      "bytes": 46472
+    },
+    {
+      "source": "assets/sprites/crown/sad.png",
+      "path": "assets/sprites/crown/sad.webp",
+      "original_sha256": "2325e8c6e7d7561e3fe41353ef3c02e11fd6b82c55a6177c44cec23fce3103cc",
+      "sha256": "d7b53f5c640aa5dfe5cdbd5d0128274010582f2e2d35293c0d1e9041a6fdae47",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "22c7b5f61335530084cac2ed3e8bb242900172d2daf4ffc776f44e00c5680e8b",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 173845,
+      "bytes": 45724
+    },
+    {
+      "source": "assets/sprites/crown/shocked.png",
+      "path": "assets/sprites/crown/shocked.webp",
+      "original_sha256": "6bcbf1ffd868e10a3f25ab483229b83aadd1b02738b86cfb840cfd033e9d8ca7",
+      "sha256": "71864387fa8e73183ce8efb8eb63e22f22e2720d3d5642a601fdff81fb2daf60",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "99c140e064a0b2ecd3fa46a191621baed7b6328d5830ec12a03df2dbdd983aa8",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 172007,
+      "bytes": 43524
+    },
+    {
+      "source": "assets/sprites/crown/smug.png",
+      "path": "assets/sprites/crown/smug.webp",
+      "original_sha256": "23a40be2bc5b5d77bb1bf222278d70f29369126c0133fe2f97c0ac03fe798b15",
+      "sha256": "da69eef1cc4906bc6f13de61961576015b9c31febf66e2851c45d4796845b864",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "28632d17a6e1464e13472ab9b1efe4fafe4ca432bcb5678a7b2e5d225a17e680",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 179616,
+      "bytes": 47282
+    },
+    {
+      "source": "assets/sprites/crown/suspicious.png",
+      "path": "assets/sprites/crown/suspicious.webp",
+      "original_sha256": "c1b1e95f3a629dbdc4b2a9a2ebb0eb545df8a707e839122eae45c375d7b48c57",
+      "sha256": "845260d4055b6a507cce8759f079a35aa21938cf239d5b183cdd495214a0abd3",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "e7b954ab892287226347fc9e6eec467f9b32a633acbd6f256375d7f3db74098a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 170109,
+      "bytes": 45400
+    },
+    {
+      "source": "assets/sprites/flower_skeptic_crimson/neutral.png",
+      "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+      "original_sha256": "30e7485d829182b92a3598c9da4cc6bbf440415451feec2e4e308f348528c85d",
+      "sha256": "05f520daf00ea3e19b62a8e199eee7913592014437a8728ed5c8ed02c27ffe47",
+      "size": [
+        736,
+        736
+      ],
+      "alpha_sha256": "e74a2869d4d036934ab81fd441619a77b1406465d0cfb715a442f43638916bfe",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 626808,
+      "bytes": 75872
+    },
+    {
+      "source": "assets/sprites/friendly/angry.png",
+      "path": "assets/sprites/friendly/angry.webp",
+      "original_sha256": "2f78374b9e1fb14e7fbd0123dfc7d09aaf72f0fda9d778efb989bde62c25e364",
+      "sha256": "e14c11843d4b0b24c945b7de1be7d0711ee716b7407468eb5e5d2cff18772f63",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "eb9ba803cc27333d85b5ffbf8ca9c2b231524253947b1c56bb4bc4fbd337900e",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 244175,
+      "bytes": 56742
+    },
+    {
+      "source": "assets/sprites/friendly/confident.png",
+      "path": "assets/sprites/friendly/confident.webp",
+      "original_sha256": "919c2240f1ae44412970d1b9276f2ff0f2eaed2186e4abb60100a9a260d04a95",
+      "sha256": "8f998158921b6d268e643475df51b821ce8fca108e69b6db4656403f40241667",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b3ce9bc35c8f7861cf7e8114c907e71b38e1adb5998cb797bf3e25fa2448ca36",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 244071,
+      "bytes": 56976
+    },
+    {
+      "source": "assets/sprites/friendly/confused.png",
+      "path": "assets/sprites/friendly/confused.webp",
+      "original_sha256": "01b055d388782ca01afa6828d450acda8baf2b57ca5dfb3fc37cb5535544711e",
+      "sha256": "0ed13ee35d845d82cf817df04ec69ea52f48dfb3c6dcc56ceb3bf1d58d17f9cf",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a931240e4011ea377b6031dc10649adcdd849c1425dc09eb7a1b76d6b181e25a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 246450,
+      "bytes": 57238
+    },
+    {
+      "source": "assets/sprites/friendly/defeated.png",
+      "path": "assets/sprites/friendly/defeated.webp",
+      "original_sha256": "f80c37dde872e82ede113861a6d66dd1ffd6a87d83c6f47ab51cc9b2663ce69f",
+      "sha256": "a25b030e77fbd054735ed947fcab0dd86c8b503df0b2aa4b9867722bcc97c628",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "3870a75b7bfdfb1ec0bb1d13f00b00caae284974c6076249f83de62c4a9606cc",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 247459,
+      "bytes": 58020
+    },
+    {
+      "source": "assets/sprites/friendly/furious.png",
+      "path": "assets/sprites/friendly/furious.webp",
+      "original_sha256": "ddc9f90df78db61034084263a98d8406ac843df0dc146580c27d2239f4f52c2b",
+      "sha256": "f0cce97cc9d2a3faa11fba89f94b2066eb423d7edc4eb97a6267dc05afe3bef8",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "e9f7b88073b0c6388d8b0e4df4d04e7e5c3f8275b5ce05148d3fa734bc5a604e",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 246973,
+      "bytes": 58120
+    },
+    {
+      "source": "assets/sprites/friendly/happy.png",
+      "path": "assets/sprites/friendly/happy.webp",
+      "original_sha256": "87c321f7770346961082e6125570cfd51ef3d92df5bd2e4fcccddfd164bb243a",
+      "sha256": "e5df936661f52a3746fb578d7759c397be5a2f3793ffeab65ad3ed2e5623b8db",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "058937c9a2b993805f471787fdd73998b035a862aba56983d928e2c5e11cf61f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 243234,
+      "bytes": 55740
+    },
+    {
+      "source": "assets/sprites/friendly/laughing.png",
+      "path": "assets/sprites/friendly/laughing.webp",
+      "original_sha256": "f16eb1b21f917a44df095bb7c000f7cea656e76baa985b747c8f75f7de6b6068",
+      "sha256": "77b30bee7ad789ce5a7cb7afda1bc7d49a5687179dd6c141efaefb63a8ee9def",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a3128ac81b3f1e39ee815b2e8a3382f398bed62fb024e324ce35a6f8e17cb8e9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 244309,
+      "bytes": 57650
+    },
+    {
+      "source": "assets/sprites/friendly/neutral.png",
+      "path": "assets/sprites/friendly/neutral.webp",
+      "original_sha256": "dfb4d5bd36dc66ab4264d889e7053c6d044af01d6c296b105fbfcb161c77e886",
+      "sha256": "0e0f90203c159bdb5e3826fac465cb69bcce1b91bbc6fbe122ff164cdccf81f7",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "96569d0b385f436d60293bae8b34d5a3d16669b34754c42b1550f519915f573b",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 243018,
+      "bytes": 57200
+    },
+    {
+      "source": "assets/sprites/friendly/sad.png",
+      "path": "assets/sprites/friendly/sad.webp",
+      "original_sha256": "a8deb098fa4620bce3503d1cd1d5b273da81c17fd21bef59082fd04d79171a54",
+      "sha256": "f6674419eb41ea331946e863b27c9384cd7f948fd92fe624adf402ae012f73e0",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "5b0cb245d53ca2e653b68b3b10253d1802d78c692a7ba560d746f0cb4f8488d0",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 247044,
+      "bytes": 57604
+    },
+    {
+      "source": "assets/sprites/friendly/shocked.png",
+      "path": "assets/sprites/friendly/shocked.webp",
+      "original_sha256": "bdab332a99ce7ed952edd507b427f8c1d7b38d7c7e4f18c024d803f6b461cb58",
+      "sha256": "4db1f2139a7150481d06005be89275aabe4749a4164b44d2a1a3ab8b0c104d11",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "6535b9a72192132f94dfccd36ed67165404a2aef15f2933f85dcb201021d08fe",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 245516,
+      "bytes": 56696
+    },
+    {
+      "source": "assets/sprites/friendly/smug.png",
+      "path": "assets/sprites/friendly/smug.webp",
+      "original_sha256": "dabb9e353772866a278714056599302b3ebd9316f1dbeadacfa2c5da0ecde934",
+      "sha256": "becc79dec866a623e9bc91aff38efe7b7879c30712e4e13697c82d655e822cd3",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "9d756c9780c15511b373c15bb0ee4d7209ef9c0544d4725cbcde3a364296e0b6",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 245714,
+      "bytes": 58178
+    },
+    {
+      "source": "assets/sprites/friendly/suspicious.png",
+      "path": "assets/sprites/friendly/suspicious.webp",
+      "original_sha256": "355358ea80ebba046c54051bd3e8a0baa56b4c7ed696af99de33c61790a5f762",
+      "sha256": "c0e1b7f64a03a0caa4c5fd72071c492a6252d3c3648c7d3990da9e0a85d10fa3",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "f0bb3e9cbb37c03054857be5bb8149843ad189bef91b53dec29796c044c2c56e",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 244976,
+      "bytes": 58696
+    },
+    {
+      "source": "assets/sprites/heart/angry.png",
+      "path": "assets/sprites/heart/angry.webp",
+      "original_sha256": "a34c53981b7cca59a36b19342ec0c93109982a81fc47bd91f0d40ff8560aeb6a",
+      "sha256": "ad4dc9e03e0188014a558669bbfe380caca8baef3b3d9df839435317fd9a404b",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "e98b784269a275fd41536d12b6adf9e53bfc80c7e4c79234fe400a657ee79725",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 230113,
+      "bytes": 53782
+    },
+    {
+      "source": "assets/sprites/heart/confident.png",
+      "path": "assets/sprites/heart/confident.webp",
+      "original_sha256": "95ddc9d0682ebddf10974b2fb5692909060d934303e0b9b5ba027fe454b84d11",
+      "sha256": "62a8332b8566161521eb3f6280c5d603fab6cd25e18c8c293036e72402b4cb56",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "ddae7da5bad97ef49ac40d52ebdc9974a618ebea475f84f4baad441b07dba25a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 226910,
+      "bytes": 52104
+    },
+    {
+      "source": "assets/sprites/heart/confused.png",
+      "path": "assets/sprites/heart/confused.webp",
+      "original_sha256": "73bfbff2962329844053a9d86590f17235ba44e4a26bdc236cfcbb90c7e4ad11",
+      "sha256": "25d31deaa27a4a99698d3b2d0a1a566f29878e3d3532626a5592671e55b1fb31",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a983b77eeb73e79cbb10aa6e4d7668fb0b3bd1a9fc22a13c3c109c24b6769f63",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 227952,
+      "bytes": 52626
+    },
+    {
+      "source": "assets/sprites/heart/defeated.png",
+      "path": "assets/sprites/heart/defeated.webp",
+      "original_sha256": "945113b61f3338e143f6ceb268011cb2e91c12f299ed98861d82b4da70d7e59b",
+      "sha256": "ce90f16047b047632173f92a9e28124069f06b3464e85f2f622123432443761f",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a93881515bb6197a54879f2d829536ded2162a421a10adc407067664f8fb2b86",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 229048,
+      "bytes": 56400
+    },
+    {
+      "source": "assets/sprites/heart/furious.png",
+      "path": "assets/sprites/heart/furious.webp",
+      "original_sha256": "691bcacef43a6fbb1648b4b757cee6766ae79e64d43fbced340ed61e110d38c7",
+      "sha256": "6121fefe740f5fd01f3428ab0302ec0eb290d15d7ccd50e3e29f4a91d910e3b0",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "9ff94f5039bfdfd3909cd5181f65fa8d7e8bc70318369304b15461f06fb0f771",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 232885,
+      "bytes": 57482
+    },
+    {
+      "source": "assets/sprites/heart/happy.png",
+      "path": "assets/sprites/heart/happy.webp",
+      "original_sha256": "3d56bdd05a19befa3b6ca92e4c72e0468c5ee8139b3e5aa22307e48dcb33609d",
+      "sha256": "dc850ec6ace805199f7e29a560c6c1a7dcb0edb161f5134d084292d65092adf0",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "ee47f2cecdff86a1eb71c1e37f4c7a29d3060a277fe159e193e314942064d077",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 230632,
+      "bytes": 54872
+    },
+    {
+      "source": "assets/sprites/heart/laughing.png",
+      "path": "assets/sprites/heart/laughing.webp",
+      "original_sha256": "9da7f6172e6059bf75a81a5b104acf072dbaa7ad054ff78104023303e3ada50c",
+      "sha256": "d2dcafb7b15203ea94c871fb8dc534722287c7ddded769714ac7c325665660c0",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "0fcd2ba190546ade14124e1f7329e9ec6c667a75b37aab8d7564b32105d98572",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 226612,
+      "bytes": 54626
+    },
+    {
+      "source": "assets/sprites/heart/neutral.png",
+      "path": "assets/sprites/heart/neutral.webp",
+      "original_sha256": "f9b4e6c13c5ec9c89c8d63ad8748f5fcacbcd8b0612fc1f0fd25d1cd4c79f009",
+      "sha256": "ddf5f525cf5a9aaafe249d536a4d9f0eb298e43f554cdc644acd205565822b25",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "2f4b91d5a2f8a2f1e40520349a68bd8391ab68283b60be8fef071f86b5c13195",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 228817,
+      "bytes": 54466
+    },
+    {
+      "source": "assets/sprites/heart/sad.png",
+      "path": "assets/sprites/heart/sad.webp",
+      "original_sha256": "de358daa7a5a1dcdbf453c493ae3fa31c86e72a3111b67cfe89c6262a7c1c135",
+      "sha256": "79b88ce4b86f2580c0b1d35f3aa80b94bbad41fdb027909440997dd639e68dfc",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a6c4997b6f2826ab2f97b47bcf5169190a3b2c95b1a0a629c5deb8f7bac15113",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 229788,
+      "bytes": 54164
+    },
+    {
+      "source": "assets/sprites/heart/shocked.png",
+      "path": "assets/sprites/heart/shocked.webp",
+      "original_sha256": "c5ae625e01af83a2be1b4f228b565a225ad3043bcb1f8aaa37ac2485eb18df07",
+      "sha256": "241f43050495dfbc898c0b18529fccaad2882a7518b94baa0e825dd3cc950111",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "1e15418ac0f4e80372844df6ad24c75c1786aed984aedd5224606c9e21e4c9ed",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 223535,
+      "bytes": 51672
+    },
+    {
+      "source": "assets/sprites/heart/smug.png",
+      "path": "assets/sprites/heart/smug.webp",
+      "original_sha256": "74d267c91893a99242ff4f5eee73caf53b039dfb7188d1a88aa4897afe3f782b",
+      "sha256": "39445dc699e28e4e99502da121c5b0f70ec1219291cb428d3f3fd07d1314c747",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "daef8e6edd99adac5afb86fffdf5cbaeaa73edaacea098d3f559d228f806c1d0",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 228362,
+      "bytes": 53422
+    },
+    {
+      "source": "assets/sprites/heart/suspicious.png",
+      "path": "assets/sprites/heart/suspicious.webp",
+      "original_sha256": "dba2f0da1bcc1228f678894159eaf2b21b292436bc5c676551ada59f32bb9f4e",
+      "sha256": "91f48c9b0627bd804c1b874fd1401d29339be20391ea6089f38ca28593ca04f4",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "e0e61231e76a748adaf517e0989d0aef330486fb665450bbfbb1170549c647fa",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 225157,
+      "bytes": 53106
+    },
+    {
+      "source": "assets/sprites/impulse/angry.png",
+      "path": "assets/sprites/impulse/angry.webp",
+      "original_sha256": "4675b49798239b217d0072f84d7747b347500cc9acd3c2d376f44805e90ae6fa",
+      "sha256": "3e79fc0fa71ba445eacb30256fd2f536bafc31a2396ffc6587f51968be98792a",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "4d4da91e3f8062f41fbf5ea8e0f5fb10f6b0c5d67b858a04ce9f93d7f629b3ae",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 176786,
+      "bytes": 40408
+    },
+    {
+      "source": "assets/sprites/impulse/confident.png",
+      "path": "assets/sprites/impulse/confident.webp",
+      "original_sha256": "cc7107e054be2ef2ef806f069cd72b537f8405805f307b9e44ee58fb517c9f11",
+      "sha256": "ad9055d41081232980884a16b83286f5e22fd076ffcec97091b0b1c254d171e3",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "2339893f70a485e7f50f618625ca619b41c84e65c4e45687e8404beb09b5a6ce",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 135954,
+      "bytes": 32068
+    },
+    {
+      "source": "assets/sprites/impulse/confused.png",
+      "path": "assets/sprites/impulse/confused.webp",
+      "original_sha256": "bfbc6b6d793088baf10d937c17ab0cc1e7a956d9a122c9d031ed5486c636c6dd",
+      "sha256": "fa34ddb8942310a2a51ceffb8980bac3c3329c236edf645005170aa2ffc566a5",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "5a3f49a00b8f40e4417ec03bfcfd04ca8551ffc6f6ff0aac1d2e4d4b8260837f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 169648,
+      "bytes": 42560
+    },
+    {
+      "source": "assets/sprites/impulse/defeated.png",
+      "path": "assets/sprites/impulse/defeated.webp",
+      "original_sha256": "ad6077bf8b83e42e408ef6591ea9f8a461d90adf8a25b22e389ca5c1aa240575",
+      "sha256": "8450ec624b09a8883ca60a4ed178fcada678f631661d047fd69ad428f193d849",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "9156bfdd61357937be82f023f308a82090b05b97422d0f6d986411761af44873",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 153002,
+      "bytes": 36530
+    },
+    {
+      "source": "assets/sprites/impulse/furious.png",
+      "path": "assets/sprites/impulse/furious.webp",
+      "original_sha256": "a0dacef6e11296a1d0aad1eb2dd7754576907a10e62d02e8ef5c43400c32b6e0",
+      "sha256": "098fe19dd9add985beb5af8e584e879aa43435ebc1c60e555337eb2025d63243",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "df755e5dee99e921e3c4714663985be8fb2d4f16bea935ae27dee7c3eff3433a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 174137,
+      "bytes": 39670
+    },
+    {
+      "source": "assets/sprites/impulse/happy.png",
+      "path": "assets/sprites/impulse/happy.webp",
+      "original_sha256": "1e462e7c8e2e105599ffcde292f260f370607ad283bb64cf96551ec6c447606a",
+      "sha256": "3b4ca65eda0a15e63573722951701ae0afa11810959d2403b2471ae226dfa760",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b8535bbf37ff3a0e8cf5429975b8310f40cd8d58308bb01c36ff62ca0238bd82",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 156837,
+      "bytes": 35456
+    },
+    {
+      "source": "assets/sprites/impulse/laughing.png",
+      "path": "assets/sprites/impulse/laughing.webp",
+      "original_sha256": "b3cb56a3b19b3889f793cb29c4655face58e002c98ad9cadd35d8824dff63ad2",
+      "sha256": "0c865a0c8ccee8b21b83b9c070d11b93e9cf48b912b3135b07b60afafc9f1497",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "ca7fb8087ccec3849313559051b4dcd927db987ab81261aad1468dd6523b2975",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 159814,
+      "bytes": 36302
+    },
+    {
+      "source": "assets/sprites/impulse/neutral.png",
+      "path": "assets/sprites/impulse/neutral.webp",
+      "original_sha256": "2c2e3730b06de1b44c28b903eca7ea3ee45ecd0336ed4069c9621d9720da7342",
+      "sha256": "668ae6ee4687bd22281a33791129ee75b8069c76574599a3b37e840b25e12117",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "8ba4f7043ac8f70a8b8dcdf8ef424a0e3d935bea47955bfea4a51fe664a527ab",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 155269,
+      "bytes": 34964
+    },
+    {
+      "source": "assets/sprites/impulse/sad.png",
+      "path": "assets/sprites/impulse/sad.webp",
+      "original_sha256": "6ce99921c24c62d0902388e6fae08c489648dd355a17656a28c07bd0ce17ead0",
+      "sha256": "bba9792003e1f5f479cdde00e48c4b92c18627cb6e42a3d5a44e6f82833dd825",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "db4abcb13bc205260170f58c5933e348bf3ce1aef270f590a2149dea6a8e2329",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 151926,
+      "bytes": 35270
+    },
+    {
+      "source": "assets/sprites/impulse/shocked.png",
+      "path": "assets/sprites/impulse/shocked.webp",
+      "original_sha256": "c291bfa37095c607bd153342e77105c1e694048b82fa7370dc5ec806bf27c1ad",
+      "sha256": "aecfd52f34e7057caae7b521d6086364ed8d562516b4356aa3e3efda3edd6a40",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "136f1e2ad7853e95cdf33434fa0c74d479b61b498bde39561ee734050e0cee50",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 162360,
+      "bytes": 37910
+    },
+    {
+      "source": "assets/sprites/impulse/smug.png",
+      "path": "assets/sprites/impulse/smug.webp",
+      "original_sha256": "ece8b5f53014d8be06e4579d08816affb2e777a310f75d502140ce72138e2d45",
+      "sha256": "db2a900b13ece09d1cce8186b3462df6d99c34b17e9368ae85ccee9878694e23",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "3e0f89dc05b192172489d79a5bf2fa985c748e509248feb9b437cf825f9d5577",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 152505,
+      "bytes": 35582
+    },
+    {
+      "source": "assets/sprites/impulse/suspicious.png",
+      "path": "assets/sprites/impulse/suspicious.webp",
+      "original_sha256": "9b0fba93efa1445b539fca5b180f5ccfe96bf1a3179d2ba8ab493c326e3270c3",
+      "sha256": "7ec557d8b404e193d9c3bcd55d4d2f08683663901e3648f4e034a70d735e3935",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b4b3a549bbda8b6058103bca9af38a262f85417b43eac90a379ced6daf5987f9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 146468,
+      "bytes": 35380
+    },
+    {
+      "source": "assets/sprites/joker/angry.png",
+      "path": "assets/sprites/joker/angry.webp",
+      "original_sha256": "1cccae887b8ad1f038745edd7a22128e01dad453e622505bb047787f440851c6",
+      "sha256": "0ac5b7c6d37bfd0fff2598c35a5044602b55f706e63192a004b686e8539f48be",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "3b1a6c868b1b17dcbe2b975e652ad52a52ed4f4f02ae46c2c89383eb340edb55",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 193309,
+      "bytes": 57434
+    },
+    {
+      "source": "assets/sprites/joker/confident.png",
+      "path": "assets/sprites/joker/confident.webp",
+      "original_sha256": "7a399417b23a39c6f7e9564b4113f237a9328100871f064572531dd20d1d00c2",
+      "sha256": "5fa93ee643fedb480f6daebf942742215d891296cc1d52369ecfc49dc0cb8531",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "f02c40227e8e5164d666736ff99926b033a1f1679ce5d52642b9b2665b2b4174",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 196479,
+      "bytes": 60748
+    },
+    {
+      "source": "assets/sprites/joker/confused.png",
+      "path": "assets/sprites/joker/confused.webp",
+      "original_sha256": "0a508210ecd141bbd689bf5eaf88114920741e47fe98f1feb9a1148297ea0eae",
+      "sha256": "216ee5abe19be20c3ca3a7e48da6a45d30cfad94683cd3893cac11b8c35883b9",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "349d3a09454c3a30d231455f0f22c1dc55681d137adfe90e3f7bf3694afa0524",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 196273,
+      "bytes": 59918
+    },
+    {
+      "source": "assets/sprites/joker/defeated.png",
+      "path": "assets/sprites/joker/defeated.webp",
+      "original_sha256": "cd03803293c2cfb985dd2669105ec4a2b98cdf4a6a082aa6e3f889e7829bf892",
+      "sha256": "f87128cd7b1a98fd6bb8a14d2b9da34e6b87fadf7c46e9d88d1f3b352d8027b5",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "01cd969ff5d92a0e8a092d8c36ebe94122438a5921bee715853254fb6a387dbb",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 189165,
+      "bytes": 54762
+    },
+    {
+      "source": "assets/sprites/joker/furious.png",
+      "path": "assets/sprites/joker/furious.webp",
+      "original_sha256": "183909136115e0080508fdd28948e5228c89578e7133cd06bd1cd03bf3d5e8bf",
+      "sha256": "ed2453464b125af5f492aa6e60076134f3de712490e7543dc7af0d11d0d795c2",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "26a1c341e9903afc42523c4a558c8332b3e045b61c76bc23402fa45c3ca84ff9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 213011,
+      "bytes": 63848
+    },
+    {
+      "source": "assets/sprites/joker/happy.png",
+      "path": "assets/sprites/joker/happy.webp",
+      "original_sha256": "30fcd89122ae41843d6a83eb350710474da621039e1be1e765576ea6ba9896ef",
+      "sha256": "0db2b5f486d8b1a7ec1b1969ffc51e4523acfcb25a1ec05478b25f485a611132",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "7f2610e099178da6dd38e24c939ed1f392f9838d7b9dd666038394b17b3f07dd",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 187734,
+      "bytes": 54248
+    },
+    {
+      "source": "assets/sprites/joker/laughing.png",
+      "path": "assets/sprites/joker/laughing.webp",
+      "original_sha256": "0c57dd20a6751e009440c8ca330f4c2b2b09ea32bdf81517208599d66f20196d",
+      "sha256": "bccb41987b30237b1ecbc4f646e089c797704fc1acecf3a6503a4d9caa72f650",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "806f0c2d1795f3f048d96ee39ae05f175d4c63d17dc3969261842aefbe17a302",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 197343,
+      "bytes": 59904
+    },
+    {
+      "source": "assets/sprites/joker/neutral.png",
+      "path": "assets/sprites/joker/neutral.webp",
+      "original_sha256": "ce83bde169364e1cadbaee274c5fe108c3955ee6f330e59733bb542f7f76d042",
+      "sha256": "ec9bfa21e7050faee84910a20be5f604b0e1e96ac3bc257cabd6913ba72950f1",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "d04aa2e9fbd0db142359a7f36da1b565cc0d817b7010ffacca75b71c1e22ffd4",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 180088,
+      "bytes": 53470
+    },
+    {
+      "source": "assets/sprites/joker/sad.png",
+      "path": "assets/sprites/joker/sad.webp",
+      "original_sha256": "0b528e0dbe79463cad236575765ba2dd42684dc9078e2d7698d39da9433de501",
+      "sha256": "a0f8a5d331928a084a3441f872acde4ef0f94a49c5991c18f965f7395727c087",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "0bb301046a7f72879f0493e26f54461cde250ecb00e0e1969835c9ceff2d4cc9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 183764,
+      "bytes": 53704
+    },
+    {
+      "source": "assets/sprites/joker/shocked.png",
+      "path": "assets/sprites/joker/shocked.webp",
+      "original_sha256": "aa8413348fed34bb8dd86abc4fd945a7e09722a33790632d1cc0c390cd561540",
+      "sha256": "dbed7fd58f2ec69a6357099c3bb868d7950372ee051a249665695a68015e14db",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "d1582cb6ffb09fc3a0262c8b2e3be5679e1bdf81e6f0df35829686a2c6af6363",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 200710,
+      "bytes": 61830
+    },
+    {
+      "source": "assets/sprites/joker/smug.png",
+      "path": "assets/sprites/joker/smug.webp",
+      "original_sha256": "ed6d706a2dd4adf4a7730857217a94ae5bd95b6265fca6f4d6a5a0e409276762",
+      "sha256": "55506ae7df04df41c78614778d0024783aa57b9676e8a9cd62dbfc57df378727",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "d6737d6642e706f86c8f1f8855a1dcb78e80b80ca1d3e1bc094b5c001f59cf78",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 179803,
+      "bytes": 53362
+    },
+    {
+      "source": "assets/sprites/joker/suspicious.png",
+      "path": "assets/sprites/joker/suspicious.webp",
+      "original_sha256": "48b89232e32dcb1b3833739756fb2b32e9069d3127f4bba9625d53dedd35d635",
+      "sha256": "abcf939cf0f640f8998ffb7714c5fa2e8c10ba578d60d8d6d043c38f3ddfe0d2",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "645a60c19cee612112f950a84dcd6c26731220fb83a447e2b77375b21bed4ad9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 173623,
+      "bytes": 49496
+    },
+    {
+      "source": "assets/sprites/mask/angry.png",
+      "path": "assets/sprites/mask/angry.webp",
+      "original_sha256": "9e4cfb27ee803bdb0234dcf173bf254e666db41db0b204431ab432c7db1fcf7b",
+      "sha256": "87eefd82d0b24ff26d858dee7af56638271200eb0d4523aa6ced0ba3ad93ff5f",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "93866453a8c64c7f70126cdfcd7057ef7e1d3b2791797151e603da0403689d4c",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 250293,
+      "bytes": 54880
+    },
+    {
+      "source": "assets/sprites/mask/confident.png",
+      "path": "assets/sprites/mask/confident.webp",
+      "original_sha256": "7c025f48b11a41e09c4f63b1a4a27d5b4789196b19bb9857c4b0afb220555560",
+      "sha256": "aa9857698f16c8f073373179fd920bc21fe3adc2e914b01e89138beb805d523f",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "e078970d405632587beb45aa05fef67de2f2c34c0978e830c9ffbf9a327d6277",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 248501,
+      "bytes": 54810
+    },
+    {
+      "source": "assets/sprites/mask/confused.png",
+      "path": "assets/sprites/mask/confused.webp",
+      "original_sha256": "3b542baebe68cd5c967102eb2db7518af531662acf16dd16e14b0aaee04e2192",
+      "sha256": "434346c59697921a9c6c8ca940a10aabb8ae38328ff161df2fc4a79ccea1f903",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "625e190b1ce7391cfbf03c9d956c2fd05bd82c02bf72cab9196d0a0bca952905",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 259387,
+      "bytes": 59798
+    },
+    {
+      "source": "assets/sprites/mask/defeated.png",
+      "path": "assets/sprites/mask/defeated.webp",
+      "original_sha256": "1928881891f8f76a1d91b18e776f0813fbb91202de07afe76eebfcdf2ed61e39",
+      "sha256": "3087f39c40319700449be14ce0b8621e6d61f0c20955eadddb64c0fb5f1314f7",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "53c9d843203becd0e3e5c03870dad2cbf87f3d8590f1b994e9ed56c3b23ddd21",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 250517,
+      "bytes": 55964
+    },
+    {
+      "source": "assets/sprites/mask/furious.png",
+      "path": "assets/sprites/mask/furious.webp",
+      "original_sha256": "62e7591b793430b322269e7d06a71fd38fea26b8e4af96edbd9d2cb59ca10e6e",
+      "sha256": "8b78045d9bf5f9b5271a711be78297050c5366a80ae3ee80ab0091afbc955310",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "f72f4cac6ae9f7b525218858d7acc2a28b87bd5438580cfa3ef1ca41dfa20f90",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 252302,
+      "bytes": 57344
+    },
+    {
+      "source": "assets/sprites/mask/happy.png",
+      "path": "assets/sprites/mask/happy.webp",
+      "original_sha256": "c6457d0cca377579969aaac9a3391183b954c5ed13b946986aae1f861ae20de7",
+      "sha256": "b994f4f8c413ded1cbe5fd7edfe66a591a69ad71e9e548ee1daf70b1a70fb035",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "8b37b0d7f01e12b25b4502738ff3617dfb15be10f7444f43d0701029931296c3",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 247129,
+      "bytes": 54360
+    },
+    {
+      "source": "assets/sprites/mask/laughing.png",
+      "path": "assets/sprites/mask/laughing.webp",
+      "original_sha256": "18a3bc33e4904f70b619e15c3cc4fb1cbb5ec469a485d5e51c66403046eb01ca",
+      "sha256": "a3cf582b377887fcc2c5d652249de43a75a8f4f0e479e09494055379280f6247",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "245020b2cd4e548e8825ff355b23447437c77dd607ca65e88da60cd2ecba887a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 246375,
+      "bytes": 54626
+    },
+    {
+      "source": "assets/sprites/mask/neutral.png",
+      "path": "assets/sprites/mask/neutral.webp",
+      "original_sha256": "6756f54bbe4ac9c3bd0802f6d96e9c11ffe24e130a409f847aa8a419d908c378",
+      "sha256": "cd1c4c5e6c15b96d84f3d2047d42855805564cab32efaee2e22aa07fe43833d2",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a0b34541dcb055b91a1ea7637818c3493b61d63012965d01ed235f63ddca5e6a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 244157,
+      "bytes": 53666
+    },
+    {
+      "source": "assets/sprites/mask/sad.png",
+      "path": "assets/sprites/mask/sad.webp",
+      "original_sha256": "1f139ed702e32fbf392bf0f219a440f25092ae74c8be1368f40805e699578fb3",
+      "sha256": "7f762793c6e7732a8b3c095c36dad53a271908989e38612731e96e3aa08c9705",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "0c61118aa6ac6e70ac8223f4e26d8915685785f2368b2fe2b55a214d68fbc5a5",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 247685,
+      "bytes": 55372
+    },
+    {
+      "source": "assets/sprites/mask/shocked.png",
+      "path": "assets/sprites/mask/shocked.webp",
+      "original_sha256": "9c27717433e0e89582ebb1d99ee945259d8fd15628e1b97726e68af727f62fd9",
+      "sha256": "6c99db7b1934eac970accb2bea5935e483c6d49e83d4590f6783d1ca61520e43",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "8358f5528ac0256a75b27358ff9930a4e2723f6dbe1959d2a37e3ff43b1c7aa9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 258028,
+      "bytes": 62082
+    },
+    {
+      "source": "assets/sprites/mask/smug.png",
+      "path": "assets/sprites/mask/smug.webp",
+      "original_sha256": "12db63fd41003dc1a2cfd020fb35c040b43c7f630dcb98fa9fa4f0b457d47a6a",
+      "sha256": "c55eabd589f2904ef4d88e57943505940ce49dd8ccf6390950291c9540a7aa12",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "7a879884050b392a1a05f53dffa03abe441154e912e7a05527383aa4edf017af",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 246385,
+      "bytes": 55126
+    },
+    {
+      "source": "assets/sprites/mask/suspicious.png",
+      "path": "assets/sprites/mask/suspicious.webp",
+      "original_sha256": "df6eb419441ed9871b92391727de096dfb5747f9bcba7b08a1d5e7eb60876119",
+      "sha256": "a16b1c9be71585dfb0ade7d4ef0dc3eca178946ca86d84cd281482ce6bd07042",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "17e2d42f10f0fd739f9bdd6d7523befde9ba13494cb5ec22516e427debb46ec8",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 245296,
+      "bytes": 54542
+    },
+    {
+      "source": "assets/sprites/neon_goblin_charmer/neutral.png",
+      "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+      "original_sha256": "c9ab7e516e243bb24e39fac9918cad3515ce5e0d7f2d66bf08eb6cea29969003",
+      "sha256": "cbf94be884a3b0af0093e635bbd01a0978edacda83513f65e57ad8ee28bfc0fe",
+      "size": [
+        736,
+        1314
+      ],
+      "alpha_sha256": "197713dff9f7facfe379908febf7919ae9a9530fb2f31f75f6ea9cfb4a5f7852",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 1088075,
+      "bytes": 121216
+    },
+    {
+      "source": "assets/sprites/opportunist/confident.png",
+      "path": "assets/sprites/opportunist/confident.webp",
+      "original_sha256": "98bc32eadfd3554eb905732b497c3f913e761f09da62006fb94652cb2771e57e",
+      "sha256": "80787227b867d004059c22fe87997ec1a2d62f723f9ec99e5eebaa912ce8ee96",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "42eb2ab9622ff904c36d9eeb9788bbe93fd5110e0aa858e138d4f4a262117712",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 219945,
+      "bytes": 51424
+    },
+    {
+      "source": "assets/sprites/opportunist/confused.png",
+      "path": "assets/sprites/opportunist/confused.webp",
+      "original_sha256": "3ca677f004a327686782e3c62a133bc3ed96e533b07002384f93a970401be12b",
+      "sha256": "d94748eaba53b58451ef795d3158d8fe2caa3ba47c8464d71865da6b7238f3ec",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "4731ca172ade0908e82f32e6dd6043e94e90f6a31c007ba8b5b2e97295a9cc5f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 213909,
+      "bytes": 49900
+    },
+    {
+      "source": "assets/sprites/opportunist/defeated.png",
+      "path": "assets/sprites/opportunist/defeated.webp",
+      "original_sha256": "da923d55ef4824a0cea160ee37dd11b252382aca8ed6d5aa71623c2631883c1a",
+      "sha256": "6cd67a643a924b867fb2e6730ac34b3a0fc3e231d1d1d493dd9598802ca272a9",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "34280376a2a009d833aeeee42bb0d3e9e2ee570cf6a175b4043deb50593d85a2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 212135,
+      "bytes": 49356
+    },
+    {
+      "source": "assets/sprites/opportunist/furious.png",
+      "path": "assets/sprites/opportunist/furious.webp",
+      "original_sha256": "d2c5908e91a84f967cafff67bcc8b12d1548b9952dfbff1a966bef5f8172a364",
+      "sha256": "c13331ad62dac130843dd4558405215b109594c75d33fb1bcee707696d17c5d2",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "4ee0b499b8208722063d8f55e737a66c2f7813e98bdba8f8f19ae975c748ccf7",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 230698,
+      "bytes": 56108
+    },
+    {
+      "source": "assets/sprites/opportunist/happy.png",
+      "path": "assets/sprites/opportunist/happy.webp",
+      "original_sha256": "dc3375cea1c44cd1c25b6f84c661f5ea7597aa50101366fa2d412bc8162e6ea2",
+      "sha256": "59bcce0ef358a9ea537d67b7f65392f0a738ec38e29db99d93b46af4b7c7557c",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "d8e6b3d39776c277b50a06edccacbd64a54fd311cf2739670ebd8ddf7ff84152",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 215816,
+      "bytes": 50154
+    },
+    {
+      "source": "assets/sprites/opportunist/smug.png",
+      "path": "assets/sprites/opportunist/smug.webp",
+      "original_sha256": "7fa4683c159c0e258b5f2e6a5021838ff5f55f5e81f497910f466c3f18dbfaf6",
+      "sha256": "60b333f0a415e66d28c034dbc557b769b21358bb2278ad7a02ab064599a0fea1",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "94335265a628ef684906469a1eafbb3de97d4f5c96fcf53bfa606fb163ba1a4b",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 206928,
+      "bytes": 48452
+    },
+    {
+      "source": "assets/sprites/orange_jacket_friendly/neutral.png",
+      "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+      "original_sha256": "ba06e736c5f52e6c7b73286fcded0abe19d470fbd0c2ccdc298db5adf3c8bec1",
+      "sha256": "a5f55be80f826b7ccd95d98ccb090abdfaa4685f2d6ad46e78ce97bcef44e993",
+      "size": [
+        632,
+        974
+      ],
+      "alpha_sha256": "598eb1b3cde18349d7ba9ea11ae120da17631a9855901c5f28d85e6aa0be7dce",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 370746,
+      "bytes": 41322
+    },
+    {
+      "source": "assets/sprites/paradox/angry.png",
+      "path": "assets/sprites/paradox/angry.webp",
+      "original_sha256": "eb66d12894fb15ccabf724506930b7ec7dac192c77d40cf3b549ce38872da905",
+      "sha256": "debe1f5f3d3638f2b8cdc1bb393c2a29e8e10777e4e571d77429bc923f7a099e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "f1615aedfbbd865e9e2dae1e504f103eca3a46cd8055c4edcec371e976bd8cc2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 240233,
+      "bytes": 67116
+    },
+    {
+      "source": "assets/sprites/paradox/confident.png",
+      "path": "assets/sprites/paradox/confident.webp",
+      "original_sha256": "da5cf22bddfb18be59898496f8cdec08e589dde10a8bf9a664d1f306e7ed60c5",
+      "sha256": "17b8fded176f8458f0aae6fc41decf6c9c20bb1d80c6caece47363d1f42fcb2c",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "5e1e12b8edffca33f3f8abec6dd526f66545885107a0772fccdbf37ef526b3ba",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 258039,
+      "bytes": 70878
+    },
+    {
+      "source": "assets/sprites/paradox/confused.png",
+      "path": "assets/sprites/paradox/confused.webp",
+      "original_sha256": "5c481d0ffd6b045fd1a24d9fb6a517544a618add65d874e69a9bd5b2b701e0b0",
+      "sha256": "269620b1a41df932fb66289ec6f17c2f43157c392163170cf2d359a7fb9216ea",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "4b278c0d7dfc6064da63b5540df4a30b40433fa957532a6cdee84d448b007e55",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 256651,
+      "bytes": 71628
+    },
+    {
+      "source": "assets/sprites/paradox/defeated.png",
+      "path": "assets/sprites/paradox/defeated.webp",
+      "original_sha256": "536d5b7bafc605dff748c69e3c7583cffb05f8d856028fbea64e67e63bf67490",
+      "sha256": "4c9ace6985ae02939cd1eaa2220b27c315362c0b1506405ea4f219a1e307bfc4",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "efc197d543d0841abec7a26ed2bbdcd11d4861340b3c73c1fa42576218aa9ade",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 258637,
+      "bytes": 69966
+    },
+    {
+      "source": "assets/sprites/paradox/furious.png",
+      "path": "assets/sprites/paradox/furious.webp",
+      "original_sha256": "977723c85d1f7ab0558d45dd4ca13f6b992786c7e4bed86bbba9274cf248710d",
+      "sha256": "4508fc8c2727d6c5208417483db81e1b6051a5f618f82587f208aa61ee630e5b",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "9260b5284a6d8d42946132c0f4e2aec4dfc8c7c29e699a3de78ab508f585bfb1",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 248334,
+      "bytes": 69490
+    },
+    {
+      "source": "assets/sprites/paradox/happy.png",
+      "path": "assets/sprites/paradox/happy.webp",
+      "original_sha256": "c32777d6197871c78d182772a1e63f27d1282cc1c601c68f39318826e1de504f",
+      "sha256": "c01f172c359a3b3ac6fd1ae2db503d93aceb237d54cbc6b268a04905e7e31493",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "33d668555e51422c86340f1501b2a506af0613b18544676fbeca455c272a7a02",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 250182,
+      "bytes": 68902
+    },
+    {
+      "source": "assets/sprites/paradox/laughing.png",
+      "path": "assets/sprites/paradox/laughing.webp",
+      "original_sha256": "bf5b3c5856d03a2fdca7596c851b492633564d0b6083327d978bcf4d6382e16f",
+      "sha256": "5c71bb92579cb6beaa76082de8564c360f7901327377a115fbbde3bbd80aa42e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "5d9407f64c2dc61250f65ea4d678714d110adcc6eb82f782c4dfaefe3e798761",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 266888,
+      "bytes": 73192
+    },
+    {
+      "source": "assets/sprites/paradox/neutral.png",
+      "path": "assets/sprites/paradox/neutral.webp",
+      "original_sha256": "14ac0450cbcb89cd34c837f1699b9a56de4dce85f65724f565c7f957ccbf4315",
+      "sha256": "7208f203d291570c97234b79ce4eb747facf8c0bf8e4f51b1ad585a64dc3a61d",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "39ccf4c1e617f7071cd174c6e08457f7bf139ec4254e06e91e2002e1a016065e",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 256976,
+      "bytes": 71484
+    },
+    {
+      "source": "assets/sprites/paradox/sad.png",
+      "path": "assets/sprites/paradox/sad.webp",
+      "original_sha256": "639617f9bb06ed952e1ae0c851a9c67bf77e1bac96a811ddd3b5375262a98cd5",
+      "sha256": "28656882e224e434c6f314bec5b3f8cf2966c77602e639878afeb803f17dcb4d",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "e98337077110bc2cdfe03ea0d68bcf042f3d88898e7e160de652f0574b411f0d",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 252626,
+      "bytes": 69430
+    },
+    {
+      "source": "assets/sprites/paradox/shocked.png",
+      "path": "assets/sprites/paradox/shocked.webp",
+      "original_sha256": "111cb005754d0d87efe813467535ee98e2fb1d7574cbba87d676555f6e9408c4",
+      "sha256": "4bff63197654fe428b8819c81c6b6b4f83e90e11b00cbadbc3c54bb23e665e37",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "bd3719d813a2112669776c2c663485f40d7ae60a98a6245fca76f57cc6ea1e6c",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 256612,
+      "bytes": 74690
+    },
+    {
+      "source": "assets/sprites/paradox/smug.png",
+      "path": "assets/sprites/paradox/smug.webp",
+      "original_sha256": "eae68f890b799bc28f89b547f574ebba98ab0eab6ff136a2e224cdb7a3fa9e42",
+      "sha256": "65189b4c6b17078fe5b4ac4bcbc31095f16c06c01c9f326e5fd9d10fb1c06e5e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "6268342365747baf5af499444c45b00d7266fb9fa70b745a3c387ba89efae3a2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 257389,
+      "bytes": 70254
+    },
+    {
+      "source": "assets/sprites/paradox/suspicious.png",
+      "path": "assets/sprites/paradox/suspicious.webp",
+      "original_sha256": "eeb3d0ba9f2390fc5e6c714550ffd7230f046d370db96c90f721a4bcc8302f91",
+      "sha256": "bc291611eef428e552d65dc307fa417cabe04e94a5327f0bc762b93b0eb0e5d4",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "4f8801d6f456338c71ce5d2e9ec440c94c660a61303111dfad5ce4e104374fce",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 251273,
+      "bytes": 68982
+    },
+    {
+      "source": "assets/sprites/patchwork_skull_rebel/neutral.png",
+      "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+      "original_sha256": "a1d7d8bba6a02b63a6d7788aff56a80387faaca6c7e9190152cbc415683beaa0",
+      "sha256": "48f147bcbf681f4c26f247962618e1f2d38ea4243639e6bd783333c72767908a",
+      "size": [
+        720,
+        691
+      ],
+      "alpha_sha256": "4cdb326ca1902fef0853a58fa62e89c0f025afe15a8d58b0524ee83f15ff05dc",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 777883,
+      "bytes": 108414
+    },
+    {
+      "source": "assets/sprites/pink_victim_mask/neutral.png",
+      "path": "assets/sprites/pink_victim_mask/neutral.webp",
+      "original_sha256": "730d5c709683a1bfddecb017c77715d633fd4c78860d777d9d4c7184a5c0d757",
+      "sha256": "9951836711449cbb7b023c5fb57026be329c6e63c9d177eceb54f858e0cf9b0c",
+      "size": [
+        600,
+        600
+      ],
+      "alpha_sha256": "6f689f11a9a4fe7a0d0bde03833e2129c8eef8aec06a000aa75cd5cc0ec385b0",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 450998,
+      "bytes": 54910
+    },
+    {
+      "source": "assets/sprites/shadow/angry.png",
+      "path": "assets/sprites/shadow/angry.webp",
+      "original_sha256": "95ca32e43bff5b261733ce4a4530b81b6084761a12d6eae735ad0168091c7def",
+      "sha256": "31b6462a623753e13c6f940188f3edc0616057f0be8b8c9014ad074be8a582e7",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "e2380c5fa2a21642567534c0f5e06b55bbbf642f9ae755964792195ea89569a2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 90331,
+      "bytes": 21960
+    },
+    {
+      "source": "assets/sprites/shadow/confident.png",
+      "path": "assets/sprites/shadow/confident.webp",
+      "original_sha256": "602519627d019574756097f71b0e5883043deeaaaee78a8407e915eff2a2167d",
+      "sha256": "ac0c8e6047388228b2a11d56e043efc6cb0d4f961fee1183bd29c2d1895f75cd",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "f0dd703b247c13eaac8b065beda54bc267a25a6d4705ea5c66f9d82b82e158f5",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 89591,
+      "bytes": 19750
+    },
+    {
+      "source": "assets/sprites/shadow/confused.png",
+      "path": "assets/sprites/shadow/confused.webp",
+      "original_sha256": "0dd53b4f9e120a38475c722cd81bc052cfca1bf53bc3f0e85afe09b5d77bf8c0",
+      "sha256": "25bedc6e097edc254bb91129eeed5b675ca860ce08e2767c0150a754b48ab478",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "2734702c05ea4bbacb22f5ec17ce9c338df4e9c0c948488ecc77346de08ddf99",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 90310,
+      "bytes": 22114
+    },
+    {
+      "source": "assets/sprites/shadow/defeated.png",
+      "path": "assets/sprites/shadow/defeated.webp",
+      "original_sha256": "e535c146bd3371857383bd43663e0b46eb1b24277eadeb425e538906301d315e",
+      "sha256": "187d064094167ba187631ca4d13c34a8c7db71e0a81ff1b48430326c29a7084b",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "37d8eaa2873fdbfe3a947d31f23754b4cac07a707148daa7c157cc9d5b17ef1a",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 86023,
+      "bytes": 20058
+    },
+    {
+      "source": "assets/sprites/shadow/furious.png",
+      "path": "assets/sprites/shadow/furious.webp",
+      "original_sha256": "ebacf49f7a69c941732a954ede3e936bd2c4df06ba66372c02d371409b73bcfb",
+      "sha256": "ea55437d85e8c36da12f7855261961bd9c7611a0bde13015839699ef0a429247",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "efca7bd567e3df07b2832a0d4ef669aec85f829163ab3bf5c48f298b511dcd53",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 92898,
+      "bytes": 23974
+    },
+    {
+      "source": "assets/sprites/shadow/happy.png",
+      "path": "assets/sprites/shadow/happy.webp",
+      "original_sha256": "98fdc99ed5185ff2d878e7d3bb5d0fb8973350a1a0ba7a42648e55e9618613d6",
+      "sha256": "ab674421bb2f4441f53fcdd908842f3f1ae2fac7fb0e98a7d67c132875bfd287",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "c8ea26292e92e04aa2d10eef48dee06b0ff45625bdc9564fbbe8f1bb275972ac",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 86143,
+      "bytes": 18786
+    },
+    {
+      "source": "assets/sprites/shadow/laughing.png",
+      "path": "assets/sprites/shadow/laughing.webp",
+      "original_sha256": "83bcb9cd4f7045288b63cb1f7c93eddd0d11137bbadf06bfb6f0947e55a1a848",
+      "sha256": "eccb80e5d37dee8115040786ddfa46202b11033f1cc9d925db136a68d137ba7e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "9a83f115de17a3c0251c7174fdc1056384a168d570a25f13644b0fe00ae9f6be",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 87581,
+      "bytes": 19036
+    },
+    {
+      "source": "assets/sprites/shadow/neutral.png",
+      "path": "assets/sprites/shadow/neutral.webp",
+      "original_sha256": "6e5225866aaa5a3b7620dae944c39d15e8572ef116d2a9f665fd70384471c00d",
+      "sha256": "61e685c9e5b47eeec6c1501abfe1eb1fe55e55138a58edb765b0555f52118283",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "946f6743ee1ac61780c42d17168f6fb566c38f297a05af5681861c071586d251",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 85393,
+      "bytes": 18262
+    },
+    {
+      "source": "assets/sprites/shadow/sad.png",
+      "path": "assets/sprites/shadow/sad.webp",
+      "original_sha256": "377c2b11083b356818e289cd6546c86975614e124f132530ae5a6a73d5305067",
+      "sha256": "b220be1984416af529dc170b69d62d20174b899f9c10d3899b456b90daff5875",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "380c4f2b3dcf280376ce06cb7dbcf37292f4a8a40f3b9813a7904dd911453736",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 81600,
+      "bytes": 19340
+    },
+    {
+      "source": "assets/sprites/shadow/shocked.png",
+      "path": "assets/sprites/shadow/shocked.webp",
+      "original_sha256": "fc690897e5241e5023aeef922161eadf87409c99e539995c456d6d0c643bb5da",
+      "sha256": "3a026c056fea15974a3dc42d2e7dc45e2d3c0779f316eecf04da2f2ef356a913",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a706f86531a728285788857897ea0aeb1cf1073637924d6ac97b7e990397d265",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 92710,
+      "bytes": 22232
+    },
+    {
+      "source": "assets/sprites/shadow/smug.png",
+      "path": "assets/sprites/shadow/smug.webp",
+      "original_sha256": "9cee565b0875b6c0ca82abab3951af176758b616f4aeaa5f3fe0e802e13a736c",
+      "sha256": "e4b235d30edf3c18c7f5ce7bffad0807404d5d3e254810e22d323a5dfe29875c",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "98c9cea0956c4378b6b1eb50e213c1a10ddd63ad70ccc36dde2cd7ce2afa8c40",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 85936,
+      "bytes": 18638
+    },
+    {
+      "source": "assets/sprites/shadow/suspicious.png",
+      "path": "assets/sprites/shadow/suspicious.webp",
+      "original_sha256": "f3aabca76154358002ecb6ddfd857bc30aac9b3e603291738bfe421cd5ddb0e6",
+      "sha256": "f98db47d01a1f6da4e7b8fc11a84bee29b01c8603037f634a73b0af72c220323",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "faad51dc79479306ebd088df27537c9b87b067c7416516582f0e9252d61954b5",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 82168,
+      "bytes": 18876
+    },
+    {
+      "source": "assets/sprites/skater_joker/neutral.png",
+      "path": "assets/sprites/skater_joker/neutral.webp",
+      "original_sha256": "f9848263e000f73c9dab8c82c70a8879fb2bedb7b806f064115ad5a6d663715d",
+      "sha256": "faa9271ba3d86a087c12f2d54499f8af93b0cf344cc4a75b2591a7cb8fd39d0f",
+      "size": [
+        735,
+        981
+      ],
+      "alpha_sha256": "366526f54e781e2985d82a8b95f9ab12c0379c4c2eec0c261834f33cd4aa1845",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 489518,
+      "bytes": 57582
+    },
+    {
+      "source": "assets/sprites/skeptic/angry.png",
+      "path": "assets/sprites/skeptic/angry.webp",
+      "original_sha256": "e3ad3693ef07da75b0629aceecfd2146fad3b960cd76bd8c12c261ccc0b69b42",
+      "sha256": "919c7943f751bddf2280807abe0a986e898e1e6bc3ca9523a2a19c8df8bcbbe9",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "3951be2505bc1eb3b1204c8844e95455bd17cf536c344fcd4eaab82a343f6b21",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 252465,
+      "bytes": 66078
+    },
+    {
+      "source": "assets/sprites/skeptic/confident.png",
+      "path": "assets/sprites/skeptic/confident.webp",
+      "original_sha256": "66e2b531742faf3eb1eea496eb9769e14ea9cb47f43b3323dabdfc698db61cfe",
+      "sha256": "714e06d62288e0f9aff3a0ed3e831f79eef5a8daadca8d08c81f178a16d1dd01",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "cc789fc223b92b1fb1d418c2ac030d3751773b30366648316b0bdd07c1c30ae8",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 260569,
+      "bytes": 69202
+    },
+    {
+      "source": "assets/sprites/skeptic/confused.png",
+      "path": "assets/sprites/skeptic/confused.webp",
+      "original_sha256": "cd600d0ddaeec1d1c87a8105c2e1545e429288a2e5d18e0dea64dad44a70b32f",
+      "sha256": "c6e83841d1b0a5faead11da898681ef529e8ced304901404728125236bac5240",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "38d9c58def51194fecfcb6499914ad389ff848bb04f770228fd6d7225cec6db9",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 257176,
+      "bytes": 69566
+    },
+    {
+      "source": "assets/sprites/skeptic/defeated.png",
+      "path": "assets/sprites/skeptic/defeated.webp",
+      "original_sha256": "9c68c25f12da37bf67de97a94f18a50d7bc00549896144aac17e0585daeb0819",
+      "sha256": "8709a87a8ac91cb76b75ecef144b4c7f2c8560efc4b96a9cbcdaa8747ccaeab7",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "c965b3c7909a04f14bee2f708d55e4f1cdc4da0e0cf6e14d02123248f62e2eaa",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 248373,
+      "bytes": 64510
+    },
+    {
+      "source": "assets/sprites/skeptic/furious.png",
+      "path": "assets/sprites/skeptic/furious.webp",
+      "original_sha256": "a8a4b054c83065749889225362511ceda70f1b69776976be6f42b2f7e3a9d2b0",
+      "sha256": "c8b9aa6eb8eac63c4f4d5e3232747dd4381fa3902c4b6eef127cf45b3238a0f4",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b9e0a77c3d0be2be0f1d378ef062bae03893b69a4caa8e8b129ee3547051d3d1",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 277633,
+      "bytes": 74158
+    },
+    {
+      "source": "assets/sprites/skeptic/happy.png",
+      "path": "assets/sprites/skeptic/happy.webp",
+      "original_sha256": "52ea2a034fc3a302be3c1a32327e3016b8cd41a9f6714a55a31e0f922c47a1a3",
+      "sha256": "ee55db28d32f73c5554c336f011d1ee88fe228648a53a2b403bd832941a72e41",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "df5c92037a55d851e3947fdbdedcec890c35dd3f277ec39c7167d3920a78e945",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 258252,
+      "bytes": 67940
+    },
+    {
+      "source": "assets/sprites/skeptic/laughing.png",
+      "path": "assets/sprites/skeptic/laughing.webp",
+      "original_sha256": "6a6d45ac28e5ec2a5a061e56514dfcbb7e3b77519fbb9e2b08335cfa1adb30f1",
+      "sha256": "cd8f30914ef5f3c501627473a216973198ae8da0733ad84cb8c7725821c025ea",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "55f84a9f0a0a52617265100183dd74a342155748d6bf9327225eeaa8e31c17f8",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 275998,
+      "bytes": 76912
+    },
+    {
+      "source": "assets/sprites/skeptic/neutral.png",
+      "path": "assets/sprites/skeptic/neutral.webp",
+      "original_sha256": "e6a407db344dd51ebe911de2f8b7f6c46c7e4ca05af78015c3095d2bde8dc561",
+      "sha256": "a587cde5855a83e6bdbf4d06439333315df404a58de19aa8cb69468fa588a2ca",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a4b5c7118008a3b81aa038a0f8e50da247c74b28493569ae98351505eaa6209f",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 241769,
+      "bytes": 62870
+    },
+    {
+      "source": "assets/sprites/skeptic/sad.png",
+      "path": "assets/sprites/skeptic/sad.webp",
+      "original_sha256": "53136c5e61fd3194f6568271dd0cee5e3d09c6e1383e975a5aafa0d89d2e2e0a",
+      "sha256": "a86386259bb8fd5322383a161a7fed85e89ab349da5d1be2f10e68503f70607e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "430173e58b1e2baadc68c561f8d233a6e8b2d38be9f45e482f9adc1a5046dcda",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 246318,
+      "bytes": 64394
+    },
+    {
+      "source": "assets/sprites/skeptic/shocked.png",
+      "path": "assets/sprites/skeptic/shocked.webp",
+      "original_sha256": "e3d612533cf00de3a4b62dcc8af726d0d520d6c2c8415aba780e5d6a11b3df8a",
+      "sha256": "bd4e6a6f2298822bd65dae12411677b26a6c669efcd2f061264f0e4690860ad9",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b99ba7db75326b903ec0daf6f3cb77f2292f123fac664a88319da0cf0d1c21eb",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 268414,
+      "bytes": 72528
+    },
+    {
+      "source": "assets/sprites/skeptic/smug.png",
+      "path": "assets/sprites/skeptic/smug.webp",
+      "original_sha256": "bc581e4dbdb9d787b61700e9cba786b0c736ed67ceaa97b508273e5da8c2e8f9",
+      "sha256": "a831d362c1e28ac856ddf7425d13d88eef3190a2cf9acadcb3e7cd9612824f32",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b06338d81381c0a4af1cf361423d45b59485f225f0bc76e22a77172494172129",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 250021,
+      "bytes": 64910
+    },
+    {
+      "source": "assets/sprites/skeptic/suspicious.png",
+      "path": "assets/sprites/skeptic/suspicious.webp",
+      "original_sha256": "5c121ea0fb47c7281f2ffd85b0ba01c3e78274a466d21360b17a7cabcdcb63de",
+      "sha256": "6428d4ea29428bee469e21d448e2089b5641fbd3ace65c22951f8f793bc7d43e",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "cc2219e46f44db0c18bc3e47d48f65580dd2e04604d1abff15eaeceaad933fd2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 244025,
+      "bytes": 64638
+    },
+    {
+      "source": "assets/sprites/spiked_knight_analyst/neutral.png",
+      "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+      "original_sha256": "454be2972e70a8bc1f25d7d00b40cb4838c39c27c64a4e3a76884a114c86bf60",
+      "sha256": "ae0fc03d71f9142dc3b4273ede530455b1ebea5986967dfd6a50b3cd8ae7db24",
+      "size": [
+        736,
+        1097
+      ],
+      "alpha_sha256": "911ccfcd1c702a818c1bf24b31c466b33da2f8ed4074eb5cdbd3f275878614ef",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 1371978,
+      "bytes": 173028
+    },
+    {
+      "source": "assets/sprites/striped_skull_mask/neutral.png",
+      "path": "assets/sprites/striped_skull_mask/neutral.webp",
+      "original_sha256": "ec73e3d32d6595113645c61f286ef051153def5b7348eb9c9047dddf49741932",
+      "sha256": "65e60f590466fef3cf81443eced4d0cb5fdd901458c70f0fc8b693b8134546d6",
+      "size": [
+        736,
+        1314
+      ],
+      "alpha_sha256": "197713dff9f7facfe379908febf7919ae9a9530fb2f31f75f6ea9cfb4a5f7852",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 1468836,
+      "bytes": 178186
+    },
+    {
+      "source": "assets/sprites/terminal_plush_ivory/neutral.png",
+      "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+      "original_sha256": "de4279e4f38b3215305c53e8d6579cf5c3596ce2e9eb9bc0976e027607744313",
+      "sha256": "c12cddc47a1ff2f42090e8e5189f731cd171e98e4a6f1e48512bad0076f24bed",
+      "size": [
+        420,
+        420
+      ],
+      "alpha_sha256": "a2f7db6d841532e0b247730601c502f3b10e9b5617d384ce5267032cfc2ef993",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 175306,
+      "bytes": 21354
+    },
+    {
+      "source": "assets/sprites/trickster/angry.png",
+      "path": "assets/sprites/trickster/angry.webp",
+      "original_sha256": "e137df2c0b9fa011edbb78a7f0ce24c2774c8efd808b81b5c9980ea2f5b4d1dd",
+      "sha256": "167b0be42848c74a16f458c703a055e68a382a70bcde9b4f9d10eb3ea430ecd8",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "c014e4bc1e8941c4143f25e57dddc84e10b7669c94e9266ab728a301170f2ac2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 204916,
+      "bytes": 46548
+    },
+    {
+      "source": "assets/sprites/trickster/confident.png",
+      "path": "assets/sprites/trickster/confident.webp",
+      "original_sha256": "833739ecf307ee88a97c55c9c9036cf94ea1b7781a3d5c157d6730538b2884e6",
+      "sha256": "e1bc64ce5f655fe46e47e5415a3be908bbaacc7e30c8c6df37d8e2694e7d1392",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "cec74605ed4ecf89ef764d5a60c6873059a26388b70e70f3c61fdcff9e8abf84",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 216792,
+      "bytes": 50870
+    },
+    {
+      "source": "assets/sprites/trickster/confused.png",
+      "path": "assets/sprites/trickster/confused.webp",
+      "original_sha256": "a50561bf1ac0fc983981a70bfc1a6530796b5e4ee867278478ef9f28f4cc93fd",
+      "sha256": "da066edbca959a7a2abd9753f068573ae4b3c3d8ed1db5673d74b560cf4131f8",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "a9ac02835db262fc7f4c2caaf2132472ba34de804c19f19f20c59dac9da82f15",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 210705,
+      "bytes": 49006
+    },
+    {
+      "source": "assets/sprites/trickster/defeated.png",
+      "path": "assets/sprites/trickster/defeated.webp",
+      "original_sha256": "26ef2fdc7d05e705839b720f3c2f7bfae268f0b41e564bb4a7b996542244f3af",
+      "sha256": "ebbd94d4ad5e022bf06af1873f8d094b30b809b9993e5e2d9c6d63af8e3e7f9d",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "db491f7e47b5a0e7662bdb02005bcd94699ffe88525e6f4e6062e8f89b212400",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 201790,
+      "bytes": 45412
+    },
+    {
+      "source": "assets/sprites/trickster/furious.png",
+      "path": "assets/sprites/trickster/furious.webp",
+      "original_sha256": "73238017b3d9bf59989ea6c414a8607beb289b85867e717fec080a532e8706d4",
+      "sha256": "dd9b289b2e6d888fa20dfbfafbceea523d76080101bccbf250085835ce8a8f13",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "ae4738e9b75813876e95173ca292ab20c83bb23074e7ad836bfd4daf84a60fc1",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 221512,
+      "bytes": 51894
+    },
+    {
+      "source": "assets/sprites/trickster/happy.png",
+      "path": "assets/sprites/trickster/happy.webp",
+      "original_sha256": "a5bdba9903939192c10385b65c9bcd2a097f9370b221e713d5994f454f70f5d5",
+      "sha256": "7b939bbb674aed67170a7e29aee9cad900905aada16f7ede3f46dab2e7426984",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "355260d5a001ef9d765909333e567d9e9129a2797c3b3679f8c7fe0876fa6853",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 191432,
+      "bytes": 42342
+    },
+    {
+      "source": "assets/sprites/trickster/laughing.png",
+      "path": "assets/sprites/trickster/laughing.webp",
+      "original_sha256": "97d1553b39bf9f04ab82208eef974b10e41469482e1af56432e08337cdb5149d",
+      "sha256": "63fa3cb56b9759d1f52d32b663794814fcafad16552af80e9033acac16d44849",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "f859d4425a8e4a53e3df738b7b396db61b98756ad5a44142393fee352ca45cc6",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 204859,
+      "bytes": 47834
+    },
+    {
+      "source": "assets/sprites/trickster/neutral.png",
+      "path": "assets/sprites/trickster/neutral.webp",
+      "original_sha256": "1dd79a5c916bb5ae63ad449232684187ef0a489454d7405e8e9c6f6a3455af45",
+      "sha256": "62b3b8973e0e2189dc07f20f266f8ae9b738f539911649c8cb9b5719aa7a56c7",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "3f4ed0568f1ec85d145a893e958a0a38444976df95a78ee98d01aaa1c615ffc2",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 186150,
+      "bytes": 42154
+    },
+    {
+      "source": "assets/sprites/trickster/sad.png",
+      "path": "assets/sprites/trickster/sad.webp",
+      "original_sha256": "4e7b9f2805f4edcb67ff896a92ad38e155f9bd182b71a5dce0db35ad6e5b2cab",
+      "sha256": "d40a63db26e65b9354cb174aa106973bfd8b2b02d9959bb598d4ad4655d17a34",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "b4824c18c35709f6722d30a3b82e1578aaa5b343bd3804a9ca6c3ef709be03e3",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 196928,
+      "bytes": 44114
+    },
+    {
+      "source": "assets/sprites/trickster/shocked.png",
+      "path": "assets/sprites/trickster/shocked.webp",
+      "original_sha256": "dbff10418191329b9802c6c9c2cd63abb4d0d04026a2b0008b6193668945d2bd",
+      "sha256": "9a2f20fa2c608437952907a0c7da1eebb87c12cd1086d9cb518946721970652b",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "8cba37f9176761e605acc9d4c7de6a27bc3dc602271a82bd4f1402c731f5587d",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 220009,
+      "bytes": 52644
+    },
+    {
+      "source": "assets/sprites/trickster/smug.png",
+      "path": "assets/sprites/trickster/smug.webp",
+      "original_sha256": "228999de30a92cd4e3058923f8274222827cdcfd3208678999bd987ffadf9345",
+      "sha256": "9fb106163b72d7b5945b99437d78e8c6aad0f1ea67d29381ece7bf2aa36ee434",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "379a98793f4f00c158d574cd8fedd261c60f562e9c440687723a1ae9d348c137",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 195784,
+      "bytes": 44960
+    },
+    {
+      "source": "assets/sprites/trickster/suspicious.png",
+      "path": "assets/sprites/trickster/suspicious.webp",
+      "original_sha256": "103065b13386efff4cfb1867f5f3802057c8c7fb23e493a87ce1db6bc00bca34",
+      "sha256": "9a1cfac01c8d80f627224725071f1c7ab9b1a88164a2866e7b2f416074427e30",
+      "size": [
+        448,
+        448
+      ],
+      "alpha_sha256": "1ec4a4838f99049dc323057ad06a54074293eed1071e61b18a2c8b205a9d0b5d",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 196161,
+      "bytes": 44602
+    },
+    {
+      "source": "assets/sprites/visor_commander/neutral.png",
+      "path": "assets/sprites/visor_commander/neutral.webp",
+      "original_sha256": "a90697edfdb758a50b44c5bc1c9025e876493ec2dbcd3f4a7d59a7b2dd450f4b",
+      "sha256": "a081bebff15e54ed737edf854229be8910b64260945e813109e6cded8506ccff",
+      "size": [
+        736,
+        1308
+      ],
+      "alpha_sha256": "21ce580d4dde47998ab65d87908a23535cecc60f24d0d84d65b19f000d3d6188",
+      "encoding": "webp_lossy_rgb_lossless_alpha",
+      "quality": 94,
+      "original_bytes": 1105761,
+      "bytes": 128196
+    },
+    {
+      "source": "docs/asset_catalog/EXPANSION_OVERVIEW.jpg",
+      "path": "docs/asset_catalog/EXPANSION_OVERVIEW.jpg",
+      "original_sha256": "64703fce4fc2c9f2c94e1ec6923ebe226522f79687c5d9d235e8d0816b922d06",
+      "sha256": "64703fce4fc2c9f2c94e1ec6923ebe226522f79687c5d9d235e8d0816b922d06",
+      "encoding": "original_jpeg",
+      "original_bytes": 211773,
+      "bytes": 211773
+    },
+    {
+      "source": "docs/asset_catalog/OVERVIEW.jpg",
+      "path": "docs/asset_catalog/OVERVIEW.jpg",
+      "original_sha256": "3feb85ef13ddc6c92b2cf71b6d1948e6c279322265aa072d25b263368e74789a",
+      "sha256": "3feb85ef13ddc6c92b2cf71b6d1948e6c279322265aa072d25b263368e74789a",
+      "encoding": "original_jpeg",
+      "original_bytes": 529847,
+      "bytes": 529847
+    },
+    {
+      "source": "docs/asset_catalog/analyst.jpg",
+      "path": "docs/asset_catalog/analyst.jpg",
+      "original_sha256": "4bf73abdb0f929654a7973b1378669ec2b3b8e250499abfb7015333232ce1a6d",
+      "sha256": "4bf73abdb0f929654a7973b1378669ec2b3b8e250499abfb7015333232ce1a6d",
+      "encoding": "original_jpeg",
+      "original_bytes": 164106,
+      "bytes": 164106
+    },
+    {
+      "source": "docs/asset_catalog/charmer.jpg",
+      "path": "docs/asset_catalog/charmer.jpg",
+      "original_sha256": "a6616cfb389d2605bb3c4065edf60ec5b066ed5ac82706d1380c4a874b2ca294",
+      "sha256": "a6616cfb389d2605bb3c4065edf60ec5b066ed5ac82706d1380c4a874b2ca294",
+      "encoding": "original_jpeg",
+      "original_bytes": 115020,
+      "bytes": 115020
+    },
+    {
+      "source": "docs/asset_catalog/clown.jpg",
+      "path": "docs/asset_catalog/clown.jpg",
+      "original_sha256": "e1505cd8e9537be962032677671ebc948784230c85ee324b906da7522ebb22f3",
+      "sha256": "e1505cd8e9537be962032677671ebc948784230c85ee324b906da7522ebb22f3",
+      "encoding": "original_jpeg",
+      "original_bytes": 110557,
+      "bytes": 110557
+    },
+    {
+      "source": "docs/asset_catalog/crown.jpg",
+      "path": "docs/asset_catalog/crown.jpg",
+      "original_sha256": "54df3873849d7b2b8adc1fe689f8d90d182bb05af4594da42c20e158e56315a1",
+      "sha256": "54df3873849d7b2b8adc1fe689f8d90d182bb05af4594da42c20e158e56315a1",
+      "encoding": "original_jpeg",
+      "original_bytes": 150667,
+      "bytes": 150667
+    },
+    {
+      "source": "docs/asset_catalog/friendly.jpg",
+      "path": "docs/asset_catalog/friendly.jpg",
+      "original_sha256": "6ab6186f1a21ec41c2777ba3eb573024a70345790e15975058f3b8135aa7de30",
+      "sha256": "6ab6186f1a21ec41c2777ba3eb573024a70345790e15975058f3b8135aa7de30",
+      "encoding": "original_jpeg",
+      "original_bytes": 140118,
+      "bytes": 140118
+    },
+    {
+      "source": "docs/asset_catalog/heart.jpg",
+      "path": "docs/asset_catalog/heart.jpg",
+      "original_sha256": "5f3482a88c2f0b71ffdf3b4c6b38a6aec1e1a17b60cafc719a2cc00315fe95ec",
+      "sha256": "5f3482a88c2f0b71ffdf3b4c6b38a6aec1e1a17b60cafc719a2cc00315fe95ec",
+      "encoding": "original_jpeg",
+      "original_bytes": 153600,
+      "bytes": 153600
+    },
+    {
+      "source": "docs/asset_catalog/impulse.jpg",
+      "path": "docs/asset_catalog/impulse.jpg",
+      "original_sha256": "7204586a33b478f4c42da8c85fd1cf6148170581bb7d2c42245df354296557de",
+      "sha256": "7204586a33b478f4c42da8c85fd1cf6148170581bb7d2c42245df354296557de",
+      "encoding": "original_jpeg",
+      "original_bytes": 137472,
+      "bytes": 137472
+    },
+    {
+      "source": "docs/asset_catalog/joker.jpg",
+      "path": "docs/asset_catalog/joker.jpg",
+      "original_sha256": "9ceba18fefcd3e49e25b2a01b632a6e5515bb31f19ba46fbe95e6b0d76ca3578",
+      "sha256": "9ceba18fefcd3e49e25b2a01b632a6e5515bb31f19ba46fbe95e6b0d76ca3578",
+      "encoding": "original_jpeg",
+      "original_bytes": 153910,
+      "bytes": 153910
+    },
+    {
+      "source": "docs/asset_catalog/mask.jpg",
+      "path": "docs/asset_catalog/mask.jpg",
+      "original_sha256": "44cb5da1f2231331d0dc868b400b700523d6d0b28064fbe87ee2dfb464df11ef",
+      "sha256": "44cb5da1f2231331d0dc868b400b700523d6d0b28064fbe87ee2dfb464df11ef",
+      "encoding": "original_jpeg",
+      "original_bytes": 170264,
+      "bytes": 170264
+    },
+    {
+      "source": "docs/asset_catalog/opportunist.jpg",
+      "path": "docs/asset_catalog/opportunist.jpg",
+      "original_sha256": "6e295468a1ec74a6513f01f0c87edb1f381f21b8a171e5a7fb11e6ca40ac4784",
+      "sha256": "6e295468a1ec74a6513f01f0c87edb1f381f21b8a171e5a7fb11e6ca40ac4784",
+      "encoding": "original_jpeg",
+      "original_bytes": 170652,
+      "bytes": 170652
+    },
+    {
+      "source": "docs/asset_catalog/paradox.jpg",
+      "path": "docs/asset_catalog/paradox.jpg",
+      "original_sha256": "db718704122b80df749f119fce9f08fd806700f0d51a6a45f2802ab6f0e2d53e",
+      "sha256": "db718704122b80df749f119fce9f08fd806700f0d51a6a45f2802ab6f0e2d53e",
+      "encoding": "original_jpeg",
+      "original_bytes": 177127,
+      "bytes": 177127
+    },
+    {
+      "source": "docs/asset_catalog/shadow.jpg",
+      "path": "docs/asset_catalog/shadow.jpg",
+      "original_sha256": "72ada92f99b07bbd60d72229746b7af4c141c850844aea2c474bb72b6c16af79",
+      "sha256": "72ada92f99b07bbd60d72229746b7af4c141c850844aea2c474bb72b6c16af79",
+      "encoding": "original_jpeg",
+      "original_bytes": 91941,
+      "bytes": 91941
+    },
+    {
+      "source": "docs/asset_catalog/skeptic.jpg",
+      "path": "docs/asset_catalog/skeptic.jpg",
+      "original_sha256": "e93f1f08c6c84f2fd38113d59438b8839aca75eca4372ab252d9976cf587a872",
+      "sha256": "e93f1f08c6c84f2fd38113d59438b8839aca75eca4372ab252d9976cf587a872",
+      "encoding": "original_jpeg",
+      "original_bytes": 186262,
+      "bytes": 186262
+    },
+    {
+      "source": "docs/asset_catalog/trickster.jpg",
+      "path": "docs/asset_catalog/trickster.jpg",
+      "original_sha256": "c8bd7530ad213edb3e950a80d61e7fa0873d7fb9f76d9c5cd78942fc4fe2276b",
+      "sha256": "c8bd7530ad213edb3e950a80d61e7fa0873d7fb9f76d9c5cd78942fc4fe2276b",
+      "encoding": "original_jpeg",
+      "original_bytes": 147272,
+      "bytes": 147272
+    }
+  ]
+}

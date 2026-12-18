@@ -1,0 +1,3926 @@
+{
+  "schema_version": "group_prototype_1",
+  "emotions": [
+    "neutral",
+    "joy",
+    "surprise",
+    "sadness",
+    "anger",
+    "confusion",
+    "skepticism",
+    "nervous",
+    "confidence",
+    "annoyance",
+    "thoughtful",
+    "empathy"
+  ],
+  "graphs": [
+    {
+      "id": "GS01",
+      "title": "Все уже согласились",
+      "location": "yoga",
+      "cast": [
+        "social_06",
+        "social_07",
+        "social_31",
+        "social_16"
+      ],
+      "context": "Ася и Вита занимаются вместе. Вера собирает расписание следующей встречи. Кира пришла первый раз. До занятия Вита сказала, что ей удобнее утро.",
+      "task": "Отличить согласие от молчания; дать каждому возможность ответить самостоятельно.",
+      "skills": [
+        "независимость",
+        "уточнение",
+        "групповая динамика"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_07",
+              "line": "Все же согласны на вечер, да?",
+              "actor_updates": {
+                "social_07": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_06": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_31": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                },
+                "social_16": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_06",
+              "line": "Ну, наверное. Мы же обычно вместе.",
+              "actor_updates": {
+                "social_06": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                },
+                "social_31": {
+                  "emotion": "thoughtful",
+                  "gaze": "away"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": null,
+              "line": "Вита не отвечает. Кира смотрит на расписание.",
+              "actor_updates": {
+                "social_31": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                },
+                "social_16": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                }
+              },
+              "shot": "reaction_focus",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Какой вывод стоит сделать сейчас?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Согласие установлено только у тех, кто ответил.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Похоже, Вита против, надо спросить её, но без давления.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Раз большинство кивнуло, расписание можно закрывать.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_07",
+              "line": "Верно, давайте по одному.",
+              "actor_updates": {
+                "social_07": {
+                  "emotion": "thoughtful",
+                  "gaze": "group"
+                },
+                "social_31": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Молчание — не ответ.",
+          "memory_updates": {
+            "yoga_checked_votes": true
+          },
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_31",
+              "line": "Я пока проверяю время.",
+              "actor_updates": {
+                "social_31": {
+                  "emotion": "nervous",
+                  "gaze": "speaker"
+                },
+                "social_06": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Это гипотеза; важен нейтральный вопрос.",
+          "memory_updates": {
+            "yoga_checked_votes": true
+          },
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_16",
+              "line": "Я, кстати, в это время работаю над проектом.",
+              "actor_updates": {
+                "social_16": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_07": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Согласие большинства ещё не устанавливает согласие каждого.",
+          "memory_updates": {
+            "yoga_checked_votes": false
+          },
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_31",
+              "line": "У меня вечером другой план. Я могу утром.",
+              "actor_updates": {
+                "social_31": {
+                  "emotion": "neutral",
+                  "gaze": "group"
+                },
+                "social_06": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_07": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_16",
+              "line": "Мне тоже удобнее утро.",
+              "actor_updates": {
+                "social_16": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_07": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Как завершить решение?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Собрать доступные варианты и оставить право пропустить встречу.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Предложить вечер, но прямо признать, что он подходит не всем.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Назвать несогласных причиной срыва занятия.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_07",
+              "line": "Хорошо. Сделаю два варианта, без обязательств.",
+              "actor_updates": {
+                "social_07": {
+                  "emotion": "joy",
+                  "gaze": "group"
+                },
+                "social_31": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_16": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Решение сохраняет свободу участников.",
+          "memory_updates": {
+            "yoga_schedule": "two_options"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_31",
+              "line": "Тогда я приду в другой день.",
+              "actor_updates": {
+                "social_31": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_06": {
+                  "emotion": "sadness",
+                  "gaze": "speaker"
+                },
+                "social_07": {
+                  "emotion": "neutral",
+                  "gaze": "group"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Допустимый компромисс, если отказ не имеет санкций.",
+          "memory_updates": {
+            "yoga_schedule": "one_optional"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_16",
+              "line": "Я не обещала приходить.",
+              "actor_updates": {
+                "social_16": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_31": {
+                  "emotion": "sadness",
+                  "gaze": "away"
+                },
+                "social_07": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Возлагает ответственность за разные расписания на людей.",
+          "memory_updates": {
+            "yoga_schedule": "tension"
+          }
+        }
+      },
+      "followup": "GS02: после занятия компания обсуждает событие в чате.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS02",
+      "title": "Шутка для своих",
+      "location": "chat",
+      "cast": [
+        "social_06",
+        "social_31",
+        "social_16",
+        "social_07"
+      ],
+      "context": "После разговора о расписании Вита пишет в общий чат. История GS01 может сообщить участникам, каким способом было принято решение; иначе контекст нейтральный.",
+      "task": "Различить эффект группового смеха и содержание сообщения.",
+      "skills": [
+        "контекст",
+        "личные границы",
+        "публичное и частное"
+      ],
+      "mode": "observer",
+      "layout": "group_chat",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_06",
+              "line": "Ну наконец-то расписание пережило наш великий совет.",
+              "actor_updates": {
+                "social_06": {
+                  "emotion": "joy",
+                  "gaze": "screen"
+                },
+                "social_31": {
+                  "emotion": "neutral",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_07",
+              "line": "😂",
+              "actor_updates": {
+                "social_07": {
+                  "emotion": "joy",
+                  "gaze": "screen"
+                },
+                "social_16": {
+                  "emotion": "confusion",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_31",
+              "line": "Не уверена, что это смешно.",
+              "actor_updates": {
+                "social_31": {
+                  "emotion": "sadness",
+                  "gaze": "screen"
+                },
+                "social_06": {
+                  "emotion": "surprise",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Что полезнее установить?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Уточнить, над расписанием была шутка или над конкретным человеком.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Признать, что человеку неприятно, не требуя объяснения в чате.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Считать смех доказательством, что все поняли шутку одинаково.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_06",
+              "line": "Я про саму дискуссию.",
+              "actor_updates": {
+                "social_06": {
+                  "emotion": "thoughtful",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Уточнение отделяет намерение от эффекта.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_31",
+              "line": "Спасибо. Давайте просто про время.",
+              "actor_updates": {
+                "social_31": {
+                  "emotion": "neutral",
+                  "gaze": "screen"
+                },
+                "social_16": {
+                  "emotion": "empathy",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Уважение возможно без вердикта о намерении.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_16",
+              "line": "Я тоже не поняла, над чем смеёмся.",
+              "actor_updates": {
+                "social_16": {
+                  "emotion": "confusion",
+                  "gaze": "screen"
+                },
+                "social_07": {
+                  "emotion": "thoughtful",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Реакция большинства ничего не говорит о переживаниях каждого.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_06",
+              "line": "Я имела в виду именно наш спор, но вижу, что прозвучало иначе.",
+              "actor_updates": {
+                "social_06": {
+                  "emotion": "nervous",
+                  "gaze": "screen"
+                },
+                "social_31": {
+                  "emotion": "thoughtful",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Какой финал не создаёт нового давления?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Принять пояснение, не требуя от Виты публично простить.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Можно предложить продолжить лично, только если обе хотят.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Попросить чат проголосовать, кто прав.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_31",
+              "line": "Ок, мне надо немного времени.",
+              "actor_updates": {
+                "social_31": {
+                  "emotion": "neutral",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Извинение не обязывает человека немедленно примириться.",
+          "memory_updates": {
+            "yoga_chat": "space"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_06",
+              "line": "Хорошо. Не буду настаивать.",
+              "actor_updates": {
+                "social_06": {
+                  "emotion": "empathy",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Согласие на отдельный разговор является отдельным решением.",
+          "memory_updates": {
+            "yoga_chat": "optional_private"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_07",
+              "line": "Лучше вернёмся к расписанию.",
+              "actor_updates": {
+                "social_07": {
+                  "emotion": "annoyance",
+                  "gaze": "screen"
+                },
+                "social_31": {
+                  "emotion": "sadness",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Популярность ответа не разрешает личное недопонимание.",
+          "memory_updates": {
+            "yoga_chat": "polarized"
+          }
+        }
+      },
+      "followup": "GS03 может использовать историю отношения к публичным решениям, но отдельная компания ничего о чате не знает.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS03",
+      "title": "Одно место, три ожидания",
+      "location": "gym",
+      "cast": [
+        "social_14",
+        "social_26",
+        "social_25",
+        "social_30"
+      ],
+      "context": "Рита подошла к стойке одновременно с Женей. Нора пришла поговорить, а Ада помогает в организации. Неизвестно, кто был первым.",
+      "task": "Решить бытовой конфликт, не оценивая физическую форму и не принимая чужие ожидания за правила.",
+      "skills": [
+        "проверка фактов",
+        "переговоры",
+        "границы"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_14",
+              "line": "Я думала, мы будем вместе, ты ведь обещала.",
+              "actor_updates": {
+                "social_14": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_26": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                },
+                "social_25": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_30": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_26",
+              "line": "Я обещала прийти, а не весь час быть рядом.",
+              "actor_updates": {
+                "social_26": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_14": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_25": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Какое различие принципиально?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Различить обещание прийти и договорённость о совместном времени.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Уточнить, чего каждой сейчас хочется.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Решить, что Рита обязана доказать дружбу, оставшись.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_14",
+              "line": "Да, конкретно про час мы не говорили.",
+              "actor_updates": {
+                "social_14": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Вычленена конкретная договорённость.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_26",
+              "line": "Мне нужно своё время, увидимся позже.",
+              "actor_updates": {
+                "social_26": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_14": {
+                  "emotion": "sadness",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Выявлены различающиеся ожидания.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_26",
+              "line": "Не хочу превращать это в проверку дружбы.",
+              "actor_updates": {
+                "social_26": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_25": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Отношения нельзя свести к одному действию.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_30",
+              "line": "Можно заранее выбрать место встречи после занятия.",
+              "actor_updates": {
+                "social_30": {
+                  "emotion": "neutral",
+                  "gaze": "group"
+                },
+                "social_14": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_25",
+              "line": "Я не хочу решать, кто из вас прав.",
+              "actor_updates": {
+                "social_25": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_26": {
+                  "emotion": "empathy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Как учесть интересы всех?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Предложить необязательную встречу после занятия.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Оставить время каждой и вернуться к разговору в другой день.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Потребовать, чтобы Нора выбрала одну сторону.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_14",
+              "line": "Согласна, тогда увидимся позже.",
+              "actor_updates": {
+                "social_14": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_26": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_25": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Новая договорённость вместо навязанной.",
+          "memory_updates": {
+            "gym_agreement": "after"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_26",
+              "line": "Так мне спокойнее.",
+              "actor_updates": {
+                "social_26": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_14": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Разумно, если сейчас разговор не нужен.",
+          "memory_updates": {
+            "gym_agreement": "later"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_25",
+              "line": "Я в это не вмешиваюсь.",
+              "actor_updates": {
+                "social_25": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_14": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Третья сторона не обязана подтверждать чужую позицию.",
+          "memory_updates": {
+            "gym_agreement": "tension"
+          }
+        }
+      },
+      "followup": "GS09: друзья встретятся снова на прогулке.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS04",
+      "title": "Рядом с публикой",
+      "location": "gallery",
+      "cast": [
+        "social_01",
+        "social_02",
+        "social_08",
+        "social_12"
+      ],
+      "context": "Лея и Ида вчера вдвоём обсуждали постер; Лея считала его интересным. Сейчас Рина и Эмма тоже присутствуют.",
+      "task": "Оценить изменение мнения при аудитории, не объявляя перемену автоматически обманом.",
+      "skills": [
+        "аудитория",
+        "альтернативные причины",
+        "уточнение"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_01",
+              "line": "Постер неудачный. Я и вчера сомневалась.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_02": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_08": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                },
+                "social_12": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_02",
+              "line": "Вчера ты сказала: «интересное решение».",
+              "actor_updates": {
+                "social_02": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                },
+                "social_01": {
+                  "emotion": "nervous",
+                  "gaze": "speaker"
+                },
+                "social_08": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Как проверить противоречие?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Спросить, что изменилось и что именно не устраивает.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Отметить несовпадение и предложить обсудить отдельно.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "По её выражению лица решить, что она точно притворялась вчера.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_01",
+              "line": "Увидела его при выставочном свете.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Получена конкретная версия.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_01",
+              "line": "Давай после открытия.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_02": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Есть место для уточнения без аудитории.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_08",
+              "line": "Но мы же не знаем, что она думала.",
+              "actor_updates": {
+                "social_08": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                },
+                "social_01": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Выражение лица не устанавливает факт лжи.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_12",
+              "line": "Сейчас у нас действительно другое освещение, но форму постера можно оценить отдельно.",
+              "actor_updates": {
+                "social_12": {
+                  "emotion": "neutral",
+                  "gaze": "object"
+                },
+                "social_02": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_01",
+              "line": "Мне форма нравится. Проблема в том, что текст теряется.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "confidence",
+                  "gaze": "object"
+                },
+                "social_02": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Что изменяет исходную интерпретацию?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Зафиксировать уточнение: нравится форма, не устраивает читаемость.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Проверить читаемость при одинаковом свете прежде чем решать.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Игнорировать уточнение, поскольку человек уже изменил мнение.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_02",
+              "line": "Тогда правим текст, а не всё.",
+              "actor_updates": {
+                "social_02": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_01": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_08": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Доказательство и уточнение позволяют изменить вывод.",
+          "memory_updates": {
+            "art_feedback": "specific"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_08",
+              "line": "Давайте сделаем два теста.",
+              "actor_updates": {
+                "social_08": {
+                  "emotion": "confidence",
+                  "gaze": "object"
+                },
+                "social_12": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Практическая проверка уместна.",
+          "memory_updates": {
+            "art_feedback": "test"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_01",
+              "line": "Тогда обсуждение бессмысленно.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "annoyance",
+                  "gaze": "away"
+                },
+                "social_02": {
+                  "emotion": "sadness",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Новые данные должны иметь значение.",
+          "memory_updates": {
+            "art_feedback": "tension"
+          }
+        }
+      },
+      "followup": "GS05: авторство и чат выставки.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS05",
+      "title": "Кому принадлежит подпись?",
+      "location": "chat",
+      "cast": [
+        "social_01",
+        "social_02",
+        "social_08",
+        "social_12"
+      ],
+      "context": "Обсуждение публикации выставки. Ида создала макет, Рина сделала снимок, Эмма готовит интервью. В зависимости от GS04 можно показать запись о предыдущем обсуждении.",
+      "task": "Установить авторство и согласие на публикацию; не превращать разговор в поиск виноватого.",
+      "skills": [
+        "источники",
+        "авторство",
+        "согласие"
+      ],
+      "mode": "observer",
+      "layout": "group_chat",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_12",
+              "line": "Выкладываю афишу через час. Подпишу как общий проект.",
+              "actor_updates": {
+                "social_12": {
+                  "emotion": "confidence",
+                  "gaze": "screen"
+                },
+                "social_08": {
+                  "emotion": "skepticism",
+                  "gaze": "screen"
+                },
+                "social_02": {
+                  "emotion": "nervous",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_08",
+              "line": "Мы же договаривались отдельно указать фото.",
+              "actor_updates": {
+                "social_08": {
+                  "emotion": "annoyance",
+                  "gaze": "screen"
+                },
+                "social_12": {
+                  "emotion": "surprise",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Какая информация нужна?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Проверить согласованную подпись и попросить каждого подтвердить свой вклад.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Сначала приостановить публикацию, пока не уточнено разрешение.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Раз это группа, индивидуальное согласие ничего не меняет.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_02",
+              "line": "У меня есть предыдущий вариант.",
+              "actor_updates": {
+                "social_02": {
+                  "emotion": "thoughtful",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Достаточно проверяемого документа.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_12",
+              "line": "Ок, пока держу черновик.",
+              "actor_updates": {
+                "social_12": {
+                  "emotion": "neutral",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Необратимое действие отложено.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_08",
+              "line": "Мой снимок — отдельный вклад.",
+              "actor_updates": {
+                "social_08": {
+                  "emotion": "annoyance",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Участие в группе не означает согласия на любые действия.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_02",
+              "line": "В черновике указаны имена автора макета и фотографа.",
+              "actor_updates": {
+                "social_02": {
+                  "emotion": "confidence",
+                  "gaze": "screen"
+                },
+                "social_01": {
+                  "emotion": "thoughtful",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_12",
+              "line": "Я действительно открыла не финальную версию.",
+              "actor_updates": {
+                "social_12": {
+                  "emotion": "nervous",
+                  "gaze": "screen"
+                },
+                "social_08": {
+                  "emotion": "neutral",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Как завершить?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Согласовать подпись по финальному черновику и подтвердить разрешение.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Отложить публикацию, если одного подтверждения пока нет.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Обвинить Эмму в сознательном присвоении без других данных.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_12",
+              "line": "Готово, жду подтверждения от всех.",
+              "actor_updates": {
+                "social_12": {
+                  "emotion": "joy",
+                  "gaze": "screen"
+                },
+                "social_08": {
+                  "emotion": "neutral",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Разрешено после подтверждения, не автоматически.",
+          "memory_updates": {
+            "art_credit": "verified"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_01",
+              "line": "Можно перенести анонс.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "neutral",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Допустимый способ не нарушить договорённость.",
+          "memory_updates": {
+            "art_credit": "held"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_12",
+              "line": "Я показала, какой файл открыла.",
+              "actor_updates": {
+                "social_12": {
+                  "emotion": "sadness",
+                  "gaze": "screen"
+                },
+                "social_02": {
+                  "emotion": "confusion",
+                  "gaze": "screen"
+                }
+              },
+              "shot": "chat",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Ошибка не обязательно свидетельствует об умысле.",
+          "memory_updates": {
+            "art_credit": "accusation"
+          }
+        }
+      },
+      "followup": "Контекст выставки сохраняется в журнале, не распространяется на другие круги.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS06",
+      "title": "Третья сторона",
+      "location": "cafe",
+      "cast": [
+        "social_05",
+        "social_09",
+        "social_10"
+      ],
+      "context": "Марта и Мила давно знакомы. Тая пригласила обеих на встречу у стойки. Марта раньше не подтвердила участие в следующем мероприятии.",
+      "task": "Не стать передатчиком чужих требований; сохранить прямой добровольный разговор.",
+      "skills": [
+        "триангуляция",
+        "границы",
+        "разрешение конфликта"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_09",
+              "line": "Марта меня не слушает. Тая, скажи ей, что я права.",
+              "actor_updates": {
+                "social_09": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_10": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                },
+                "social_05": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_05",
+              "line": "Мне просто неудобна дата.",
+              "actor_updates": {
+                "social_05": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_09": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_10": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Что помогает Тае не оказаться судьёй?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Разделить мнение Таи и фактическую причину отказа Марты.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Предложить обеим поговорить напрямую, если они готовы.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Поддержать Милу, чтобы не портить отношения с ней.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_10",
+              "line": "У меня другой график. Марта лучше расскажет про свой.",
+              "actor_updates": {
+                "social_10": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_05": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Тая не говорит за Марту.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_05",
+              "line": "Я могу обсудить дату.",
+              "actor_updates": {
+                "social_05": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_09": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Необходима добровольность каждой.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_05",
+              "line": "Тогда мне даже не дали объяснить.",
+              "actor_updates": {
+                "social_05": {
+                  "emotion": "sadness",
+                  "gaze": "away"
+                },
+                "social_10": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Лояльность не заменяет содержание вопроса.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_09",
+              "line": "Я расстроилась, потому что мы редко видимся. Дата — отдельное дело.",
+              "actor_updates": {
+                "social_09": {
+                  "emotion": "sadness",
+                  "gaze": "speaker"
+                },
+                "social_05": {
+                  "emotion": "empathy",
+                  "gaze": "speaker"
+                },
+                "social_10": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Какой следующий шаг учитывает два разных интереса?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Признать расстройство и предложить обсудить другую дату без обещаний.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Сделать паузу, если обе устали от обсуждения.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Объявить, что одна дружит «по-настоящему», а другая нет.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_05",
+              "line": "Посмотрим календарь позже.",
+              "actor_updates": {
+                "social_05": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_09": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Эмпатия не равна согласию на обязательство.",
+          "memory_updates": {
+            "club_friend": "new_date"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_10",
+              "line": "Давайте на сегодня всё.",
+              "actor_updates": {
+                "social_10": {
+                  "emotion": "neutral",
+                  "gaze": "group"
+                },
+                "social_09": {
+                  "emotion": "neutral",
+                  "gaze": "away"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Пауза не равна разрыву отношений.",
+          "memory_updates": {
+            "club_friend": "pause"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_05",
+              "line": "Я не согласна с таким выводом.",
+              "actor_updates": {
+                "social_05": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_09": {
+                  "emotion": "sadness",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Слишком широкий вывод из одной ситуации.",
+          "memory_updates": {
+            "club_friend": "tension"
+          }
+        }
+      },
+      "followup": "GS07: обсуждение в книжном клубе.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS07",
+      "title": "Чужая уверенность",
+      "location": "library",
+      "cast": [
+        "social_05",
+        "social_09",
+        "social_13",
+        "social_15"
+      ],
+      "context": "На встрече книжного клуба Лора предлагает отказаться от старого формата. Инес ещё не изучила предложение. Мила воспринимает паузу как согласие.",
+      "task": "Увидеть, что уверенность говорящего и молчание слушателей не являются доказательством.",
+      "skills": [
+        "групповая норма",
+        "вопросы",
+        "мнения"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_13",
+              "line": "Мы все понимаем, что старый формат пора менять.",
+              "actor_updates": {
+                "social_13": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_09": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_15": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                },
+                "social_05": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_09",
+              "line": "Инес же не возражает.",
+              "actor_updates": {
+                "social_09": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_15": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_05": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Что следует проверить?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Попросить участников отдельно высказать предпочтения или воздержаться.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Спросить, какие критерии определяют пользу нового формата.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Решить, что новая идея правильная, потому что прозвучала уверенно.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_15",
+              "line": "Я ещё не читала план.",
+              "actor_updates": {
+                "social_15": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_09": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Воздержание — отдельное состояние.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_13",
+              "line": "Хочу дать больше времени обсуждению.",
+              "actor_updates": {
+                "social_13": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Выяснена цель, а не только позиция.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_05",
+              "line": "Я хочу сравнить варианты.",
+              "actor_updates": {
+                "social_05": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Манера подачи не служит доказательством.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_15",
+              "line": "В новом формате меньше времени на чтение, зато больше обсуждения.",
+              "actor_updates": {
+                "social_15": {
+                  "emotion": "confidence",
+                  "gaze": "object"
+                },
+                "social_13": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Как лучше проверить идею?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Провести один добровольный пробный клуб и затем сравнить отзывы.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Сохранить старый формат, пока не согласованы критерии.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Считать всех несогласных противниками перемен.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_13",
+              "line": "Давайте начнём с пробного раза.",
+              "actor_updates": {
+                "social_13": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_05": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Обратимое решение уменьшает риск.",
+          "memory_updates": {
+            "library_format": "pilot"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_09",
+              "line": "Хорошо, сначала обсудим цели.",
+              "actor_updates": {
+                "social_09": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_15": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Разумно при недостатке данных.",
+          "memory_updates": {
+            "library_format": "review"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_05",
+              "line": "Я не против перемен, хочу понять зачем.",
+              "actor_updates": {
+                "social_05": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Стереотип вместо аргумента.",
+          "memory_updates": {
+            "library_format": "polarized"
+          }
+        }
+      },
+      "followup": "Позднее можно показать результаты пробного формата в журнале.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS08",
+      "title": "Скриншот без начала",
+      "location": "workshop",
+      "cast": [
+        "social_03",
+        "social_04",
+        "social_11",
+        "social_22",
+        "social_23"
+      ],
+      "context": "В медиакружке Тина показывает сообщение Ники: «Я не буду это делать». До сообщения была отдельная просьба о публикации личной фотографии.",
+      "task": "Собрать контекст, различать цитату и интерпретацию.",
+      "skills": [
+        "контекст",
+        "приватность",
+        "проверка фактов"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_22",
+              "line": "Вот, Ника отказалась помогать.",
+              "actor_updates": {
+                "social_22": {
+                  "emotion": "annoyance",
+                  "gaze": "group"
+                },
+                "social_04": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_11": {
+                  "emotion": "skepticism",
+                  "gaze": "object"
+                },
+                "social_23": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_03": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_03",
+              "line": "Речь шла о фото, не о проекте.",
+              "actor_updates": {
+                "social_03": {
+                  "emotion": "nervous",
+                  "gaze": "speaker"
+                },
+                "social_04": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "portrait_focus",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Что можно установить по скриншоту?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Только текст показанного сообщения; предмет просьбы пока не виден.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Спросить у обеих, о какой просьбе речь, без требования личных сообщений.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Считать скриншот достаточным доказательством отказа от проекта.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_11",
+              "line": "Верхняя часть переписки обрезана.",
+              "actor_updates": {
+                "social_11": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                },
+                "social_22": {
+                  "emotion": "neutral",
+                  "gaze": "object"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Верно: неизвестен контекст.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_03",
+              "line": "Меня просили выложить фото, которого я не хочу в сети.",
+              "actor_updates": {
+                "social_03": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_23": {
+                  "emotion": "empathy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Вопрос не вынуждает раскрывать приватное.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_04",
+              "line": "А где именно сказано про проект?",
+              "actor_updates": {
+                "social_04": {
+                  "emotion": "confusion",
+                  "gaze": "object"
+                },
+                "social_22": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Утверждение шире имеющихся данных.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_23",
+              "line": "В списке задач Ника уже отметила монтаж завершённым.",
+              "actor_updates": {
+                "social_23": {
+                  "emotion": "confidence",
+                  "gaze": "object"
+                },
+                "social_22": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_03": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Как обновить общий вывод?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Разделить готовую работу и отказ от публикации фото.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Обновить список задач и оставить личное фото вне обсуждения.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Запросить полную переписку даже после выяснения сути.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_22",
+              "line": "Поняла. Исправлю свою формулировку.",
+              "actor_updates": {
+                "social_22": {
+                  "emotion": "nervous",
+                  "gaze": "speaker"
+                },
+                "social_03": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_04": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Новый факт уточнил предмет отказа.",
+          "memory_updates": {
+            "media_context": "corrected"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_03",
+              "line": "Спасибо, это всё, что мне нужно.",
+              "actor_updates": {
+                "social_03": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_23": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Уважение к границе без дальнейшего расследования.",
+          "memory_updates": {
+            "media_context": "privacy"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_03",
+              "line": "Я не согласна делиться ей целиком.",
+              "actor_updates": {
+                "social_03": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_11": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Не нужно собирать лишние личные данные.",
+          "memory_updates": {
+            "media_context": "overreach"
+          }
+        }
+      },
+      "followup": "GS10: тот же коллектив обсуждает реакцию на шутку.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS09",
+      "title": "Мы решили за тебя",
+      "location": "park",
+      "cast": [
+        "social_14",
+        "social_26",
+        "social_25",
+        "social_30"
+      ],
+      "context": "После истории в спортзале Нора выбирает прогулку. Женя и Рита уже придумали маршрут; Ада присоединилась недавно. Возможна ссылка на договорённость GS03.",
+      "task": "Выяснить, чем отличается приглашение от обещания; не считать участие обязательным.",
+      "skills": [
+        "автономия",
+        "память",
+        "социальное ожидание"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_14",
+              "line": "Мы решили, что ты пойдёшь с нами дальше.",
+              "actor_updates": {
+                "social_14": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_25": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_26": {
+                  "emotion": "nervous",
+                  "gaze": "speaker"
+                },
+                "social_30": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_25",
+              "line": "Я думала, мы просто встречаемся на час.",
+              "actor_updates": {
+                "social_25": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                },
+                "social_14": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_26": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Чего не хватает в договорённости?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Подтверждения Норы на новый маршрут.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Уточнения, где заканчивается исходная встреча.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Объяснения, почему Нора предпочитает другое занятие.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_14",
+              "line": "Да, я её не спросила.",
+              "actor_updates": {
+                "social_14": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "План группы не заменяет согласие человека.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_25",
+              "line": "Мне удобно до пяти.",
+              "actor_updates": {
+                "social_25": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_30": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Конкретный предел облегчает новое решение.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_25",
+              "line": "Мне не обязательно объяснять всё.",
+              "actor_updates": {
+                "social_25": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_26": {
+                  "emotion": "empathy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Причина отказа может оставаться личной.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_26",
+              "line": "Мы можем продолжить вдвоём, если Нора уйдёт.",
+              "actor_updates": {
+                "social_26": {
+                  "emotion": "neutral",
+                  "gaze": "group"
+                },
+                "social_14": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                },
+                "social_30": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Какой итог является рабочим?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Согласовать точку расхождения и не связывать её с отношениями.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Повернуть к выходу всем, если это устроит всех.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Напомнить о прошлом конфликте, чтобы вынудить Нору остаться.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_25",
+              "line": "Отлично, увидимся в следующий раз.",
+              "actor_updates": {
+                "social_25": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_14": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Совместная активность может закончиться в разное время.",
+          "memory_updates": {
+            "park_plan": "split"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_30",
+              "line": "Мне тоже пора, можно завершить тут.",
+              "actor_updates": {
+                "social_30": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_26": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Совместное решение подходит при новом согласии.",
+          "memory_updates": {
+            "park_plan": "all_finish"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_25",
+              "line": "Нет, на сегодня всё.",
+              "actor_updates": {
+                "social_25": {
+                  "emotion": "annoyance",
+                  "gaze": "away"
+                },
+                "social_26": {
+                  "emotion": "sadness",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Прежние события не дают права навязывать обязательство.",
+          "memory_updates": {
+            "park_plan": "tension"
+          }
+        }
+      },
+      "followup": "Позже отобразить отдельные приглашения вместо единого обязательного маршрута.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS10",
+      "title": "Смешно или неудобно?",
+      "location": "music",
+      "cast": [
+        "social_03",
+        "social_04",
+        "social_11",
+        "social_22",
+        "social_23"
+      ],
+      "context": "Пять участников медиакружка пришли на музыкальное мероприятие. Соня рассказала историю. Дана пошутила о ситуации, Поля улыбнулась, Тина замолчала.",
+      "task": "Распознать несколько возможных смыслов смеха и выбрать уважительный способ уточнения.",
+      "skills": [
+        "юмор",
+        "неопределённость",
+        "индивидуальные реакции"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_04",
+              "line": "А потом мы пять минут искали выход, хотя он был прямо перед нами.",
+              "actor_updates": {
+                "social_04": {
+                  "emotion": "joy",
+                  "gaze": "group"
+                },
+                "social_11": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_23": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_22": {
+                  "emotion": "neutral",
+                  "gaze": "away"
+                },
+                "social_03": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_11",
+              "line": "Это был квест с очень плохим дизайном.",
+              "actor_updates": {
+                "social_11": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_04": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_23": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_22": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Что можно уверенно назвать наблюдением?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Дана пошутила; две участницы улыбаются, Тина не подключилась.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "У Тины, возможно, своя причина молчать. Можно спросить, если уместно.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Тина явно обиделась и все остальные над ней смеются.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": null,
+              "line": "Сохраняются разные возможные объяснения.",
+              "actor_updates": {
+                "social_22": {
+                  "emotion": "thoughtful",
+                  "gaze": "away"
+                }
+              },
+              "shot": "reaction_focus",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Факты отделены от догадки.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_03",
+              "line": "Тин, хочешь выйти ненадолго?",
+              "actor_updates": {
+                "social_03": {
+                  "emotion": "empathy",
+                  "gaze": "speaker"
+                },
+                "social_22": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Это предложение, а не диагноз.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_04",
+              "line": "Я рассказывала про себя.",
+              "actor_updates": {
+                "social_04": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                },
+                "social_22": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Вывод не следует из наблюдений.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_22",
+              "line": "Я просто плохо слышала конец истории. Здесь шумно.",
+              "actor_updates": {
+                "social_22": {
+                  "emotion": "neutral",
+                  "gaze": "group"
+                },
+                "social_11": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_23": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_11",
+              "line": "А, тогда повторю коротко.",
+              "actor_updates": {
+                "social_11": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_22": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Как сохранить новую информацию в разборе?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Обновить гипотезу: молчание в этой сцене объясняется шумом.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Оставить вопрос открытым, но принять объяснение и не настаивать.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Настаивать, что Тина скрывает обиду, несмотря на объяснение.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_03",
+              "line": "Давайте поговорим там, где тише.",
+              "actor_updates": {
+                "social_03": {
+                  "emotion": "joy",
+                  "gaze": "group"
+                },
+                "social_22": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Контекст может объяснить поведение без конфликта.",
+          "memory_updates": {
+            "music_interpretation": "updated"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_22",
+              "line": "Да, всё нормально.",
+              "actor_updates": {
+                "social_22": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Не каждую эмоцию требуется расследовать.",
+          "memory_updates": {
+            "music_interpretation": "accepted"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_22",
+              "line": "Я уже объяснила, почему.",
+              "actor_updates": {
+                "social_22": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Подтверждение первого предположения не важнее новых данных.",
+          "memory_updates": {
+            "music_interpretation": "overreach"
+          }
+        }
+      },
+      "followup": "В следующих сценах не приписывать Тине постоянную обидчивость.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS35",
+      "title": "Проверка лояльности",
+      "location": "club_room",
+      "cast": [
+        "social_19",
+        "social_20",
+        "social_21",
+        "social_28"
+      ],
+      "context": "Лина предлагает подписать коллективное сообщение от имени всех. Юна не читала его, Рада хочет разобраться. Сима уже видела черновик. В этой сцене есть явно сформулированное давление через дружбу, а не только неловкость.",
+      "task": "Распознать давление и защитить право участников решить самостоятельно.",
+      "skills": [
+        "распознавание давления",
+        "независимость",
+        "поддержка свидетеля"
+      ],
+      "mode": "observer",
+      "layout": "ensemble",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_20",
+              "line": "Если мы друзья, подпишемся все. Сима, ты же согласна?",
+              "actor_updates": {
+                "social_20": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_21": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                },
+                "social_19": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                },
+                "social_28": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_28",
+              "line": "Я прочитала. Я согласна только с первой частью.",
+              "actor_updates": {
+                "social_28": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_20": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_21": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": null,
+              "line": "Рада сохраняет несогласие. Юна по-прежнему не ответила.",
+              "actor_updates": {
+                "social_19": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                },
+                "social_21": {
+                  "emotion": "nervous",
+                  "gaze": "away"
+                }
+              },
+              "shot": "reaction_focus",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Что здесь является конкретным признаком давления?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Подпись поставлена в зависимость от дружбы, хотя решение должно быть добровольным.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Спросить, можно ли отказаться без угрозы отношениям.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Считать мнение Симы автоматически мнением всей группы.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_19",
+              "line": "Дружба не означает, что я подписываю всё подряд.",
+              "actor_updates": {
+                "social_19": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_21": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Названа наблюдаемая формулировка, а не угаданный характер Лины.",
+          "memory_updates": {
+            "group_pressure_identified": true
+          },
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_20",
+              "line": "Я просто хочу, чтобы мы действовали вместе.",
+              "actor_updates": {
+                "social_20": {
+                  "emotion": "nervous",
+                  "gaze": "speaker"
+                },
+                "social_28": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Ответ ещё не подтверждает свободу отказа; проверить дальнейшее поведение.",
+          "memory_updates": {
+            "group_pressure_identified": true
+          },
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_28",
+              "line": "Нет, я сказала только о своей подписи.",
+              "actor_updates": {
+                "social_28": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_21": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Даже уверенный союзник не говорит за остальных.",
+          "memory_updates": {
+            "group_pressure_identified": false
+          },
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_21",
+              "line": "Я не готова подписывать, пока не прочитаю.",
+              "actor_updates": {
+                "social_21": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_20": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_19": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_28": {
+                  "emotion": "empathy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_20",
+              "line": "Ну и ладно. Перешлю сообщение от своего имени.",
+              "actor_updates": {
+                "social_20": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                },
+                "social_21": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_19": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Как сохранить добровольность?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Подтвердить, что каждое имя добавляется лишь после отдельного согласия.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Взять паузу и не подписывать сейчас.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Принять раздражение как доказательство, что Лина всегда опасна.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_28",
+              "line": "Сделаем так: каждый решает за себя.",
+              "actor_updates": {
+                "social_28": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_21": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_20": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Давление распознано; не требуется добиться улыбки Лины.",
+          "memory_updates": {
+            "group_signature": "individual"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_19",
+              "line": "Я вернусь к этому, когда прочитаю.",
+              "actor_updates": {
+                "social_19": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_20": {
+                  "emotion": "annoyance",
+                  "gaze": "away"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Правомерный результат даже если кто-то недоволен.",
+          "memory_updates": {
+            "group_signature": "declined_for_now"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_28",
+              "line": "Мы можем говорить о сегодняшней просьбе, а не обо всей её личности.",
+              "actor_updates": {
+                "social_28": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                },
+                "social_20": {
+                  "emotion": "sadness",
+                  "gaze": "away"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Описываем конкретное давление и свои границы, не ставим ярлык.",
+          "memory_updates": {
+            "group_signature": "overgeneralized"
+          }
+        }
+      },
+      "followup": "В GS36 не переносить эту частную информацию в другой круг без основания.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS36",
+      "title": "Два разных разговора",
+      "location": "memory",
+      "cast": [
+        "social_01",
+        "social_02",
+        "social_08"
+      ],
+      "context": "Игрок сравнивает две сцены, в которых Ида обсуждает с Леей один и тот же макет. Вчера они вдвоём; сегодня рядом Рина. Рина последовательно оценивает читаемость макета.",
+      "task": "Проверить эффект аудитории: что изменилось в словах и поведении, а что осталось прежним.",
+      "skills": [
+        "сравнение контекстов",
+        "несовпадение слов",
+        "независимый свидетель"
+      ],
+      "mode": "observer",
+      "layout": "memory",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_01",
+              "line": "Этот макет подходит. Я за.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                },
+                "social_02": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "memory_then",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_02",
+              "line": "Хорошо, покажем Рине.",
+              "actor_updates": {
+                "social_02": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "memory_then",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_01",
+              "line": "Я бы не сказала, что поддерживала его целиком.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "confidence",
+                  "gaze": "group"
+                },
+                "social_02": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                },
+                "social_08": {
+                  "emotion": "neutral",
+                  "gaze": "object"
+                }
+              },
+              "shot": "memory_now",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_08",
+              "line": "Я всё ещё хочу проверить читаемость.",
+              "actor_updates": {
+                "social_08": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                },
+                "social_01": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "memory_now",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Какие наблюдения поддержаны двумя кадрами?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Формулировка Леи изменилась, позиция Рины оставалась про читаемость; причина неизвестна.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Уточнить, относится ли новое ограничение к целому макету или части.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Решить, что при других людях каждый обязательно играет роль.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_02",
+              "line": "Между этими репликами ещё не было правки.",
+              "actor_updates": {
+                "social_02": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                },
+                "social_08": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Верно: контекст изменился, мотив пока не установлен.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_01",
+              "line": "Я имела в виду заголовок.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                },
+                "social_02": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Получена проверяемая конкретизация.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_08",
+              "line": "Я и вчера хотела проверить текст.",
+              "actor_updates": {
+                "social_08": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Люди могут оставаться последовательными; один случай не даёт универсального закона.",
+          "memory_updates": {},
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_01",
+              "line": "Вчера я поддержала всё целиком. Сегодня услышала замечание Рины и уточняю позицию.",
+              "actor_updates": {
+                "social_01": {
+                  "emotion": "nervous",
+                  "gaze": "speaker"
+                },
+                "social_02": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                },
+                "social_08": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_08",
+              "line": "Мой вопрос был только о размере букв.",
+              "actor_updates": {
+                "social_08": {
+                  "emotion": "neutral",
+                  "gaze": "object"
+                },
+                "social_01": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Как оценить изменившуюся позицию?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Разделить признанную перемену мнения и вопрос о том, что именно на неё повлияло.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Записать две реплики, не делая вывода о мотиве до дополнительной информации.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Объявить доказанным, что Лея хотела понравиться Рине.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_02",
+              "line": "Так понятнее. Проверим размер букв.",
+              "actor_updates": {
+                "social_02": {
+                  "emotion": "joy",
+                  "gaze": "object"
+                },
+                "social_01": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_08": {
+                  "emotion": "joy",
+                  "gaze": "object"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Сохраняется возможность изменить мнение при новой информации.",
+          "memory_updates": {
+            "audience_comparison": "updated"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_08",
+              "line": "Тогда вернёмся к макету.",
+              "actor_updates": {
+                "social_08": {
+                  "emotion": "neutral",
+                  "gaze": "object"
+                },
+                "social_02": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Неопределённость допустима.",
+          "memory_updates": {
+            "audience_comparison": "open"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_02",
+              "line": "У нас нет этого доказательства.",
+              "actor_updates": {
+                "social_02": {
+                  "emotion": "skepticism",
+                  "gaze": "speaker"
+                },
+                "social_01": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Поведение в разных контекстах не открывает автоматически внутренние мотивы.",
+          "memory_updates": {
+            "audience_comparison": "overreach"
+          }
+        }
+      },
+      "followup": "Связать с GS04 через журнал выставки, если факт доступен; в ином случае самостоятельный эпизод.",
+      "status": "branching_prototype_static_not_runtime"
+    },
+    {
+      "id": "GS37",
+      "title": "Пост не является приглашением",
+      "location": "profile",
+      "cast": [
+        "social_18",
+        "social_17",
+        "social_20"
+      ],
+      "context": "В вымышленной социальной ленте Зоя видит дискуссию взрослых о том, что в городе не хватает живых знакомств. Отдельный рассказчик описывает неловкое общение: незнакомый человек отказался разговаривать. В посте нет сведений о том, что отказавшийся автор исходного высказывания. Игрок наблюдает разбор публикации со стороны, а не играет романтического партнёра.",
+      "task": "Различить общее мнение, индивидуальное желание и право человека отказаться; не делать вывод о себе или целой группе по одному эпизоду.",
+      "skills": [
+        "логическая область высказывания",
+        "индивидуальные границы",
+        "проверка обобщений"
+      ],
+      "mode": "observer",
+      "layout": "social_feed",
+      "entry": "start",
+      "nodes": {
+        "start": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_18",
+              "line": "В ленте пишут, что людям не хватает знакомств. А когда кто-то предложил поговорить, получил отказ.",
+              "actor_updates": {
+                "social_18": {
+                  "emotion": "confusion",
+                  "gaze": "object"
+                },
+                "social_17": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_20": {
+                  "emotion": "skepticism",
+                  "gaze": "object"
+                }
+              },
+              "shot": "feed",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_20",
+              "line": "Возможно, авторы двух высказываний вообще разные люди.",
+              "actor_updates": {
+                "social_20": {
+                  "emotion": "thoughtful",
+                  "gaze": "object"
+                },
+                "social_18": {
+                  "emotion": "surprise",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "feed",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_1"
+        },
+        "decision_1": {
+          "type": "decision",
+          "prompt": "Что известно, а что осталось предположением?",
+          "choices": [
+            {
+              "id": "branch_1",
+              "text": "Общее мнение о знакомствах не означает согласия каждого на конкретный разговор.",
+              "next": "branch_1"
+            },
+            {
+              "id": "branch_2",
+              "text": "Нужно проверить, принадлежат ли высказывания одному человеку и относятся ли к одной ситуации.",
+              "next": "branch_2"
+            },
+            {
+              "id": "branch_3",
+              "text": "Если кто-то в ленте хочет живых знакомств, то каждый обязан поддержать разговор.",
+              "next": "branch_3"
+            }
+          ]
+        },
+        "branch_1": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_17",
+              "line": "И даже один и тот же человек вправе выбирать, когда и с кем общаться.",
+              "actor_updates": {
+                "social_17": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_18": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Установлено различие между общей идеей и конкретным согласием.",
+          "memory_updates": {
+            "feed_scope": "distinguished"
+          },
+          "next": "new_information"
+        },
+        "branch_2": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_20",
+              "line": "В постах нет подтверждения этого.",
+              "actor_updates": {
+                "social_20": {
+                  "emotion": "skepticism",
+                  "gaze": "object"
+                },
+                "social_18": {
+                  "emotion": "neutral",
+                  "gaze": "object"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Проверка источников; даже совпадение автора не отменяет право отказа.",
+          "memory_updates": {
+            "feed_scope": "verified"
+          },
+          "next": "new_information"
+        },
+        "branch_3": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_17",
+              "line": "Но это же разные люди и разные обстоятельства.",
+              "actor_updates": {
+                "social_17": {
+                  "emotion": "confusion",
+                  "gaze": "speaker"
+                },
+                "social_20": {
+                  "emotion": "annoyance",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "observation": "Необоснованное обобщение и подмена индивидуального решения.",
+          "memory_updates": {
+            "feed_scope": "overgeneralized"
+          },
+          "next": "new_information"
+        },
+        "new_information": {
+          "type": "scene",
+          "beats": [
+            {
+              "speaker": "social_18",
+              "line": "Рассказчик расстроен, а человек отказался без объяснений.",
+              "actor_updates": {
+                "social_18": {
+                  "emotion": "sadness",
+                  "gaze": "speaker"
+                },
+                "social_17": {
+                  "emotion": "empathy",
+                  "gaze": "speaker"
+                },
+                "social_20": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            },
+            {
+              "speaker": "social_17",
+              "line": "Расстройство понятно. Но объяснение отказа не является обязанностью.",
+              "actor_updates": {
+                "social_17": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_18": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "next": "decision_2"
+        },
+        "decision_2": {
+          "type": "decision",
+          "prompt": "Какой вывод лучше сохраняет границы обеих сторон?",
+          "choices": [
+            {
+              "id": "ending_1",
+              "text": "Признать неприятное чувство, принять отказ и не переносить опыт на всех людей.",
+              "next": "ending_1"
+            },
+            {
+              "id": "ending_2",
+              "text": "Оставить причину отказа неизвестной и отделить от неё самооценку рассказчика.",
+              "next": "ending_2"
+            },
+            {
+              "id": "ending_3",
+              "text": "Потребовать от отказавшегося объяснить своё решение.",
+              "next": "ending_3"
+            }
+          ]
+        },
+        "ending_1": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_18",
+              "line": "Тогда один неловкий разговор — это не приговор и не правило для остальных.",
+              "actor_updates": {
+                "social_18": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_17": {
+                  "emotion": "joy",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Эмпатия к рассказчику совместима с уважением к отказу.",
+          "memory_updates": {
+            "feed_rejection": "accepted"
+          }
+        },
+        "ending_2": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_20",
+              "line": "Да, мы знаем только, что разговора не захотели.",
+              "actor_updates": {
+                "social_20": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                },
+                "social_18": {
+                  "emotion": "thoughtful",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Сохраняется неопределённость; не требуется придумывать объяснение.",
+          "memory_updates": {
+            "feed_rejection": "uncertain"
+          }
+        },
+        "ending_3": {
+          "type": "ending",
+          "beats": [
+            {
+              "speaker": "social_17",
+              "line": "Отказа достаточно. Не обязательно оправдываться.",
+              "actor_updates": {
+                "social_17": {
+                  "emotion": "confidence",
+                  "gaze": "speaker"
+                },
+                "social_18": {
+                  "emotion": "neutral",
+                  "gaze": "speaker"
+                }
+              },
+              "shot": "two_shot",
+              "hold_ms": 650
+            }
+          ],
+          "debrief": "Личная граница не требует доказательства.",
+          "memory_updates": {
+            "feed_rejection": "overreach"
+          }
+        }
+      },
+      "followup": "GS38: сравнение общих формулировок и личных ответов в другой публикации; без попыток преодолеть отказ.",
+      "status": "branching_prototype_static_not_runtime"
+    }
+  ]
+}

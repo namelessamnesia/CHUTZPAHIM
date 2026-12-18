@@ -1,0 +1,112 @@
+[
+  {
+    "id": "E01",
+    "character": "heart",
+    "unlocks_after_chapter": 1,
+    "title": "Доверие и просьба",
+    "setup": "Heart: Мне нужна помощь, но ты можешь отказаться.",
+    "flow": "Выяснить объём, время и собственное желание. Сравнить с вариантом, где просьба сопровождается давлением.",
+    "background": "pink_studio",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E01.json"
+  },
+  {
+    "id": "E02",
+    "character": "crown",
+    "unlocks_after_chapter": 2,
+    "title": "Авторитет и критерии",
+    "setup": "Crown: Я уже много лет принимаю такие решения.",
+    "flow": "Уточнить доказательства; открыть ветки, где опыт помогает и где недостаточно данных.",
+    "background": "amber_room",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E02.json"
+  },
+  {
+    "id": "E03",
+    "character": "impulse",
+    "unlocks_after_chapter": 3,
+    "title": "Первая попытка",
+    "setup": "Impulse: Хочу закончить всё сегодня!",
+    "flow": "Выбрать реальный небольшой шаг, план если–то и допустимую остановку.",
+    "background": "white_studio",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E03.json"
+  },
+  {
+    "id": "E04",
+    "character": "clown",
+    "unlocks_after_chapter": 8,
+    "title": "Шутка или выпад",
+    "setup": "Clown: Неужели тебе всегда нужен идеальный ответ?",
+    "flow": "Различить шутку и обесценивание по контексту; выбрать точную реплику.",
+    "background": "black_stage",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E04.json"
+  },
+  {
+    "id": "E05",
+    "character": "shadow",
+    "unlocks_after_chapter": 7,
+    "title": "Тишина не доказательство",
+    "setup": "Shadow молчит и смотрит в сторону.",
+    "flow": "Не угадывать мотив по внешности; запросить контекст и рассмотреть несколько версий.",
+    "background": "silver_studio",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E05.json"
+  },
+  {
+    "id": "E06",
+    "character": "heart",
+    "unlocks_after_chapter": 6,
+    "title": "Благодарность без долга",
+    "setup": "Heart: После прошлой помощи мне хотелось бы поддержки.",
+    "flow": "Различить просьбу и давление, уточнить договорённость и обозначить возможность.",
+    "background": "pink_studio",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E06.json"
+  },
+  {
+    "id": "E07",
+    "character": "crown",
+    "unlocks_after_chapter": 5,
+    "title": "Лидер и альтернатива",
+    "setup": "Crown предлагает план всей группе.",
+    "flow": "Сравнить аргументы и интересы, предложить поправку, не отождествлять статус и правоту.",
+    "background": "graphite",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E07.json"
+  },
+  {
+    "id": "E08",
+    "character": "clown",
+    "unlocks_after_chapter": 9,
+    "title": "Неловкое правило",
+    "setup": "Clown: Так принято, иначе все удивятся.",
+    "flow": "Проверить назначение правила, цену конфликта и возможные варианты.",
+    "background": "silver_studio",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E08.json"
+  },
+  {
+    "id": "E09",
+    "character": "impulse",
+    "unlocks_after_chapter": 4,
+    "title": "Ответ до проверки",
+    "setup": "Impulse торопится сделать вывод о споре.",
+    "flow": "Разделить утверждения и факты, дождаться новой информации и пересмотреть.",
+    "background": "white_studio",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E09.json"
+  },
+  {
+    "id": "E10",
+    "character": "shadow",
+    "unlocks_after_chapter": 10,
+    "title": "Неизвестная сторона",
+    "setup": "Shadow сообщает только часть истории.",
+    "flow": "Собрать сведения из разных источников и калибровать уверенность; не объявлять NPC виновным по виду.",
+    "background": "graphite",
+    "status": "scripted_static_validated_not_runtime",
+    "dialogue_path": "content/dialogues/E10.json"
+  }
+]

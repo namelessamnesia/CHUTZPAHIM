@@ -1,0 +1,2599 @@
+{
+  "source": "18 previously generated sheets",
+  "count": 108,
+  "frames": [
+    {
+      "actor_id": "redhead_reader",
+      "emotion": "laughing",
+      "path": "assets/new_npc/redhead_reader/laughing.webp",
+      "source_sheet": "exec-c7188488-e4ca-4efe-bc4b-3674591a7303.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        341,
+        768
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "d9f4b216d2b8c09c6482cff6264bff3c031452ceaf5fdb57d326dd22895ceec8",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "redhead_reader",
+      "emotion": "smug",
+      "path": "assets/new_npc/redhead_reader/smug.webp",
+      "source_sheet": "exec-c7188488-e4ca-4efe-bc4b-3674591a7303.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        341,
+        0,
+        683,
+        768
+      ],
+      "dimensions": [
+        342,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "45c19a96287b6c38c3947b1fc115919bd9297b37d0b71e70390f05bfae68c462",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "redhead_reader",
+      "emotion": "confident",
+      "path": "assets/new_npc/redhead_reader/confident.webp",
+      "source_sheet": "exec-c7188488-e4ca-4efe-bc4b-3674591a7303.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        683,
+        0,
+        1024,
+        768
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "a6cafbd8a8b21f5ba810d0648381070a7c2975528f181866028a2a594c4853a6",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "redhead_reader",
+      "emotion": "defeated",
+      "path": "assets/new_npc/redhead_reader/defeated.webp",
+      "source_sheet": "exec-c7188488-e4ca-4efe-bc4b-3674591a7303.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        768,
+        341,
+        1536
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "7463598733106464a5bf766ef5bcec39b09445fd51b8d3516253133e1d66d51c",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "redhead_reader",
+      "emotion": "furious",
+      "path": "assets/new_npc/redhead_reader/furious.webp",
+      "source_sheet": "exec-c7188488-e4ca-4efe-bc4b-3674591a7303.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        341,
+        768,
+        683,
+        1536
+      ],
+      "dimensions": [
+        342,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "5894df6e13844f17ec82a4af2ed1779a7330549b9364b625c5d3666fc988456e",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "redhead_reader",
+      "emotion": "confused",
+      "path": "assets/new_npc/redhead_reader/confused.webp",
+      "source_sheet": "exec-c7188488-e4ca-4efe-bc4b-3674591a7303.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        683,
+        768,
+        1024,
+        1536
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "cbaaa9e99c80b344d4c567544a6a42db9ee795f6111c3fa1842c4ba6c3488ad5",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "paper_face",
+      "emotion": "laughing",
+      "path": "assets/new_npc/paper_face/laughing.webp",
+      "source_sheet": "exec-0c045dca-0ff8-4d86-97ea-5bad6530ec6c.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "bc8a773f22620f19cc8dc37f06cc319e63d29661f2944b8ca5a3ff5fa912c03e",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "paper_face",
+      "emotion": "smug",
+      "path": "assets/new_npc/paper_face/smug.webp",
+      "source_sheet": "exec-0c045dca-0ff8-4d86-97ea-5bad6530ec6c.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "8f1621140208c66983f3157bb19f832cbc7f34b141b6dc48c5a1e2690417f3b6",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "paper_face",
+      "emotion": "confident",
+      "path": "assets/new_npc/paper_face/confident.webp",
+      "source_sheet": "exec-0c045dca-0ff8-4d86-97ea-5bad6530ec6c.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "0d9fe484c361494fd294b15d83e9dabc169e51722bd961954cee419bb28e1fd9",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "paper_face",
+      "emotion": "defeated",
+      "path": "assets/new_npc/paper_face/defeated.webp",
+      "source_sheet": "exec-0c045dca-0ff8-4d86-97ea-5bad6530ec6c.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "7fc09950c3d00a9bc18c789173e1b20f112efd547fe06bc754e65cce99b45804",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "paper_face",
+      "emotion": "furious",
+      "path": "assets/new_npc/paper_face/furious.webp",
+      "source_sheet": "exec-0c045dca-0ff8-4d86-97ea-5bad6530ec6c.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "8bda8578d4249316abf0216e9e721658779cf3193a72d7afaec9cb6fdc214757",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "paper_face",
+      "emotion": "confused",
+      "path": "assets/new_npc/paper_face/confused.webp",
+      "source_sheet": "exec-0c045dca-0ff8-4d86-97ea-5bad6530ec6c.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "01cb8c179bfea1ee6112c9989c52cc53ed831dc6c3eefcf2190cb97257484404",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "rainbow_visor",
+      "emotion": "laughing",
+      "path": "assets/new_npc/rainbow_visor/laughing.webp",
+      "source_sheet": "exec-7ba52ef5-4181-48de-89cf-708e9f480d8a.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        303,
+        865
+      ],
+      "dimensions": [
+        303,
+        865
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "98531733fe06f5de95eba68d66e3b14de4c44ec596aef702b7385c9f8b3d1227",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "rainbow_visor",
+      "emotion": "smug",
+      "path": "assets/new_npc/rainbow_visor/smug.webp",
+      "source_sheet": "exec-7ba52ef5-4181-48de-89cf-708e9f480d8a.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        303,
+        0,
+        606,
+        865
+      ],
+      "dimensions": [
+        303,
+        865
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "34262ecc392e7eaccca2167115bfd20227ed04902385a95696e7cbd8aaaa6fcf",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "rainbow_visor",
+      "emotion": "confident",
+      "path": "assets/new_npc/rainbow_visor/confident.webp",
+      "source_sheet": "exec-7ba52ef5-4181-48de-89cf-708e9f480d8a.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        606,
+        0,
+        909,
+        865
+      ],
+      "dimensions": [
+        303,
+        865
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "0bbea990e2d6cef053d48072d313103b6053afd5c1462ee53e6c1dfb8e06446c",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "rainbow_visor",
+      "emotion": "defeated",
+      "path": "assets/new_npc/rainbow_visor/defeated.webp",
+      "source_sheet": "exec-7ba52ef5-4181-48de-89cf-708e9f480d8a.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        865,
+        303,
+        1730
+      ],
+      "dimensions": [
+        303,
+        865
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "53396f6f9f988659646e5205ccb9651acb78a334478673df4d42816c9a5c4fec",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "rainbow_visor",
+      "emotion": "furious",
+      "path": "assets/new_npc/rainbow_visor/furious.webp",
+      "source_sheet": "exec-7ba52ef5-4181-48de-89cf-708e9f480d8a.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        303,
+        865,
+        606,
+        1730
+      ],
+      "dimensions": [
+        303,
+        865
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "bc84cf7f070b25005aba70c545b6b4cdc65223a130f7fc99589f70f3f05e322b",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "rainbow_visor",
+      "emotion": "confused",
+      "path": "assets/new_npc/rainbow_visor/confused.webp",
+      "source_sheet": "exec-7ba52ef5-4181-48de-89cf-708e9f480d8a.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        606,
+        865,
+        909,
+        1730
+      ],
+      "dimensions": [
+        303,
+        865
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "9200ea1129985e04c588bfc4f7d7861797fedb6e876160bafddfe767331d7edc",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "strict_neighbor",
+      "emotion": "laughing",
+      "path": "assets/new_npc/strict_neighbor/laughing.webp",
+      "source_sheet": "exec-5e585b38-ded0-4351-b459-2fd44fb22dee.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        295,
+        890
+      ],
+      "dimensions": [
+        295,
+        890
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "c529a61d4a08b1a90c53a93a3b0cb65282023d36fbdb014c59f88476f1a338c2",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "strict_neighbor",
+      "emotion": "smug",
+      "path": "assets/new_npc/strict_neighbor/smug.webp",
+      "source_sheet": "exec-5e585b38-ded0-4351-b459-2fd44fb22dee.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        295,
+        0,
+        589,
+        890
+      ],
+      "dimensions": [
+        294,
+        890
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "0620d7b1d82d82575c146f93ce7a0cbd6ce5f325e2434a0934f8ae1369c6dd13",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "strict_neighbor",
+      "emotion": "confident",
+      "path": "assets/new_npc/strict_neighbor/confident.webp",
+      "source_sheet": "exec-5e585b38-ded0-4351-b459-2fd44fb22dee.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        589,
+        0,
+        884,
+        890
+      ],
+      "dimensions": [
+        295,
+        890
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "6bd3e0b864a7bfd09be4b855a56b057ffa3bf7bf85231ed371dd0d5133d1a2ef",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "strict_neighbor",
+      "emotion": "defeated",
+      "path": "assets/new_npc/strict_neighbor/defeated.webp",
+      "source_sheet": "exec-5e585b38-ded0-4351-b459-2fd44fb22dee.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        890,
+        295,
+        1779
+      ],
+      "dimensions": [
+        295,
+        889
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "4c20b338e44bf67dc9b9b5cba6bfb7fc3280bd2ed445cac483c3efa37e187fdd",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "strict_neighbor",
+      "emotion": "furious",
+      "path": "assets/new_npc/strict_neighbor/furious.webp",
+      "source_sheet": "exec-5e585b38-ded0-4351-b459-2fd44fb22dee.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        295,
+        890,
+        589,
+        1779
+      ],
+      "dimensions": [
+        294,
+        889
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "f5da38ca1ef0f970e5ec2082e371c689bd7fd3376c52bee42eb8b4e181741822",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "strict_neighbor",
+      "emotion": "confused",
+      "path": "assets/new_npc/strict_neighbor/confused.webp",
+      "source_sheet": "exec-5e585b38-ded0-4351-b459-2fd44fb22dee.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        589,
+        890,
+        884,
+        1779
+      ],
+      "dimensions": [
+        295,
+        889
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "743984c83c54591b8dd1146c33736a6c7ff15fe75a3867d0a6a32f16f9140c12",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "earbud_cap",
+      "emotion": "laughing",
+      "path": "assets/new_npc/earbud_cap/laughing.webp",
+      "source_sheet": "exec-fa4395f8-95f9-4a18-b14c-b618acfe4859.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        341,
+        768
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "b8bf46f319c66890c113eddea6732a058806c0b62af1d104c924c9d79e957dc9",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "earbud_cap",
+      "emotion": "smug",
+      "path": "assets/new_npc/earbud_cap/smug.webp",
+      "source_sheet": "exec-fa4395f8-95f9-4a18-b14c-b618acfe4859.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        341,
+        0,
+        683,
+        768
+      ],
+      "dimensions": [
+        342,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "df0c64178d0d0991f8593adcbb31f7635dab9a1a0241808c5e625e5523d26581",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "earbud_cap",
+      "emotion": "confident",
+      "path": "assets/new_npc/earbud_cap/confident.webp",
+      "source_sheet": "exec-fa4395f8-95f9-4a18-b14c-b618acfe4859.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        683,
+        0,
+        1024,
+        768
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "3bde92657b8bbdf6e0cf740f39aa7b0eaa51de5918a6c131fb3bc3506d2adbda",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "earbud_cap",
+      "emotion": "defeated",
+      "path": "assets/new_npc/earbud_cap/defeated.webp",
+      "source_sheet": "exec-fa4395f8-95f9-4a18-b14c-b618acfe4859.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        768,
+        341,
+        1536
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "35fc4855031c3c4fa9b6aa3f8195953e6770ff8169bc91c4de894f2b15c8d67d",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "earbud_cap",
+      "emotion": "furious",
+      "path": "assets/new_npc/earbud_cap/furious.webp",
+      "source_sheet": "exec-fa4395f8-95f9-4a18-b14c-b618acfe4859.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        341,
+        768,
+        683,
+        1536
+      ],
+      "dimensions": [
+        342,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "b54a479735d5ac3fb0dda3c1c15146f4b49f53cdd4c9dba84b1e50deb774b862",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "earbud_cap",
+      "emotion": "confused",
+      "path": "assets/new_npc/earbud_cap/confused.webp",
+      "source_sheet": "exec-fa4395f8-95f9-4a18-b14c-b618acfe4859.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        683,
+        768,
+        1024,
+        1536
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "d17816d90ba5b86327825d0055408a42cd80290431dcfce81b1a48cc82123814",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "prism_monitor",
+      "emotion": "laughing",
+      "path": "assets/new_npc/prism_monitor/laughing.webp",
+      "source_sheet": "exec-b5f73a78-1ff5-460d-9910-56e8692f8233.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        379,
+        692
+      ],
+      "dimensions": [
+        379,
+        692
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "008383e00882e4dddddc036efad19ab3df8641d41e23ab6aa7632e45e55976ce",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "prism_monitor",
+      "emotion": "smug",
+      "path": "assets/new_npc/prism_monitor/smug.webp",
+      "source_sheet": "exec-b5f73a78-1ff5-460d-9910-56e8692f8233.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        379,
+        0,
+        758,
+        692
+      ],
+      "dimensions": [
+        379,
+        692
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "0e24e95920ce79c14ae379aaeb00cd47f2484f2a68150597123e8d5e472f2cd3",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "prism_monitor",
+      "emotion": "confident",
+      "path": "assets/new_npc/prism_monitor/confident.webp",
+      "source_sheet": "exec-b5f73a78-1ff5-460d-9910-56e8692f8233.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        758,
+        0,
+        1137,
+        692
+      ],
+      "dimensions": [
+        379,
+        692
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "3a6fe6886401fe34ae12c9e68149d35c901e66ff9773c5b3730b85fdfe195289",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "prism_monitor",
+      "emotion": "defeated",
+      "path": "assets/new_npc/prism_monitor/defeated.webp",
+      "source_sheet": "exec-b5f73a78-1ff5-460d-9910-56e8692f8233.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        692,
+        379,
+        1383
+      ],
+      "dimensions": [
+        379,
+        691
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "84c728d0e6378efd4ea439c68dbb1d6a81aad48f615127a45528307c7b535571",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "prism_monitor",
+      "emotion": "furious",
+      "path": "assets/new_npc/prism_monitor/furious.webp",
+      "source_sheet": "exec-b5f73a78-1ff5-460d-9910-56e8692f8233.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        379,
+        692,
+        758,
+        1383
+      ],
+      "dimensions": [
+        379,
+        691
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "846e2a7828c1bccca3c560cae8ffeced3dcb14d365d0d12a20b807366c84638b",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "prism_monitor",
+      "emotion": "confused",
+      "path": "assets/new_npc/prism_monitor/confused.webp",
+      "source_sheet": "exec-b5f73a78-1ff5-460d-9910-56e8692f8233.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        758,
+        692,
+        1137,
+        1383
+      ],
+      "dimensions": [
+        379,
+        691
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "f1fffe05c3b4f621975f57c72e1f3fcb1a81d668bcb267c2520c5e55f37ec8bd",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_shades",
+      "emotion": "laughing",
+      "path": "assets/new_npc/pink_shades/laughing.webp",
+      "source_sheet": "exec-54b1de06-5cee-44cd-bdbf-7bd170810605.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        362,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "f5650a1e94ead843a4ce9fa2e5be64f637df1a16fcfa47fb85a02e173f4ac264",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_shades",
+      "emotion": "smug",
+      "path": "assets/new_npc/pink_shades/smug.webp",
+      "source_sheet": "exec-54b1de06-5cee-44cd-bdbf-7bd170810605.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        362,
+        0,
+        725,
+        724
+      ],
+      "dimensions": [
+        363,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "fd5f8d57e59bf66a15eb733d4c73b68dc44522105405f8818d74cc348e50f003",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_shades",
+      "emotion": "confident",
+      "path": "assets/new_npc/pink_shades/confident.webp",
+      "source_sheet": "exec-54b1de06-5cee-44cd-bdbf-7bd170810605.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        725,
+        0,
+        1087,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "818c65364a35f7f02bfaab4b9f4c7153a3e22f75189d88a226f758cf2682640f",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_shades",
+      "emotion": "defeated",
+      "path": "assets/new_npc/pink_shades/defeated.webp",
+      "source_sheet": "exec-54b1de06-5cee-44cd-bdbf-7bd170810605.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        724,
+        362,
+        1447
+      ],
+      "dimensions": [
+        362,
+        723
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "8a93609b10a897f20749e12ce18878aaddd99492b427607c831ad8e814a40361",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_shades",
+      "emotion": "furious",
+      "path": "assets/new_npc/pink_shades/furious.webp",
+      "source_sheet": "exec-54b1de06-5cee-44cd-bdbf-7bd170810605.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        362,
+        724,
+        725,
+        1447
+      ],
+      "dimensions": [
+        363,
+        723
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "98ba3ab601e69e5b4162af306d77b1156ea3478336e5fa5c75a96f036b225cdc",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_shades",
+      "emotion": "confused",
+      "path": "assets/new_npc/pink_shades/confused.webp",
+      "source_sheet": "exec-54b1de06-5cee-44cd-bdbf-7bd170810605.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        725,
+        724,
+        1087,
+        1447
+      ],
+      "dimensions": [
+        362,
+        723
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "694740317ce48d21bec59dceac2090f8fd057b1c567bbd77e836c578b14ae6bd",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "smiley_sweater",
+      "emotion": "laughing",
+      "path": "assets/new_npc/smiley_sweater/laughing.webp",
+      "source_sheet": "exec-96336729-39ec-4e4b-8444-f036e7877a8e.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        362,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "29b090b9286e6af96bc703323bd367bf1107fc5a569409c9f00d4156942bffb5",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "smiley_sweater",
+      "emotion": "smug",
+      "path": "assets/new_npc/smiley_sweater/smug.webp",
+      "source_sheet": "exec-96336729-39ec-4e4b-8444-f036e7877a8e.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        362,
+        0,
+        724,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "44b84e0002c5bd53e069d0aa9fc5cdf3fa00c6c35e39d934e339225fe61a2d68",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "smiley_sweater",
+      "emotion": "confident",
+      "path": "assets/new_npc/smiley_sweater/confident.webp",
+      "source_sheet": "exec-96336729-39ec-4e4b-8444-f036e7877a8e.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        724,
+        0,
+        1086,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "af014594d41e9140fae3a8dc4527b1fa55fdaa8f2a329b69397144ce5ef53ffe",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "smiley_sweater",
+      "emotion": "defeated",
+      "path": "assets/new_npc/smiley_sweater/defeated.webp",
+      "source_sheet": "exec-96336729-39ec-4e4b-8444-f036e7877a8e.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        724,
+        362,
+        1448
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "535fe730429d1e21ddcd445b97ac690a75f410449d10c6e04ce08de9ff2b2c29",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "smiley_sweater",
+      "emotion": "furious",
+      "path": "assets/new_npc/smiley_sweater/furious.webp",
+      "source_sheet": "exec-96336729-39ec-4e4b-8444-f036e7877a8e.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        362,
+        724,
+        724,
+        1448
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "4b5dd487c20f207f1becee1d69dd58ff91d0f0313dd100691773bf889eea40b4",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "smiley_sweater",
+      "emotion": "confused",
+      "path": "assets/new_npc/smiley_sweater/confused.webp",
+      "source_sheet": "exec-96336729-39ec-4e4b-8444-f036e7877a8e.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        724,
+        724,
+        1086,
+        1448
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "651a8f7b9ece79e7a3c9a6a09e9267f92880415d13f9b398ed2c7a384185441c",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_red_coat",
+      "emotion": "laughing",
+      "path": "assets/new_npc/seated_red_coat/laughing.webp",
+      "source_sheet": "exec-4768a7a7-05e1-4a30-b1cd-a1652fb5b499.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        341,
+        768
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "74412ebaab1511c621f5e56f3526b10efb881ce18a2b3ca0b01009331180721c",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_red_coat",
+      "emotion": "smug",
+      "path": "assets/new_npc/seated_red_coat/smug.webp",
+      "source_sheet": "exec-4768a7a7-05e1-4a30-b1cd-a1652fb5b499.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        341,
+        0,
+        683,
+        768
+      ],
+      "dimensions": [
+        342,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "de07554f8fa00b2fbdf75e8be710797e8a2cde5d731e02c1fbd1e0d2f484e927",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_red_coat",
+      "emotion": "confident",
+      "path": "assets/new_npc/seated_red_coat/confident.webp",
+      "source_sheet": "exec-4768a7a7-05e1-4a30-b1cd-a1652fb5b499.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        683,
+        0,
+        1024,
+        768
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "22db6c454f465a35da109e92d59224a9cf82acc475dd18a8dae9702ef590e0cb",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_red_coat",
+      "emotion": "defeated",
+      "path": "assets/new_npc/seated_red_coat/defeated.webp",
+      "source_sheet": "exec-4768a7a7-05e1-4a30-b1cd-a1652fb5b499.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        768,
+        341,
+        1536
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "19e4caeb640105a0ab37a053ff34bfeab32b6c63fd2c9263c50658a81cec8fac",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_red_coat",
+      "emotion": "furious",
+      "path": "assets/new_npc/seated_red_coat/furious.webp",
+      "source_sheet": "exec-4768a7a7-05e1-4a30-b1cd-a1652fb5b499.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        341,
+        768,
+        683,
+        1536
+      ],
+      "dimensions": [
+        342,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "55efcff05e911271b955ceefd782316f86a6028eb5f64a23aa649b32f12d6dce",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_red_coat",
+      "emotion": "confused",
+      "path": "assets/new_npc/seated_red_coat/confused.webp",
+      "source_sheet": "exec-4768a7a7-05e1-4a30-b1cd-a1652fb5b499.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        683,
+        768,
+        1024,
+        1536
+      ],
+      "dimensions": [
+        341,
+        768
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "a2e93091718e39775eb08f6a62be48a8bf9da4129cd879e508328534653ae298",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "orange_glasses",
+      "emotion": "laughing",
+      "path": "assets/new_npc/orange_glasses/laughing.webp",
+      "source_sheet": "exec-b2b4d7ef-dc97-4735-9e79-5991bd99cc89.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        379,
+        692
+      ],
+      "dimensions": [
+        379,
+        692
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "1b67a7d0d54c88b63950a52129cb0966aa70842c5a254ceb1758cb734ad53d23",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "orange_glasses",
+      "emotion": "smug",
+      "path": "assets/new_npc/orange_glasses/smug.webp",
+      "source_sheet": "exec-b2b4d7ef-dc97-4735-9e79-5991bd99cc89.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        379,
+        0,
+        757,
+        692
+      ],
+      "dimensions": [
+        378,
+        692
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "baa556d3653f06eda93d48c774ee492c599210f9b9c0940d000046150e6bdf0f",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "orange_glasses",
+      "emotion": "confident",
+      "path": "assets/new_npc/orange_glasses/confident.webp",
+      "source_sheet": "exec-b2b4d7ef-dc97-4735-9e79-5991bd99cc89.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        757,
+        0,
+        1136,
+        692
+      ],
+      "dimensions": [
+        379,
+        692
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "738df769c91d72888e8d558ed112f7edf87ffa394db7e82cf4d65bbd726c7fe3",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "orange_glasses",
+      "emotion": "defeated",
+      "path": "assets/new_npc/orange_glasses/defeated.webp",
+      "source_sheet": "exec-b2b4d7ef-dc97-4735-9e79-5991bd99cc89.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        692,
+        379,
+        1385
+      ],
+      "dimensions": [
+        379,
+        693
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "cb749aa9b3f87a210689fd06bb36f4cd9fbfd892bb7bad6bb7a933deb4bd4574",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "orange_glasses",
+      "emotion": "furious",
+      "path": "assets/new_npc/orange_glasses/furious.webp",
+      "source_sheet": "exec-b2b4d7ef-dc97-4735-9e79-5991bd99cc89.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        379,
+        692,
+        757,
+        1385
+      ],
+      "dimensions": [
+        378,
+        693
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "7fbfed80ca07c4128d149f08cb879902ecc9857e0b737ee46f03c12c484604eb",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "orange_glasses",
+      "emotion": "confused",
+      "path": "assets/new_npc/orange_glasses/confused.webp",
+      "source_sheet": "exec-b2b4d7ef-dc97-4735-9e79-5991bd99cc89.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        757,
+        692,
+        1136,
+        1385
+      ],
+      "dimensions": [
+        379,
+        693
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "1615ebeeb2aeef7caf773f40376926910af66581a4e3170df8e996462b177dea",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "heart_beanie",
+      "emotion": "laughing",
+      "path": "assets/new_npc/heart_beanie/laughing.webp",
+      "source_sheet": "exec-3e64a4ab-8e8e-4431-9848-3639aa587ba6.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        359,
+        731
+      ],
+      "dimensions": [
+        359,
+        731
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "6916d7105fd1d8c65699a60b7c27fa8dfdef00eaa3007d5439944d2e3ac9bb4e",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "heart_beanie",
+      "emotion": "smug",
+      "path": "assets/new_npc/heart_beanie/smug.webp",
+      "source_sheet": "exec-3e64a4ab-8e8e-4431-9848-3639aa587ba6.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        359,
+        0,
+        717,
+        731
+      ],
+      "dimensions": [
+        358,
+        731
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "cfd81002216a65f85db7b5f3b856c636422342780ac0990114c07c16c9ea33e4",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "heart_beanie",
+      "emotion": "confident",
+      "path": "assets/new_npc/heart_beanie/confident.webp",
+      "source_sheet": "exec-3e64a4ab-8e8e-4431-9848-3639aa587ba6.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        717,
+        0,
+        1076,
+        731
+      ],
+      "dimensions": [
+        359,
+        731
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "bf5b0dcf379bfb3e25d0ee975d36ee8b3a6c6a32222f5dbcad39d04df8d8a90e",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "heart_beanie",
+      "emotion": "defeated",
+      "path": "assets/new_npc/heart_beanie/defeated.webp",
+      "source_sheet": "exec-3e64a4ab-8e8e-4431-9848-3639aa587ba6.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        731,
+        359,
+        1462
+      ],
+      "dimensions": [
+        359,
+        731
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "f5e9d63e3a9f10b13b136cadffece3b2bbc18e2f0a268a598e7765801f8b9474",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "heart_beanie",
+      "emotion": "furious",
+      "path": "assets/new_npc/heart_beanie/furious.webp",
+      "source_sheet": "exec-3e64a4ab-8e8e-4431-9848-3639aa587ba6.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        359,
+        731,
+        717,
+        1462
+      ],
+      "dimensions": [
+        358,
+        731
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "93cea30a23eed9d376fa8ab810a1351b78a0ce78e2427bc46ed64351066c6c38",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "heart_beanie",
+      "emotion": "confused",
+      "path": "assets/new_npc/heart_beanie/confused.webp",
+      "source_sheet": "exec-3e64a4ab-8e8e-4431-9848-3639aa587ba6.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        717,
+        731,
+        1076,
+        1462
+      ],
+      "dimensions": [
+        359,
+        731
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "e214059a4adb8efc3166a52bf31551c5a153f99c748e7387b5b6948a3b8d522a",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "green_stylist",
+      "emotion": "laughing",
+      "path": "assets/new_npc/green_stylist/laughing.webp",
+      "source_sheet": "exec-468df79a-1070-4497-823e-5649579277f6.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        354,
+        741
+      ],
+      "dimensions": [
+        354,
+        741
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "56c9725ef167cffd81c6cdf94d0786f3e61588ce7a53477e2fcb9d846b50a760",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "green_stylist",
+      "emotion": "smug",
+      "path": "assets/new_npc/green_stylist/smug.webp",
+      "source_sheet": "exec-468df79a-1070-4497-823e-5649579277f6.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        354,
+        0,
+        707,
+        741
+      ],
+      "dimensions": [
+        353,
+        741
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "b61d163b57ad4c4ee059d97c06d2da03b0dc1726ab6dbef50d0c5677fb58ce9b",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "green_stylist",
+      "emotion": "confident",
+      "path": "assets/new_npc/green_stylist/confident.webp",
+      "source_sheet": "exec-468df79a-1070-4497-823e-5649579277f6.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        707,
+        0,
+        1061,
+        741
+      ],
+      "dimensions": [
+        354,
+        741
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "8e8829ea941cf89f087c400d8745c53c79614537ead616c824529e2e01e66ee3",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "green_stylist",
+      "emotion": "defeated",
+      "path": "assets/new_npc/green_stylist/defeated.webp",
+      "source_sheet": "exec-468df79a-1070-4497-823e-5649579277f6.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        741,
+        354,
+        1482
+      ],
+      "dimensions": [
+        354,
+        741
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "c0db4fa22abb0ad3a1cdda34b7b182516c0d6f31b38039d5ab6e214752ae4179",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "green_stylist",
+      "emotion": "furious",
+      "path": "assets/new_npc/green_stylist/furious.webp",
+      "source_sheet": "exec-468df79a-1070-4497-823e-5649579277f6.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        354,
+        741,
+        707,
+        1482
+      ],
+      "dimensions": [
+        353,
+        741
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "bddd87beca184eee6cb7fad820081fcb1b530d5fb7cafb51fc810c99efc88e5f",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "green_stylist",
+      "emotion": "confused",
+      "path": "assets/new_npc/green_stylist/confused.webp",
+      "source_sheet": "exec-468df79a-1070-4497-823e-5649579277f6.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        707,
+        741,
+        1061,
+        1482
+      ],
+      "dimensions": [
+        354,
+        741
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "61453e179c5549b5e7e75305c8343d360221bb83ad4c1e6ea430ca6db1bb237e",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "analyst",
+      "emotion": "happy",
+      "path": "assets/character_emotions/classic/analyst/happy.webp",
+      "source_sheet": "exec-fb712ad7-cbd5-4161-b8d6-7931e27bcf2b.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "73f66aa99d92dee78b0969198628760789928a3f32c0e6c033d565d2d466785d",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "analyst",
+      "emotion": "smug",
+      "path": "assets/character_emotions/classic/analyst/smug.webp",
+      "source_sheet": "exec-fb712ad7-cbd5-4161-b8d6-7931e27bcf2b.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "4108d25bb7190e4abb8feac4ec3e187b0428d3a687529902d85cb47dbbacf3dd",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "analyst",
+      "emotion": "confident",
+      "path": "assets/character_emotions/classic/analyst/confident.webp",
+      "source_sheet": "exec-fb712ad7-cbd5-4161-b8d6-7931e27bcf2b.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "fa8f317ed1cbc07927e74fda7a8e87dae793eadd47f248b00b035d1010f4a88d",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "analyst",
+      "emotion": "defeated",
+      "path": "assets/character_emotions/classic/analyst/defeated.webp",
+      "source_sheet": "exec-fb712ad7-cbd5-4161-b8d6-7931e27bcf2b.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "45efda65183d15969116cb263c889969405a4e172cbcbf413677a99c8e3fd8e4",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "analyst",
+      "emotion": "furious",
+      "path": "assets/character_emotions/classic/analyst/furious.webp",
+      "source_sheet": "exec-fb712ad7-cbd5-4161-b8d6-7931e27bcf2b.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "e4c4128d147a14c0e0a21884b6915b6a34cc7806fd8264fad42923fc97cc0e8b",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "analyst",
+      "emotion": "confused",
+      "path": "assets/character_emotions/classic/analyst/confused.webp",
+      "source_sheet": "exec-fb712ad7-cbd5-4161-b8d6-7931e27bcf2b.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "87452afd4e7ed2fd6a0dcdb863cd7200112df8ee7c3dd8734f228710a01b9c90",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cat_hat",
+      "emotion": "laughing",
+      "path": "assets/new_npc/cat_hat/laughing.webp",
+      "source_sheet": "exec-31e62fdf-331c-44d5-bbf2-825b1fb1eed9.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        362,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "5b763e8efd4f9f0a73472461646e8e41c5d0c954f571e7c3b06d8dfd5d8ad611",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cat_hat",
+      "emotion": "smug",
+      "path": "assets/new_npc/cat_hat/smug.webp",
+      "source_sheet": "exec-31e62fdf-331c-44d5-bbf2-825b1fb1eed9.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        362,
+        0,
+        725,
+        724
+      ],
+      "dimensions": [
+        363,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "fc27bd0368ce47ef526adb0bf1f35809cb1bb536728810f0a54ca8b529a96ad8",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cat_hat",
+      "emotion": "confident",
+      "path": "assets/new_npc/cat_hat/confident.webp",
+      "source_sheet": "exec-31e62fdf-331c-44d5-bbf2-825b1fb1eed9.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        725,
+        0,
+        1087,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "11a74e50b3a961434910e954c8a912483c4e7356b18be6ea76c44816dd9bb2a7",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cat_hat",
+      "emotion": "defeated",
+      "path": "assets/new_npc/cat_hat/defeated.webp",
+      "source_sheet": "exec-31e62fdf-331c-44d5-bbf2-825b1fb1eed9.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        724,
+        362,
+        1447
+      ],
+      "dimensions": [
+        362,
+        723
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "99fb2af8af8dfc956b4d5836e1b73ec5ded5e8b6789f32a10e15d238bb61d4f8",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cat_hat",
+      "emotion": "furious",
+      "path": "assets/new_npc/cat_hat/furious.webp",
+      "source_sheet": "exec-31e62fdf-331c-44d5-bbf2-825b1fb1eed9.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        362,
+        724,
+        725,
+        1447
+      ],
+      "dimensions": [
+        363,
+        723
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "2abf8202cd7c6d6b52005e1dc7da6144d78cc63fc48de613e28a744fcb615347",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cat_hat",
+      "emotion": "confused",
+      "path": "assets/new_npc/cat_hat/confused.webp",
+      "source_sheet": "exec-31e62fdf-331c-44d5-bbf2-825b1fb1eed9.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        725,
+        724,
+        1087,
+        1447
+      ],
+      "dimensions": [
+        362,
+        723
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "4abdeb9ca935fb103c5e686418844db93cddd8b3ff696fbbb4216b51532501aa",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_head",
+      "emotion": "laughing",
+      "path": "assets/new_npc/pink_head/laughing.webp",
+      "source_sheet": "exec-b01da3e2-07a3-4263-a3bb-7122a72beb3f.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "34092b6105928dc92ec80718a7085c6f17d28bbbf4f11bdb0698042c86fbbd42",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_head",
+      "emotion": "smug",
+      "path": "assets/new_npc/pink_head/smug.webp",
+      "source_sheet": "exec-b01da3e2-07a3-4263-a3bb-7122a72beb3f.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "5de953c3fb6e1d766140d230050af702f1e8037df7453ffd4476493096be3e45",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_head",
+      "emotion": "confident",
+      "path": "assets/new_npc/pink_head/confident.webp",
+      "source_sheet": "exec-b01da3e2-07a3-4263-a3bb-7122a72beb3f.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "b1a111cc2609232123cc6b3b21af4e72a56a485d0550bfe43f614a01ba0c6e1d",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_head",
+      "emotion": "defeated",
+      "path": "assets/new_npc/pink_head/defeated.webp",
+      "source_sheet": "exec-b01da3e2-07a3-4263-a3bb-7122a72beb3f.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "e2e2d764acf15b8914f0bd6535827651b00691fce42ee66693ca844d3e1ad9c8",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_head",
+      "emotion": "furious",
+      "path": "assets/new_npc/pink_head/furious.webp",
+      "source_sheet": "exec-b01da3e2-07a3-4263-a3bb-7122a72beb3f.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "ebd3d9ca03da9c8e88305ad0c433f712002e38e880621d5c005dbb20fad497ea",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "pink_head",
+      "emotion": "confused",
+      "path": "assets/new_npc/pink_head/confused.webp",
+      "source_sheet": "exec-b01da3e2-07a3-4263-a3bb-7122a72beb3f.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "c50bf12ecac5172cbd2d54c2ac6b1f2204658ff9fcd46a9ef815d6fe2522b1a0",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cloud_cap",
+      "emotion": "laughing",
+      "path": "assets/new_npc/cloud_cap/laughing.webp",
+      "source_sheet": "exec-42daf0ee-eac1-489a-82f7-69f94052da69.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        362,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "59613540796196c63bc067471b7a39a672a0ad9e58c8081b3ddd0a8ee589995a",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cloud_cap",
+      "emotion": "smug",
+      "path": "assets/new_npc/cloud_cap/smug.webp",
+      "source_sheet": "exec-42daf0ee-eac1-489a-82f7-69f94052da69.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        362,
+        0,
+        724,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "c70b22e49bcfa1284b208e7784dd715f70fabb9b27c2c833a695f83172a61028",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cloud_cap",
+      "emotion": "confident",
+      "path": "assets/new_npc/cloud_cap/confident.webp",
+      "source_sheet": "exec-42daf0ee-eac1-489a-82f7-69f94052da69.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        724,
+        0,
+        1086,
+        724
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "ac0891131143df02fbba47eb040320fbc89043533f2f5629e2b636f4366546b6",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cloud_cap",
+      "emotion": "defeated",
+      "path": "assets/new_npc/cloud_cap/defeated.webp",
+      "source_sheet": "exec-42daf0ee-eac1-489a-82f7-69f94052da69.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        724,
+        362,
+        1448
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "783cbd5c80f58e0b79228c9fdd29751a4bea9424cc5f456888b665dbebffeb2e",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cloud_cap",
+      "emotion": "furious",
+      "path": "assets/new_npc/cloud_cap/furious.webp",
+      "source_sheet": "exec-42daf0ee-eac1-489a-82f7-69f94052da69.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        362,
+        724,
+        724,
+        1448
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "794640a299c1f696ed7fb04710b3c472e5b0341bb4af8d2fc4a475f8be495a42",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "cloud_cap",
+      "emotion": "confused",
+      "path": "assets/new_npc/cloud_cap/confused.webp",
+      "source_sheet": "exec-42daf0ee-eac1-489a-82f7-69f94052da69.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        724,
+        724,
+        1086,
+        1448
+      ],
+      "dimensions": [
+        362,
+        724
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "a7f98d3614f29ca7fabbccc1a75c400f508a582e688aa9bbed979c6a5da70031",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_fuzzy",
+      "emotion": "laughing",
+      "path": "assets/new_npc/seated_fuzzy/laughing.webp",
+      "source_sheet": "exec-7d045aa3-f6c2-41fc-9344-3f4924d3fb1e.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        296,
+        887
+      ],
+      "dimensions": [
+        296,
+        887
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "a5cd2d1fc6aeed06b242f6c6501afbb8df01276ea67cde2499fc7322d390932b",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_fuzzy",
+      "emotion": "smug",
+      "path": "assets/new_npc/seated_fuzzy/smug.webp",
+      "source_sheet": "exec-7d045aa3-f6c2-41fc-9344-3f4924d3fb1e.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        296,
+        0,
+        591,
+        887
+      ],
+      "dimensions": [
+        295,
+        887
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "0769dac90a2ea6d59bcf43fb890318155a56fe84dd80105e8d9fe5424f4372d0",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_fuzzy",
+      "emotion": "confident",
+      "path": "assets/new_npc/seated_fuzzy/confident.webp",
+      "source_sheet": "exec-7d045aa3-f6c2-41fc-9344-3f4924d3fb1e.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        591,
+        0,
+        887,
+        887
+      ],
+      "dimensions": [
+        296,
+        887
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "5686a5795e2ed42c7316d8a55433c1b3e5af277adc8e269076853443505c5ed8",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_fuzzy",
+      "emotion": "defeated",
+      "path": "assets/new_npc/seated_fuzzy/defeated.webp",
+      "source_sheet": "exec-7d045aa3-f6c2-41fc-9344-3f4924d3fb1e.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        887,
+        296,
+        1774
+      ],
+      "dimensions": [
+        296,
+        887
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "264f919c26b5a6e419457692d79d1153668a6da77ca49fde52ffd95e1de166bf",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_fuzzy",
+      "emotion": "furious",
+      "path": "assets/new_npc/seated_fuzzy/furious.webp",
+      "source_sheet": "exec-7d045aa3-f6c2-41fc-9344-3f4924d3fb1e.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        296,
+        887,
+        591,
+        1774
+      ],
+      "dimensions": [
+        295,
+        887
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "402bb991196649fe8dd2202cae9902ea92d685b5a087ef624abb1e81e72bef93",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "seated_fuzzy",
+      "emotion": "confused",
+      "path": "assets/new_npc/seated_fuzzy/confused.webp",
+      "source_sheet": "exec-7d045aa3-f6c2-41fc-9344-3f4924d3fb1e.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        591,
+        887,
+        887,
+        1774
+      ],
+      "dimensions": [
+        296,
+        887
+      ],
+      "render_mode": "opaque_scene_frame",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "1b12887908e5f0d2f0fc8d746e1c8ff3c17319761970e5ecc6b5b514ea41965c",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "opportunist",
+      "emotion": "neutral",
+      "path": "assets/character_emotions/classic/opportunist/neutral.webp",
+      "source_sheet": "exec-a627e8ec-c4e5-48d8-8e40-63d28495f5fc.png",
+      "grid_position": [
+        0,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "824aa9ecfb85e8518622f767d7d2d8d91f3328f73443b67da5921e097bc2f6cf",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "opportunist",
+      "emotion": "laughing",
+      "path": "assets/character_emotions/classic/opportunist/laughing.webp",
+      "source_sheet": "exec-a627e8ec-c4e5-48d8-8e40-63d28495f5fc.png",
+      "grid_position": [
+        0,
+        1
+      ],
+      "crop_xyxy": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "28cad42001531cd25515f07d56eaf5470a8b74bca0142c93fa0c7b888e2e8942",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "opportunist",
+      "emotion": "suspicious",
+      "path": "assets/character_emotions/classic/opportunist/suspicious.webp",
+      "source_sheet": "exec-a627e8ec-c4e5-48d8-8e40-63d28495f5fc.png",
+      "grid_position": [
+        0,
+        2
+      ],
+      "crop_xyxy": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "4355132726b1e8650414c28d7f15486761a72dff5111cd5ca231e88a02b71272",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "opportunist",
+      "emotion": "sad",
+      "path": "assets/character_emotions/classic/opportunist/sad.webp",
+      "source_sheet": "exec-a627e8ec-c4e5-48d8-8e40-63d28495f5fc.png",
+      "grid_position": [
+        1,
+        0
+      ],
+      "crop_xyxy": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "4f1f85fde6fc7864496a9fbd3081a4b9118767752372bdca5dc25ad2916eb8c5",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "opportunist",
+      "emotion": "angry",
+      "path": "assets/character_emotions/classic/opportunist/angry.webp",
+      "source_sheet": "exec-a627e8ec-c4e5-48d8-8e40-63d28495f5fc.png",
+      "grid_position": [
+        1,
+        1
+      ],
+      "crop_xyxy": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "61581ed3edfd0358ad8be5d22d5f749a43bdf3693e3705a947e63f63c15b17cf",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    },
+    {
+      "actor_id": "opportunist",
+      "emotion": "shocked",
+      "path": "assets/character_emotions/classic/opportunist/shocked.webp",
+      "source_sheet": "exec-a627e8ec-c4e5-48d8-8e40-63d28495f5fc.png",
+      "grid_position": [
+        1,
+        2
+      ],
+      "crop_xyxy": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "render_mode": "transparent_sprite",
+      "file_encoding": "webp_lossless_crop_no_resize",
+      "sha256": "edfe05ec5d009d15609d193b79b66d2bae45f8b99382bfd2ff596de6fe35d165",
+      "status": "generated_draft_grid_label_needs_visual_review"
+    }
+  ],
+  "notes": "Frames are grid crops without resampling. Intended labels derived from order; visual differences and framing remain draft."
+}

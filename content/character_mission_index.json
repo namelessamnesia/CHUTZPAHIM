@@ -1,0 +1,509 @@
+{
+  "analyst": {
+    "name": "The Analyst",
+    "missions": [
+      "M04",
+      "B01",
+      "M08",
+      "M11",
+      "A17",
+      "M19",
+      "M20",
+      "A24",
+      "B04",
+      "B05",
+      "B07",
+      "B08",
+      "B10"
+    ]
+  },
+  "beanie_charmer": {
+    "name": "Beanie Charmer",
+    "missions": [
+      "A07",
+      "A12",
+      "B02",
+      "A27",
+      "B06",
+      "X11",
+      "A39",
+      "B08",
+      "A55",
+      "B10"
+    ]
+  },
+  "blue_demon_trickster": {
+    "name": "Blue Demon Trickster",
+    "missions": [
+      "A22",
+      "A29",
+      "B05",
+      "B06",
+      "X07",
+      "A41",
+      "A51",
+      "B10"
+    ]
+  },
+  "cap_smile_shadow": {
+    "name": "Cap Smile Shadow",
+    "missions": [
+      "A20",
+      "A25",
+      "B05",
+      "X03",
+      "A36",
+      "B07",
+      "A45",
+      "A59"
+    ]
+  },
+  "charmer": {
+    "name": "The Charmer",
+    "missions": [
+      "M12",
+      "M25",
+      "M28",
+      "B06",
+      "B10"
+    ]
+  },
+  "clown": {
+    "name": "The Clown",
+    "missions": [
+      "A02",
+      "A43",
+      "A46",
+      "B08",
+      "E04",
+      "B09",
+      "E08"
+    ]
+  },
+  "crown": {
+    "name": "The Crown",
+    "missions": [
+      "A06",
+      "B02",
+      "E02",
+      "A23",
+      "B04",
+      "A26",
+      "B05",
+      "E07",
+      "A37",
+      "B09",
+      "B10"
+    ]
+  },
+  "flower_skeptic_crimson": {
+    "name": "Crimson Flower Skeptic",
+    "missions": [
+      "A05",
+      "X02",
+      "A40",
+      "B07",
+      "A50",
+      "B09"
+    ]
+  },
+  "friendly": {
+    "name": "The Friendly",
+    "missions": [
+      "M01",
+      "M02",
+      "M05",
+      "B01",
+      "M18",
+      "M32",
+      "B06",
+      "M39",
+      "B07",
+      "B08",
+      "M50",
+      "B09",
+      "B10"
+    ]
+  },
+  "heart": {
+    "name": "The Heart",
+    "missions": [
+      "E01",
+      "A10",
+      "B05",
+      "E06"
+    ]
+  },
+  "impulse": {
+    "name": "The Impulse",
+    "missions": [
+      "M15",
+      "B03",
+      "E03",
+      "E09"
+    ]
+  },
+  "joker": {
+    "name": "The Joker",
+    "missions": [
+      "M03",
+      "B01",
+      "M16",
+      "M35",
+      "B06",
+      "M43",
+      "M44",
+      "M45",
+      "M46",
+      "M47",
+      "M48",
+      "B08",
+      "B10"
+    ]
+  },
+  "mask": {
+    "name": "The Mask",
+    "missions": [
+      "M34",
+      "M36",
+      "B06",
+      "M37",
+      "M56",
+      "B10"
+    ]
+  },
+  "neon_goblin_charmer": {
+    "name": "Neon Goblin Charmer",
+    "missions": [
+      "A09",
+      "A28",
+      "A31",
+      "X06"
+    ]
+  },
+  "opportunist": {
+    "name": "The Opportunist",
+    "missions": [
+      "M06",
+      "M07",
+      "M09",
+      "M10",
+      "B02",
+      "M21",
+      "M23",
+      "B04",
+      "M26",
+      "M27",
+      "M29",
+      "M30",
+      "B05",
+      "M33",
+      "B10"
+    ]
+  },
+  "orange_jacket_friendly": {
+    "name": "Orange Jacket Friendly",
+    "missions": [
+      "A01",
+      "B02",
+      "X12",
+      "A18",
+      "A48",
+      "B08",
+      "A52",
+      "B10"
+    ]
+  },
+  "paradox": {
+    "name": "The Paradox",
+    "missions": [
+      "M24",
+      "A19",
+      "B04",
+      "M40",
+      "A44",
+      "M49",
+      "M51",
+      "M52",
+      "M53",
+      "M54",
+      "B09",
+      "B10"
+    ]
+  },
+  "patchwork_skull_rebel": {
+    "name": "Patchwork Skull Rebel",
+    "missions": [
+      "A03",
+      "B02",
+      "X04",
+      "A30",
+      "A35",
+      "A53",
+      "B09",
+      "B10"
+    ]
+  },
+  "pink_victim_mask": {
+    "name": "Pink Victim Mask",
+    "missions": [
+      "A32",
+      "B06",
+      "X05",
+      "B10"
+    ]
+  },
+  "shadow": {
+    "name": "The Shadow",
+    "missions": [
+      "A04",
+      "A38",
+      "B07",
+      "E05",
+      "A56",
+      "B10",
+      "E10"
+    ]
+  },
+  "skater_joker": {
+    "name": "Skater Joker",
+    "missions": [
+      "M17",
+      "A13",
+      "A16",
+      "B03",
+      "X13",
+      "B08",
+      "A54"
+    ]
+  },
+  "skeptic": {
+    "name": "The Skeptic",
+    "missions": [
+      "M14",
+      "B03",
+      "M22",
+      "B04",
+      "M38",
+      "M42",
+      "B07",
+      "M57",
+      "B10"
+    ]
+  },
+  "spiked_knight_analyst": {
+    "name": "Spiked Knight Analyst",
+    "missions": [
+      "A08",
+      "A14",
+      "B03",
+      "B04",
+      "M41",
+      "X10",
+      "A47",
+      "A57",
+      "B10"
+    ]
+  },
+  "striped_skull_mask": {
+    "name": "Striped Skull Mask",
+    "missions": [
+      "A21",
+      "X08",
+      "A34",
+      "B06",
+      "B07",
+      "A49",
+      "B10"
+    ]
+  },
+  "terminal": {
+    "name": "The Terminal",
+    "missions": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "B01",
+      "E01",
+      "X01",
+      "X02",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "B02",
+      "E02",
+      "X04",
+      "X12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17",
+      "M18",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "B03",
+      "E03",
+      "X13",
+      "M19",
+      "M20",
+      "M21",
+      "M22",
+      "M23",
+      "M24",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A24",
+      "B04",
+      "E09",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M29",
+      "M30",
+      "A25",
+      "A26",
+      "A27",
+      "A28",
+      "A29",
+      "A30",
+      "B05",
+      "E07",
+      "X03",
+      "X08",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "A31",
+      "A32",
+      "A33",
+      "A34",
+      "A35",
+      "A36",
+      "B06",
+      "E06",
+      "X05",
+      "X06",
+      "X07",
+      "X09",
+      "X11",
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "A37",
+      "A38",
+      "A39",
+      "A40",
+      "A41",
+      "A42",
+      "B07",
+      "E05",
+      "X10",
+      "M43",
+      "M44",
+      "M45",
+      "M46",
+      "M47",
+      "M48",
+      "A43",
+      "A44",
+      "A45",
+      "A46",
+      "A47",
+      "A48",
+      "B08",
+      "E04",
+      "M49",
+      "M50",
+      "M51",
+      "M52",
+      "M53",
+      "M54",
+      "A49",
+      "A50",
+      "A51",
+      "A52",
+      "A53",
+      "A54",
+      "B09",
+      "E08",
+      "M55",
+      "M56",
+      "M57",
+      "M58",
+      "M59",
+      "M60",
+      "A55",
+      "A56",
+      "A57",
+      "A58",
+      "A59",
+      "A60",
+      "B10",
+      "E10"
+    ]
+  },
+  "terminal_plush_ivory": {
+    "name": "Ivory Terminal Plush",
+    "missions": [
+      "X01",
+      "A15",
+      "B03",
+      "M60",
+      "B10"
+    ]
+  },
+  "trickster": {
+    "name": "The Trickster",
+    "missions": [
+      "M31",
+      "M55",
+      "M58",
+      "M59"
+    ]
+  },
+  "visor_commander": {
+    "name": "Visor Commander",
+    "missions": [
+      "A11",
+      "A33",
+      "B06",
+      "X09",
+      "A42",
+      "A58",
+      "B10"
+    ]
+  }
+}

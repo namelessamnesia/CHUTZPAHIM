@@ -1,0 +1,3621 @@
+{
+  "pack": "CHUTZPAH_CITY_NPC_EXPANSION",
+  "schema_version": 1,
+  "status": "generated_visual_assets_ready_for_integration",
+  "npc_count": 19,
+  "distinct_emotion_frames": 114,
+  "format": "WebP lossless (decoded pixels match cropped generated PNG exactly)",
+  "reference_files": "original attachments copied unchanged; may be previously lossy",
+  "characters": {
+    "strict_neighbor": {
+      "id": "strict_neighbor",
+      "name": "The Neighbor",
+      "name_ru": "Вера",
+      "stage": "standing_full",
+      "background": "neutral grey studio",
+      "theme": "charcoal",
+      "location": "двор, общий коридор",
+      "role": "Разногласие о совместных правилах",
+      "source_reference": "assets/new_npc/strict_neighbor/reference.webp",
+      "source_reference_original_filename": "image(20261218-081036).webp",
+      "generated_atlas_filename": "exec-65cc820d-6dad-41b7-8e25-87cb5d57eb87.png",
+      "source_resolution": [
+        1086,
+        1448
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#bebabd",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/strict_neighbor/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/strict_neighbor/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/strict_neighbor/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/strict_neighbor/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/strict_neighbor/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/strict_neighbor/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/strict_neighbor/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/strict_neighbor/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/strict_neighbor/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/strict_neighbor/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/strict_neighbor/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/strict_neighbor/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/strict_neighbor/neutral.webp",
+          "width": 358,
+          "height": 720,
+          "bytes": 227170,
+          "sha256": "6b8c294303ff3d8f8026aa0ec30f74ab69eaee49fe5f2e737e8f788a916a8fa4",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            360,
+            722
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/strict_neighbor/happy.webp",
+          "width": 358,
+          "height": 720,
+          "bytes": 223204,
+          "sha256": "16121bb8684f09be5ba132eb16507badcc1548db89060509a5fad97360da3494",
+          "source_bbox_xyxy": [
+            364,
+            2,
+            722,
+            722
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/strict_neighbor/suspicious.webp",
+          "width": 358,
+          "height": 720,
+          "bytes": 226072,
+          "sha256": "21c91d554e6961f274731ced76467c507bb6dd24f5e3f5bfe4f19fceab8496bb",
+          "source_bbox_xyxy": [
+            726,
+            2,
+            1084,
+            722
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/strict_neighbor/shocked.webp",
+          "width": 358,
+          "height": 720,
+          "bytes": 223904,
+          "sha256": "f4a165d684bfe25cacec6f59d7be85239857baf6ba032c231f87d9f42da8928a",
+          "source_bbox_xyxy": [
+            2,
+            726,
+            360,
+            1446
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/strict_neighbor/sad.webp",
+          "width": 358,
+          "height": 720,
+          "bytes": 223838,
+          "sha256": "7978068ffb9d706aff5330362944428d235175516e19aa9b939c0fd740bd2683",
+          "source_bbox_xyxy": [
+            364,
+            726,
+            722,
+            1446
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/strict_neighbor/angry.webp",
+          "width": 358,
+          "height": 720,
+          "bytes": 226642,
+          "sha256": "c41d602dfafbf3c39d92ac7e7be0bd0bf7d1510305e6a0ea85293106a2a62bd2",
+          "source_bbox_xyxy": [
+            726,
+            726,
+            1084,
+            1446
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "standing_full",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "redhead_reader": {
+      "id": "redhead_reader",
+      "name": "The Librarian",
+      "name_ru": "Мира",
+      "stage": "portrait_bust",
+      "background": "warm pale grey",
+      "theme": "soft",
+      "location": "библиотека",
+      "role": "Проверка памяти и источников",
+      "source_reference": "assets/new_npc/redhead_reader/reference.webp",
+      "source_reference_original_filename": "image(20261218-081106).webp",
+      "generated_atlas_filename": "exec-4719e85c-a520-42d0-8b63-8fb1791c8647.png",
+      "source_resolution": [
+        1254,
+        1254
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#cbc4be",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/redhead_reader/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/redhead_reader/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/redhead_reader/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/redhead_reader/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/redhead_reader/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/redhead_reader/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/redhead_reader/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/redhead_reader/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/redhead_reader/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/redhead_reader/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/redhead_reader/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/redhead_reader/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/redhead_reader/neutral.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 277512,
+          "sha256": "f49ca14254ef86b94bc48d5bde240dac24fc398d4b09784729b70c91886ea3ab",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            416,
+            625
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/redhead_reader/happy.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 277582,
+          "sha256": "cce642684498f44bed1bbfdb20ca87eee0ade9ccd2dc1574e8a6d166a1eb5eb4",
+          "source_bbox_xyxy": [
+            420,
+            2,
+            834,
+            625
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/redhead_reader/suspicious.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 277634,
+          "sha256": "3b88991356c3445720d68fa0839f68185fdb437862be08e28731845c70846746",
+          "source_bbox_xyxy": [
+            838,
+            2,
+            1252,
+            625
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/redhead_reader/shocked.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 278610,
+          "sha256": "d9c8754e4cb68a9f146c2b9f5051b1b7dc597314496c94a5f2996fbeab77aa6d",
+          "source_bbox_xyxy": [
+            2,
+            629,
+            416,
+            1252
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/redhead_reader/sad.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 279084,
+          "sha256": "8d1156e2f1610efdff9226bc6f315e3577d17110833732be9e656f9185672f1a",
+          "source_bbox_xyxy": [
+            420,
+            629,
+            834,
+            1252
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/redhead_reader/angry.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 277086,
+          "sha256": "8e2eddb8f97d76b183cb8345bf39ca4dddd6d943ede5af52b4e1f6694946ed7b",
+          "source_bbox_xyxy": [
+            838,
+            629,
+            1252,
+            1252
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_bust",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "rainbow_visor": {
+      "id": "rainbow_visor",
+      "name": "The Curator",
+      "name_ru": "Рэй",
+      "stage": "portrait_torso",
+      "background": "vivid orange",
+      "theme": "prism",
+      "location": "выставка дизайна",
+      "role": "Разделение предпочтения и критерия",
+      "source_reference": "assets/new_npc/rainbow_visor/reference.webp",
+      "source_reference_original_filename": "image(20261218-081117).webp",
+      "generated_atlas_filename": "exec-727294f3-68f0-44bb-9ece-73e1f2307f3f.png",
+      "source_resolution": [
+        1117,
+        1408
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#f86c1d",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/rainbow_visor/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/rainbow_visor/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/rainbow_visor/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/rainbow_visor/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/rainbow_visor/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/rainbow_visor/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/rainbow_visor/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/rainbow_visor/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/rainbow_visor/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/rainbow_visor/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/rainbow_visor/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/rainbow_visor/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/rainbow_visor/neutral.webp",
+          "width": 368,
+          "height": 700,
+          "bytes": 369834,
+          "sha256": "f236cb9aa34bb6cd9472dfe9e556dd256366cb7d1b1e8644aa133b11725cc395",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            370,
+            702
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/rainbow_visor/happy.webp",
+          "width": 368,
+          "height": 700,
+          "bytes": 371836,
+          "sha256": "2c8a16e7b919d6b347940101b009fdb432e992b6135d691c85d33dea2bd2670c",
+          "source_bbox_xyxy": [
+            374,
+            2,
+            742,
+            702
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/rainbow_visor/suspicious.webp",
+          "width": 368,
+          "height": 700,
+          "bytes": 369554,
+          "sha256": "89ce811b967cd0b9f1761876c430b6162038091b05a130f2e7433a0ce332c73d",
+          "source_bbox_xyxy": [
+            747,
+            2,
+            1115,
+            702
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/rainbow_visor/shocked.webp",
+          "width": 368,
+          "height": 700,
+          "bytes": 369926,
+          "sha256": "dea1e701c5d1a5adadcd64aef8f33d99667045fc7f4fa5ebee637395aa67afa7",
+          "source_bbox_xyxy": [
+            2,
+            706,
+            370,
+            1406
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/rainbow_visor/sad.webp",
+          "width": 368,
+          "height": 700,
+          "bytes": 370168,
+          "sha256": "7ed9cfb2ab74d1e6a879a11ef260c07295cfed663fa9e5ed39e5a22c1ee76b90",
+          "source_bbox_xyxy": [
+            374,
+            706,
+            742,
+            1406
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/rainbow_visor/angry.webp",
+          "width": 368,
+          "height": 700,
+          "bytes": 368952,
+          "sha256": "c67d75bd74b820516dac031014d07838becee092436a8bbf3d8dcc9724dae706",
+          "source_bbox_xyxy": [
+            747,
+            706,
+            1115,
+            1406
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_torso",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "pink_shades": {
+      "id": "pink_shades",
+      "name": "The Reserved",
+      "name_ru": "Ника",
+      "stage": "portrait_torso",
+      "background": "off-white grey",
+      "theme": "rose",
+      "location": "очередь в кафе",
+      "role": "Границы и неопределённость",
+      "source_reference": "assets/new_npc/pink_shades/reference.webp",
+      "source_reference_original_filename": "image(20261218-081130).webp",
+      "generated_atlas_filename": "exec-2752d81a-18a6-441b-ac9e-fd49a5a8a898.png",
+      "source_resolution": [
+        1090,
+        1443
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#e1e1e1",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/pink_shades/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/pink_shades/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/pink_shades/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/pink_shades/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/pink_shades/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/pink_shades/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/pink_shades/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/pink_shades/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/pink_shades/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/pink_shades/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/pink_shades/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/pink_shades/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/pink_shades/neutral.webp",
+          "width": 359,
+          "height": 717,
+          "bytes": 286770,
+          "sha256": "f50f58ef431ed2593562b6516186504f709256e177ea1eba8a028cfc4793ecff",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            361,
+            719
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/pink_shades/happy.webp",
+          "width": 359,
+          "height": 717,
+          "bytes": 286384,
+          "sha256": "3c9e29535aa01368f3729a33a5717bb7ec726f335c845762facf3f5d23ab5a52",
+          "source_bbox_xyxy": [
+            365,
+            2,
+            724,
+            719
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/pink_shades/suspicious.webp",
+          "width": 359,
+          "height": 717,
+          "bytes": 286782,
+          "sha256": "fffc38871bb13f5ec5d9fff7ebc2a7514a75b6ad291788b3e9b3fbc5530630ce",
+          "source_bbox_xyxy": [
+            729,
+            2,
+            1088,
+            719
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/pink_shades/shocked.webp",
+          "width": 359,
+          "height": 717,
+          "bytes": 288276,
+          "sha256": "c5b392372d992bea5bba30e52edd0ca8ac87b0319e164749f13604afb69f62f4",
+          "source_bbox_xyxy": [
+            2,
+            724,
+            361,
+            1441
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/pink_shades/sad.webp",
+          "width": 359,
+          "height": 717,
+          "bytes": 288208,
+          "sha256": "0c21ed6085ab28eaa99cc6284eb409724c971ab3db3d8a700c824d55dca3df45",
+          "source_bbox_xyxy": [
+            365,
+            724,
+            724,
+            1441
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/pink_shades/angry.webp",
+          "width": 359,
+          "height": 717,
+          "bytes": 288326,
+          "sha256": "7341356dd136d9012e540a093aa44327169337c611277278ccf7c787a2cd2acd",
+          "source_bbox_xyxy": [
+            729,
+            724,
+            1088,
+            1441
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_torso",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "prism_monitor": {
+      "id": "prism_monitor",
+      "name": "The Signal",
+      "name_ru": "Сигнал",
+      "stage": "portrait_torso",
+      "background": "pale periwinkle",
+      "theme": "prism",
+      "location": "учебный цифровой помощник",
+      "role": "Цифровая грамотность и неопределённость",
+      "source_reference": "assets/new_npc/prism_monitor/reference.webp",
+      "source_reference_original_filename": "image(20261218-081140).webp",
+      "generated_atlas_filename": "exec-c5f44945-3bed-40b4-89de-01bdf529e498.png",
+      "source_resolution": [
+        1254,
+        1254
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#cad3fc",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/prism_monitor/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/prism_monitor/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/prism_monitor/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/prism_monitor/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/prism_monitor/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/prism_monitor/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/prism_monitor/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/prism_monitor/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/prism_monitor/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/prism_monitor/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/prism_monitor/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/prism_monitor/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/prism_monitor/neutral.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 228620,
+          "sha256": "87342ed279a498bf3b01f2322154c3a1122c0d9a333b8ab8734bb5d42f0e4273",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            416,
+            625
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/prism_monitor/happy.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 229288,
+          "sha256": "43e2bd3b411daa05081bb200e5a54163e06b7aa7ea1e0f3e4ec96f6864a3d8df",
+          "source_bbox_xyxy": [
+            420,
+            2,
+            834,
+            625
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/prism_monitor/suspicious.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 229760,
+          "sha256": "d8d31fac1fab5ef21f335ca19c5f30d26836a1bf9bbb39fbe47a8defa6dd8765",
+          "source_bbox_xyxy": [
+            838,
+            2,
+            1252,
+            625
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/prism_monitor/shocked.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 229412,
+          "sha256": "42564ca0fafe1f1d90d15991739adc93293512d88fecfa8895e673d11c56dee8",
+          "source_bbox_xyxy": [
+            2,
+            629,
+            416,
+            1252
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/prism_monitor/sad.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 229652,
+          "sha256": "4bf9da28e908fd6510743114d956a8f2861e2546361f4b8c1d9d21c5bb5b7556",
+          "source_bbox_xyxy": [
+            420,
+            629,
+            834,
+            1252
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/prism_monitor/angry.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 231186,
+          "sha256": "73962471c417c65cfabbf696c92a2a431b55964a0431737346db985c2fc93ba0",
+          "source_bbox_xyxy": [
+            838,
+            629,
+            1252,
+            1252
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_torso",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "paper_face": {
+      "id": "paper_face",
+      "name": "The Draft",
+      "name_ru": "Черновик",
+      "stage": "portrait_torso",
+      "background": "light blue grid",
+      "theme": "lcd",
+      "location": "чат школьного проекта",
+      "role": "Обратная связь и восстановление ошибок",
+      "source_reference": "assets/new_npc/paper_face/reference.webp",
+      "source_reference_original_filename": "image(20261218-081148).webp",
+      "generated_atlas_filename": "exec-7de51b41-5df8-486f-9421-c5061df1217e.png",
+      "source_resolution": [
+        1536,
+        1024
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#bde1fd",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/paper_face/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/paper_face/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/paper_face/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/paper_face/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/paper_face/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/paper_face/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/paper_face/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/paper_face/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/paper_face/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/paper_face/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/paper_face/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/paper_face/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/paper_face/neutral.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 215750,
+          "sha256": "075302484a481c2eb5bbaa34524a2b56e30d8fcb66c001bbb02405467629d286",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            510,
+            510
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/paper_face/happy.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 219686,
+          "sha256": "69243a36563e7edfa7ddfe25b33073cfb4651fce7b3871c971b260de1878cd46",
+          "source_bbox_xyxy": [
+            514,
+            2,
+            1022,
+            510
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/paper_face/suspicious.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 216552,
+          "sha256": "aacd711d9958c7f7cf2aa598494505546370ad8134b8042ab51b7cd0e87b9e85",
+          "source_bbox_xyxy": [
+            1026,
+            2,
+            1534,
+            510
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/paper_face/shocked.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 219432,
+          "sha256": "6989c6b9a4494eccaa12a5859de21c3fffabfe7830ab1eda002ef4fc25eb2697",
+          "source_bbox_xyxy": [
+            2,
+            514,
+            510,
+            1022
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/paper_face/sad.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 218092,
+          "sha256": "c1cfddc3794510d4b1a65e790cf0a4b296a734d595228eca300b5eeb1758c9e9",
+          "source_bbox_xyxy": [
+            514,
+            514,
+            1022,
+            1022
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/paper_face/angry.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 219020,
+          "sha256": "670c406c3fb940c37da843527796944d6d1be3df84c5557f58d4048f988f3967",
+          "source_bbox_xyxy": [
+            1026,
+            514,
+            1534,
+            1022
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_torso",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "earbud_cap": {
+      "id": "earbud_cap",
+      "name": "The Commuter",
+      "name_ru": "Даня",
+      "stage": "portrait_bust",
+      "background": "muted sage green",
+      "theme": "plastic",
+      "location": "остановка, общественный транспорт",
+      "role": "Ситуационная внимательность",
+      "source_reference": "assets/new_npc/earbud_cap/reference.webp",
+      "source_reference_original_filename": "image(20261218-081204).webp",
+      "generated_atlas_filename": "exec-ce711354-ec68-4ef2-ad17-7bef085dea5e.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#8a9277",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/earbud_cap/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/earbud_cap/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/earbud_cap/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/earbud_cap/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/earbud_cap/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/earbud_cap/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/earbud_cap/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/earbud_cap/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/earbud_cap/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/earbud_cap/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/earbud_cap/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/earbud_cap/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/earbud_cap/neutral.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 186014,
+          "sha256": "a350a8f737ae63f157ee5fd1474fc3ddfd2f6665593481fcd8b232d207e2a818",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            339,
+            766
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/earbud_cap/happy.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 195220,
+          "sha256": "21e7cfeaa6a042dc2302d6ec7d5da8cca1d604a340f07bab71ea3dc9c007495a",
+          "source_bbox_xyxy": [
+            343,
+            2,
+            680,
+            766
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/earbud_cap/suspicious.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 187128,
+          "sha256": "55e0be210a8a982071415349431992c54e550997773bc644ed4e97a7aec09d90",
+          "source_bbox_xyxy": [
+            685,
+            2,
+            1022,
+            766
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/earbud_cap/shocked.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 185666,
+          "sha256": "b28f6809ce31b61fa052822ddd6748e38db96fef82a40e644883d25f9f1c6aa5",
+          "source_bbox_xyxy": [
+            2,
+            770,
+            339,
+            1534
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/earbud_cap/sad.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 188682,
+          "sha256": "5974f4f33c6c602080ba0a0bd322e93c562ac3e629aaf4ffb2af0ca8b4008854",
+          "source_bbox_xyxy": [
+            343,
+            770,
+            680,
+            1534
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/earbud_cap/angry.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 186196,
+          "sha256": "19d297f7646e87d15d83704cc182f180e35e60f5465aa88bc1298a65f37f591c",
+          "source_bbox_xyxy": [
+            685,
+            770,
+            1022,
+            1534
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_bust",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "pink_head": {
+      "id": "pink_head",
+      "name": "The Listener",
+      "name_ru": "Лина",
+      "stage": "head_only",
+      "background": "pink",
+      "theme": "rose",
+      "location": "музыкальное сообщество",
+      "role": "Активное слушание",
+      "source_reference": "assets/new_npc/pink_head/reference.webp",
+      "source_reference_original_filename": "image(20261218-081214).webp",
+      "generated_atlas_filename": "exec-4aad249f-bff3-40e1-838d-ff5410879939.png",
+      "source_resolution": [
+        1536,
+        1024
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#e6a0c4",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/pink_head/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/pink_head/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/pink_head/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/pink_head/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/pink_head/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/pink_head/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/pink_head/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/pink_head/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/pink_head/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/pink_head/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/pink_head/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/pink_head/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/pink_head/neutral.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 192252,
+          "sha256": "d7f1cabb737a94e531ac63156f4b65d838371030234579a92ca6d40d0dd28f2d",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            510,
+            510
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/pink_head/happy.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 194650,
+          "sha256": "80e0efba81cba820046444fa365d51d889e06cf2b3a65b0f546a5c30b34b16d8",
+          "source_bbox_xyxy": [
+            514,
+            2,
+            1022,
+            510
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/pink_head/suspicious.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 192686,
+          "sha256": "a7c4b245e8d83132532d06e2ff1dc55d77240e9c174c0c2504166d91c6499557",
+          "source_bbox_xyxy": [
+            1026,
+            2,
+            1534,
+            510
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/pink_head/shocked.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 194052,
+          "sha256": "1c6d832ed73753b4a4404f67b0dbdc65f30f04a2f5cf82ff12708c047f4be86f",
+          "source_bbox_xyxy": [
+            2,
+            514,
+            510,
+            1022
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/pink_head/sad.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 193498,
+          "sha256": "31d0e5dc7d37163dea80d7e8c789068fc2d6ddd484153fae0874be7b51d72f6b",
+          "source_bbox_xyxy": [
+            514,
+            514,
+            1022,
+            1022
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/pink_head/angry.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 192222,
+          "sha256": "55ca38f93b2d0f638733c10f52c24f65e1916e7f7edbcc4eeeaaf88f843a4814",
+          "source_bbox_xyxy": [
+            1026,
+            514,
+            1534,
+            1022
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "head_only",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "orange_glasses": {
+      "id": "orange_glasses",
+      "name": "The Connector",
+      "name_ru": "Соня",
+      "stage": "head_only",
+      "background": "warm golden yellow",
+      "theme": "soft",
+      "location": "кружок, групповая встреча",
+      "role": "Распределение внимания",
+      "source_reference": "assets/new_npc/orange_glasses/reference.webp",
+      "source_reference_original_filename": "image(20261218-081218).webp",
+      "generated_atlas_filename": "exec-bb058337-25e5-4aa0-abf5-b5376fcfcb6d.png",
+      "source_resolution": [
+        1254,
+        1254
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#fdd472",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/orange_glasses/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/orange_glasses/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/orange_glasses/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/orange_glasses/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/orange_glasses/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/orange_glasses/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/orange_glasses/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/orange_glasses/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/orange_glasses/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/orange_glasses/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/orange_glasses/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/orange_glasses/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/orange_glasses/neutral.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 190324,
+          "sha256": "13250b930a51f4f529b6aa290ab829bac99212e494055ee4c1163646f41dec48",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            416,
+            625
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/orange_glasses/happy.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 202982,
+          "sha256": "cdb764bab7534308442c4a19cae5523bbcd355fbf27ccce6a396d9bffff6a46d",
+          "source_bbox_xyxy": [
+            420,
+            2,
+            834,
+            625
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/orange_glasses/suspicious.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 191766,
+          "sha256": "c8555917d71923bf489aa4b58d6e15bbd16a7dd708892db0f34a949adde99220",
+          "source_bbox_xyxy": [
+            838,
+            2,
+            1252,
+            625
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/orange_glasses/shocked.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 192044,
+          "sha256": "873a8de8461b82f7e62dd64707f653d229ed1ed4c3731514d60d9ca7204f6451",
+          "source_bbox_xyxy": [
+            2,
+            629,
+            416,
+            1252
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/orange_glasses/sad.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 192108,
+          "sha256": "6f339601d2d7c5d781f322b779f7e5985b866a2787c543749ec668e5751a0ebd",
+          "source_bbox_xyxy": [
+            420,
+            629,
+            834,
+            1252
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/orange_glasses/angry.webp",
+          "width": 414,
+          "height": 623,
+          "bytes": 190490,
+          "sha256": "77b54d98c7e7dc0dfa015e479ad52bb9fa3aedc873bb34c3a52e609c359f4be4",
+          "source_bbox_xyxy": [
+            838,
+            629,
+            1252,
+            1252
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "head_only",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "heart_beanie": {
+      "id": "heart_beanie",
+      "name": "The Enthusiast",
+      "name_ru": "Тони",
+      "stage": "standing_full",
+      "background": "white studio",
+      "theme": "soft",
+      "location": "магазин игрушек, выставка хобби",
+      "role": "Эффект ореола и ожидания",
+      "source_reference": "assets/new_npc/heart_beanie/reference.webp",
+      "source_reference_original_filename": "image(20261218-081242).webp",
+      "generated_atlas_filename": "exec-e779a526-ac86-4a43-bc6b-f88691187aa2.png",
+      "source_resolution": [
+        1123,
+        1401
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#eeedef",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/heart_beanie/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/heart_beanie/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/heart_beanie/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/heart_beanie/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/heart_beanie/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/heart_beanie/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/heart_beanie/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/heart_beanie/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/heart_beanie/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/heart_beanie/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/heart_beanie/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/heart_beanie/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/heart_beanie/neutral.webp",
+          "width": 370,
+          "height": 696,
+          "bytes": 231744,
+          "sha256": "c3727d4866adbe5a74a4f8239e366440f2130b839f54e888a093148334767cc8",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            372,
+            698
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/heart_beanie/happy.webp",
+          "width": 370,
+          "height": 696,
+          "bytes": 232898,
+          "sha256": "73a21181c0f6ce7c7b00f3a269e5e6704c7f5cf36812475606169e2a9161d611",
+          "source_bbox_xyxy": [
+            376,
+            2,
+            746,
+            698
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/heart_beanie/suspicious.webp",
+          "width": 370,
+          "height": 696,
+          "bytes": 233240,
+          "sha256": "76538394513b0896d6f35ffbfea6019113c488be5ba785ab3fb8288a0c6591e7",
+          "source_bbox_xyxy": [
+            751,
+            2,
+            1121,
+            698
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/heart_beanie/shocked.webp",
+          "width": 370,
+          "height": 696,
+          "bytes": 233376,
+          "sha256": "af6bba69fb88b3cb540f46e6c37d43fb34469047e6057c6fbc44981870433fba",
+          "source_bbox_xyxy": [
+            2,
+            702,
+            372,
+            1398
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/heart_beanie/sad.webp",
+          "width": 370,
+          "height": 696,
+          "bytes": 234098,
+          "sha256": "ed1e6750253b4e471f186611871804cf596ba411171fd4a3cd45cb3a2e09f389",
+          "source_bbox_xyxy": [
+            376,
+            702,
+            746,
+            1398
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/heart_beanie/angry.webp",
+          "width": 370,
+          "height": 696,
+          "bytes": 234512,
+          "sha256": "4fc8d911557fcbc4afffc3f0f55e4377096cbbfa4221957ff9afe9a42a585ee7",
+          "source_bbox_xyxy": [
+            751,
+            702,
+            1121,
+            1398
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "standing_full",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "smiley_sweater": {
+      "id": "smiley_sweater",
+      "name": "The Messenger",
+      "name_ru": "Макс",
+      "stage": "standing_full",
+      "background": "pastel lavender",
+      "theme": "prism",
+      "location": "фуд-корт, встреча друзей",
+      "role": "Обещания и координация",
+      "source_reference": "assets/new_npc/smiley_sweater/reference.webp",
+      "source_reference_original_filename": "image(20261218-081251).webp",
+      "generated_atlas_filename": "exec-10912a7d-8708-487b-99f6-11b440981656.png",
+      "source_resolution": [
+        1145,
+        1374
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#c4a6e3",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/smiley_sweater/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/smiley_sweater/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/smiley_sweater/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/smiley_sweater/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/smiley_sweater/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/smiley_sweater/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/smiley_sweater/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/smiley_sweater/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/smiley_sweater/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/smiley_sweater/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/smiley_sweater/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/smiley_sweater/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/smiley_sweater/neutral.webp",
+          "width": 377,
+          "height": 683,
+          "bytes": 227968,
+          "sha256": "a87dc93ca0dc2d983461d549c5604358bc8e14b14b52bcc273ca2ed247133997",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            379,
+            685
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/smiley_sweater/happy.webp",
+          "width": 377,
+          "height": 683,
+          "bytes": 227994,
+          "sha256": "0aa2ebd8ce827a23340958aaf0c4ea9f6deaefdadd88bce58a26f1d05f214f84",
+          "source_bbox_xyxy": [
+            384,
+            2,
+            761,
+            685
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/smiley_sweater/suspicious.webp",
+          "width": 377,
+          "height": 683,
+          "bytes": 227644,
+          "sha256": "9103cef3b9f978772cff54bd6fcd285debc9ba89f643e38fae9238ef475ce47b",
+          "source_bbox_xyxy": [
+            765,
+            2,
+            1142,
+            685
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/smiley_sweater/shocked.webp",
+          "width": 377,
+          "height": 683,
+          "bytes": 226628,
+          "sha256": "bc693a8b64530506d022a9be2156f2a5d82807038146411f545cda3e5405c95c",
+          "source_bbox_xyxy": [
+            2,
+            689,
+            379,
+            1372
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/smiley_sweater/sad.webp",
+          "width": 377,
+          "height": 683,
+          "bytes": 227314,
+          "sha256": "56fccd75d725ed1a2e0c54f5c3daa6a072cb5659231e7eb3ec542a413456099d",
+          "source_bbox_xyxy": [
+            384,
+            689,
+            761,
+            1372
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/smiley_sweater/angry.webp",
+          "width": 377,
+          "height": 683,
+          "bytes": 226346,
+          "sha256": "30d20a5ab14a59642240f901ea18f5e6c896054127008f146bdcfee9c59ac6fb",
+          "source_bbox_xyxy": [
+            765,
+            689,
+            1142,
+            1372
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "standing_full",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "green_stylist": {
+      "id": "green_stylist",
+      "name": "The Stylist",
+      "name_ru": "Эва",
+      "stage": "standing_full",
+      "background": "sage green studio",
+      "theme": "glass",
+      "location": "супермаркет, витрина, магазин одежды",
+      "role": "Сравнение критериев и утверждений",
+      "source_reference": "assets/new_npc/green_stylist/reference.webp",
+      "source_reference_original_filename": "image(20261218-081259).webp",
+      "generated_atlas_filename": "exec-c2288807-bf2a-45e7-bd1c-1c6fc362f7fe.png",
+      "source_resolution": [
+        1093,
+        1439
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#98ac81",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/green_stylist/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/green_stylist/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/green_stylist/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/green_stylist/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/green_stylist/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/green_stylist/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/green_stylist/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/green_stylist/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/green_stylist/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/green_stylist/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/green_stylist/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/green_stylist/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/green_stylist/neutral.webp",
+          "width": 360,
+          "height": 715,
+          "bytes": 240420,
+          "sha256": "24d7d25a69d3243c32a4dbd4e8629a1f077e967be90b7df727ccddf2d4f58b23",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            362,
+            717
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/green_stylist/happy.webp",
+          "width": 360,
+          "height": 715,
+          "bytes": 238010,
+          "sha256": "5072eb2ba258c1fd0d281920b191f3ec1f7d4f24c558a6ca058061972b1f5f62",
+          "source_bbox_xyxy": [
+            366,
+            2,
+            726,
+            717
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/green_stylist/suspicious.webp",
+          "width": 360,
+          "height": 715,
+          "bytes": 238014,
+          "sha256": "d221a91f05b43a460155d9e94c4fa9ae969f9419cb6b262f76bdd2953338d8fa",
+          "source_bbox_xyxy": [
+            731,
+            2,
+            1091,
+            717
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/green_stylist/shocked.webp",
+          "width": 360,
+          "height": 715,
+          "bytes": 240616,
+          "sha256": "0b000af1b467eb387a68115e4b883f34b973773b1d97e587342323f6aa4a8baa",
+          "source_bbox_xyxy": [
+            2,
+            722,
+            362,
+            1437
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/green_stylist/sad.webp",
+          "width": 360,
+          "height": 715,
+          "bytes": 238536,
+          "sha256": "40e0e596f8e08a722808ccfdb92aed1a8542a4cfc46210298b128c19e546ca22",
+          "source_bbox_xyxy": [
+            366,
+            722,
+            726,
+            1437
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/green_stylist/angry.webp",
+          "width": 360,
+          "height": 715,
+          "bytes": 238960,
+          "sha256": "c76a8c502a42efa2eeb692f4d37f9452f0661d0ad59d41d56e5a874b56693e91",
+          "source_bbox_xyxy": [
+            731,
+            722,
+            1091,
+            1437
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "standing_full",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "seated_red_coat": {
+      "id": "seated_red_coat",
+      "name": "The Interviewer",
+      "name_ru": "Рита",
+      "stage": "seated_full",
+      "background": "periwinkle studio",
+      "theme": "plastic",
+      "location": "разговор напротив, творческое интервью",
+      "role": "Неоднозначная обратная связь",
+      "source_reference": "assets/new_npc/seated_red_coat/reference.webp",
+      "source_reference_original_filename": "image(20261218-081310).webp",
+      "generated_atlas_filename": "exec-164150c8-7fb0-43ef-8080-60c49ab5b00e.png",
+      "source_resolution": [
+        1024,
+        1536
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#b7c3ed",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/seated_red_coat/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/seated_red_coat/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/seated_red_coat/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/seated_red_coat/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/seated_red_coat/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/seated_red_coat/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/seated_red_coat/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/seated_red_coat/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/seated_red_coat/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/seated_red_coat/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/seated_red_coat/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/seated_red_coat/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/seated_red_coat/neutral.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 249832,
+          "sha256": "b579bb16aac07e48b48b24196bc657b233ed100d69833f260f1349539648a052",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            339,
+            766
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/seated_red_coat/happy.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 249750,
+          "sha256": "2e7999b119813b4d3f97a57c8e72512984639aad7253fdc6c34c7085674cac16",
+          "source_bbox_xyxy": [
+            343,
+            2,
+            680,
+            766
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/seated_red_coat/suspicious.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 249724,
+          "sha256": "d8be3125fc662d04231d546dfe91d47a00b9e98829c23666b5a2201cbd791761",
+          "source_bbox_xyxy": [
+            685,
+            2,
+            1022,
+            766
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/seated_red_coat/shocked.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 249372,
+          "sha256": "24cd789a0bb2d5570921f97bcc0debaaeebe58fdd0c30bb469418ada0effb539",
+          "source_bbox_xyxy": [
+            2,
+            770,
+            339,
+            1534
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/seated_red_coat/sad.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 250214,
+          "sha256": "976f529ddcf8a64b91d36688ae2b0dcf4d48f1e3b11a15556a5ed27386c441da",
+          "source_bbox_xyxy": [
+            343,
+            770,
+            680,
+            1534
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/seated_red_coat/angry.webp",
+          "width": 337,
+          "height": 764,
+          "bytes": 249164,
+          "sha256": "0189f545990f03dd67ea3ad13147de44063927fd5ce1cdb839398c90eefe7008",
+          "source_bbox_xyxy": [
+            685,
+            770,
+            1022,
+            1534
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "seated_full",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "cat_hat": {
+      "id": "cat_hat",
+      "name": "The Spark",
+      "name_ru": "Кира",
+      "stage": "portrait_bust",
+      "background": "soft lavender grey",
+      "theme": "prism",
+      "location": "онлайн-сообщество, переписка",
+      "role": "Юмор и контекст",
+      "source_reference": "assets/new_npc/cat_hat/reference.webp",
+      "source_reference_original_filename": "image(20261218-081323).webp",
+      "generated_atlas_filename": "exec-f702c099-aa38-437f-b4cf-59bd87e5b1f9.png",
+      "source_resolution": [
+        1084,
+        1451
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#849dac",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/cat_hat/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/cat_hat/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/cat_hat/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/cat_hat/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/cat_hat/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/cat_hat/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/cat_hat/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/cat_hat/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/cat_hat/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/cat_hat/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/cat_hat/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/cat_hat/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/cat_hat/neutral.webp",
+          "width": 357,
+          "height": 721,
+          "bytes": 291808,
+          "sha256": "1a4a402a7bbea99ae950e21dc415c7f1ab2382ea20c0f62346a53244a171e2c0",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            359,
+            723
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/cat_hat/happy.webp",
+          "width": 357,
+          "height": 721,
+          "bytes": 292878,
+          "sha256": "ec344b09aa7a2e578f0c679f4d27849b1ba1bd837d463d5d04a05560af4d5e84",
+          "source_bbox_xyxy": [
+            363,
+            2,
+            720,
+            723
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/cat_hat/suspicious.webp",
+          "width": 357,
+          "height": 721,
+          "bytes": 291446,
+          "sha256": "30afd400e34732fa742033faa612b70162a4e19c1bd3e4fc6af7be4918288831",
+          "source_bbox_xyxy": [
+            725,
+            2,
+            1082,
+            723
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/cat_hat/shocked.webp",
+          "width": 357,
+          "height": 721,
+          "bytes": 293490,
+          "sha256": "058e2bc71ba1a158212545acd7cf2942f8cd9fb1bc4aa88a7df13beae2e1fd46",
+          "source_bbox_xyxy": [
+            2,
+            728,
+            359,
+            1449
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/cat_hat/sad.webp",
+          "width": 357,
+          "height": 721,
+          "bytes": 292844,
+          "sha256": "3bdf7e7a31fadbe7590878590ff3e10f430f5a256d35a139c3d1afd6e12e7adb",
+          "source_bbox_xyxy": [
+            363,
+            728,
+            720,
+            1449
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/cat_hat/angry.webp",
+          "width": 357,
+          "height": 721,
+          "bytes": 292226,
+          "sha256": "66622f8220e465538f6d0ceeb3cc6e34ddce21834760bcf57c56cd1407f2d572",
+          "source_bbox_xyxy": [
+            725,
+            728,
+            1082,
+            1449
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_bust",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "seated_fuzzy": {
+      "id": "seated_fuzzy",
+      "name": "The Observer",
+      "name_ru": "Бруно",
+      "stage": "seated_close",
+      "background": "pale icy blue",
+      "theme": "soft",
+      "location": "место отдыха, тихий разговор напротив",
+      "role": "Паузы, границы внимания",
+      "source_reference": "assets/new_npc/seated_fuzzy/reference.webp",
+      "source_reference_original_filename": "image(20261218-081332).webp",
+      "generated_atlas_filename": "exec-0c6ca322-5bec-4eab-adcf-19004f858a7f.png",
+      "source_resolution": [
+        887,
+        1774
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#dbc9ba",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/seated_fuzzy/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/seated_fuzzy/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/seated_fuzzy/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/seated_fuzzy/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/seated_fuzzy/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/seated_fuzzy/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/seated_fuzzy/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/seated_fuzzy/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/seated_fuzzy/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/seated_fuzzy/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/seated_fuzzy/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/seated_fuzzy/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/seated_fuzzy/neutral.webp",
+          "width": 291,
+          "height": 883,
+          "bytes": 370722,
+          "sha256": "20ff3588b5fb279080b7a42e2f58940985cb414214c522eeada43a1a4aa74d0b",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            293,
+            885
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/seated_fuzzy/happy.webp",
+          "width": 291,
+          "height": 883,
+          "bytes": 370132,
+          "sha256": "d4c23193c05ab03db8b9562da0074e79b789bebcd3dac307007ab9b40f6c4f8c",
+          "source_bbox_xyxy": [
+            298,
+            2,
+            589,
+            885
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/seated_fuzzy/suspicious.webp",
+          "width": 291,
+          "height": 883,
+          "bytes": 370568,
+          "sha256": "686ec4f4680af4c4907a825e4d75be46aa25f24fb842902bc64956dc48461307",
+          "source_bbox_xyxy": [
+            593,
+            2,
+            884,
+            885
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/seated_fuzzy/shocked.webp",
+          "width": 291,
+          "height": 883,
+          "bytes": 370240,
+          "sha256": "994f2fff50b39e934816eda3ab7a47e67aca89ed937b09e28dac402fc942c774",
+          "source_bbox_xyxy": [
+            2,
+            889,
+            293,
+            1772
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/seated_fuzzy/sad.webp",
+          "width": 291,
+          "height": 883,
+          "bytes": 370646,
+          "sha256": "d51e77fe788cbb0198c84267ef4c4f05f608f3f3d3b2ad04661217bf42d721d7",
+          "source_bbox_xyxy": [
+            298,
+            889,
+            589,
+            1772
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/seated_fuzzy/angry.webp",
+          "width": 291,
+          "height": 883,
+          "bytes": 370380,
+          "sha256": "3c9ef69e8a8c4380671cf50d43c7a053958fc02bc223397d86c06df974bfa9b7",
+          "source_bbox_xyxy": [
+            593,
+            889,
+            884,
+            1772
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "seated_close",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "fashion_editor": {
+      "id": "fashion_editor",
+      "name": "The Editor",
+      "name_ru": "Лео",
+      "stage": "portrait_torso",
+      "background": "blush pink studio",
+      "theme": "rose",
+      "location": "редакция, арт-пространство",
+      "role": "Различение стандартов и вкуса",
+      "source_reference": "assets/new_npc/fashion_editor/reference.webp",
+      "source_reference_original_filename": "image(20261218-081341).webp",
+      "generated_atlas_filename": "exec-0da973a2-c9cc-4dd1-a3a3-47fa1531926c.png",
+      "source_resolution": [
+        1088,
+        1445
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#bdb2b7",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/fashion_editor/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/fashion_editor/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/fashion_editor/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/fashion_editor/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/fashion_editor/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/fashion_editor/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/fashion_editor/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/fashion_editor/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/fashion_editor/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/fashion_editor/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/fashion_editor/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/fashion_editor/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/fashion_editor/neutral.webp",
+          "width": 358,
+          "height": 718,
+          "bytes": 253630,
+          "sha256": "9a4e18497fba8f7e6e76e820525f0eb292c0d23eef3cd7b0df0fd17a3db54f18",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            360,
+            720
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/fashion_editor/happy.webp",
+          "width": 358,
+          "height": 718,
+          "bytes": 254982,
+          "sha256": "86d10563669dab5df3afe4e0eceafa8c59ba1e9e5699677282afeecf560501c3",
+          "source_bbox_xyxy": [
+            365,
+            2,
+            723,
+            720
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/fashion_editor/suspicious.webp",
+          "width": 358,
+          "height": 718,
+          "bytes": 253832,
+          "sha256": "204c7c8e170c9dc45f7696e5d94b99392205647316a9b60d03ac55b93a0a0e00",
+          "source_bbox_xyxy": [
+            727,
+            2,
+            1085,
+            720
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/fashion_editor/shocked.webp",
+          "width": 358,
+          "height": 718,
+          "bytes": 255016,
+          "sha256": "08ac0d6c71137ce20870c25ea50cdb3a56de0035caadef75be30fea932a0bfb1",
+          "source_bbox_xyxy": [
+            2,
+            724,
+            360,
+            1442
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/fashion_editor/sad.webp",
+          "width": 358,
+          "height": 718,
+          "bytes": 253942,
+          "sha256": "d6a0295a45be16bbd55fc8de911fc1fab3aa3d51dd0e324c489cb643944dbe03",
+          "source_bbox_xyxy": [
+            365,
+            724,
+            723,
+            1442
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/fashion_editor/angry.webp",
+          "width": 358,
+          "height": 718,
+          "bytes": 254478,
+          "sha256": "5dd55fc0f8d2b8fd7c9ea68ca67983d348ca4883477e31357bfd5712b9d5afd7",
+          "source_bbox_xyxy": [
+            727,
+            724,
+            1085,
+            1442
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_torso",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "cloud_cap": {
+      "id": "cloud_cap",
+      "name": "The Wanderer",
+      "name_ru": "Вэл",
+      "stage": "head_only",
+      "background": "candy cloud pink blue purple",
+      "theme": "violet",
+      "location": "виртуальный мир, социальная игра",
+      "role": "Ожидания и внимание к фактам",
+      "source_reference": "assets/new_npc/cloud_cap/reference.webp",
+      "source_reference_original_filename": "image(20261218-081358).webp",
+      "generated_atlas_filename": "exec-34d43a37-db0b-4c3f-88dc-7d940e0356fe.png",
+      "source_resolution": [
+        1149,
+        1369
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#c6c3f1",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/cloud_cap/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/cloud_cap/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/cloud_cap/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/cloud_cap/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/cloud_cap/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/cloud_cap/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/cloud_cap/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/cloud_cap/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/cloud_cap/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/cloud_cap/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/cloud_cap/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/cloud_cap/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/cloud_cap/neutral.webp",
+          "width": 379,
+          "height": 680,
+          "bytes": 240872,
+          "sha256": "f8f52488ce3be4d4223c28b0badbe4ea02cebb9caaef409c7fdcb2b9b5edeff6",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            381,
+            682
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/cloud_cap/happy.webp",
+          "width": 379,
+          "height": 680,
+          "bytes": 243130,
+          "sha256": "4a6cf9b1c39d6337c314746cf5580c898246d0d48d5e14610fc75665d8e0c0de",
+          "source_bbox_xyxy": [
+            385,
+            2,
+            764,
+            682
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/cloud_cap/suspicious.webp",
+          "width": 379,
+          "height": 680,
+          "bytes": 240192,
+          "sha256": "a72aedd4b7bd7a9bd03992831d85bd8cd315d57afe6f79649c1738172e4ec05c",
+          "source_bbox_xyxy": [
+            768,
+            2,
+            1147,
+            682
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/cloud_cap/shocked.webp",
+          "width": 379,
+          "height": 680,
+          "bytes": 241834,
+          "sha256": "eecf8e211805fe90a46a30dcd15f718e46342e85ef4310df000851ea1d943044",
+          "source_bbox_xyxy": [
+            2,
+            686,
+            381,
+            1366
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/cloud_cap/sad.webp",
+          "width": 379,
+          "height": 680,
+          "bytes": 243958,
+          "sha256": "9cd34f3448428bb69b094aa88fa21f0b99a5fc781ce3ff96de277ddd1e691322",
+          "source_bbox_xyxy": [
+            385,
+            686,
+            764,
+            1366
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/cloud_cap/angry.webp",
+          "width": 379,
+          "height": 680,
+          "bytes": 241148,
+          "sha256": "e56bb439ca51304ed629063feaf7416eac1a409ad7f20dfeb6568ec4b57f168a",
+          "source_bbox_xyxy": [
+            768,
+            686,
+            1147,
+            1366
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "head_only",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "black_cap": {
+      "id": "black_cap",
+      "name": "The Skater",
+      "name_ru": "Илья",
+      "stage": "portrait_bust",
+      "background": "black studio",
+      "theme": "charcoal",
+      "location": "скейт-площадка, творческая тусовка",
+      "role": "Групповое давление и отказ",
+      "source_reference": "assets/new_npc/black_cap/reference.webp",
+      "source_reference_original_filename": "image(20261218-081405).webp",
+      "generated_atlas_filename": "exec-e80198ea-2758-4168-81b9-3d497514586f.png",
+      "source_resolution": [
+        1536,
+        1024
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#020202",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/black_cap/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/black_cap/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/black_cap/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/black_cap/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/black_cap/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/black_cap/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/black_cap/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/black_cap/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/black_cap/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/black_cap/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/black_cap/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/black_cap/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/black_cap/neutral.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 235176,
+          "sha256": "338de423640bfec0670fbb483c090f52169442ad81f547ea060956ecf7611c79",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            510,
+            510
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/black_cap/happy.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 237340,
+          "sha256": "fbf14a9a0ae3d79350efbf520bb1413c4d5597d7af8552e15dcff181fa539eff",
+          "source_bbox_xyxy": [
+            514,
+            2,
+            1022,
+            510
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/black_cap/suspicious.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 237102,
+          "sha256": "5e720c7fdf6c36b61ca0773606dcd2ed8bcc2dc1fa03349679bfbfe49ba4b392",
+          "source_bbox_xyxy": [
+            1026,
+            2,
+            1534,
+            510
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/black_cap/shocked.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 235852,
+          "sha256": "5fcf5831a3b82113ef72efbd82bd2d50e74076d36b6608aa5f193d7cb6799dd6",
+          "source_bbox_xyxy": [
+            2,
+            514,
+            510,
+            1022
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/black_cap/sad.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 236230,
+          "sha256": "fd336f85c480a1bbdd187e67e50d98020539c740893b75bdf565eb7fb9ea9474",
+          "source_bbox_xyxy": [
+            514,
+            514,
+            1022,
+            1022
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/black_cap/angry.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 237498,
+          "sha256": "2ff55e652580bea82eaf0544d87272eebe2e821acdd9c343df1be17a062b5046",
+          "source_bbox_xyxy": [
+            1026,
+            514,
+            1534,
+            1022
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_bust",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    },
+    "night_shades": {
+      "id": "night_shades",
+      "name": "The Performer",
+      "name_ru": "Джей",
+      "stage": "portrait_bust",
+      "background": "dark violet gradient",
+      "theme": "neon",
+      "location": "вечерний концерт для всех возрастов, репетиция",
+      "role": "Сигналы статуса и проверяемые обещания",
+      "source_reference": "assets/new_npc/night_shades/reference.webp",
+      "source_reference_original_filename": "image(20261218-081409).webp",
+      "generated_atlas_filename": "exec-f275906b-c686-44d1-8c0c-7009cba4749b.png",
+      "source_resolution": [
+        1536,
+        1024
+      ],
+      "render_mode": "opaque_scene_frame",
+      "background_embedded": true,
+      "letterbox_color": "#19141d",
+      "available_emotions": [
+        "neutral",
+        "happy",
+        "suspicious",
+        "shocked",
+        "sad",
+        "angry"
+      ],
+      "states": {
+        "neutral": {
+          "path": "assets/new_npc/night_shades/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "generated"
+        },
+        "happy": {
+          "path": "assets/new_npc/night_shades/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "generated"
+        },
+        "laughing": {
+          "path": "assets/new_npc/night_shades/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "smug": {
+          "path": "assets/new_npc/night_shades/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "confident": {
+          "path": "assets/new_npc/night_shades/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "suspicious": {
+          "path": "assets/new_npc/night_shades/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "generated"
+        },
+        "sad": {
+          "path": "assets/new_npc/night_shades/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "generated"
+        },
+        "defeated": {
+          "path": "assets/new_npc/night_shades/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "angry": {
+          "path": "assets/new_npc/night_shades/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "generated"
+        },
+        "furious": {
+          "path": "assets/new_npc/night_shades/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "alias_not_new_art"
+        },
+        "shocked": {
+          "path": "assets/new_npc/night_shades/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "generated"
+        },
+        "confused": {
+          "path": "assets/new_npc/night_shades/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "alias_not_new_art"
+        }
+      },
+      "files": {
+        "neutral": {
+          "path": "assets/new_npc/night_shades/neutral.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 213906,
+          "sha256": "726f15893a96599d21594701340adb924f8804b2688e2345597c93e0be1c2275",
+          "source_bbox_xyxy": [
+            2,
+            2,
+            510,
+            510
+          ]
+        },
+        "happy": {
+          "path": "assets/new_npc/night_shades/happy.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 216514,
+          "sha256": "b9b8ebabce5cab7da5ec8d79d7b5a5dc6c069334ca5d9edf5dbe140876fa6ee3",
+          "source_bbox_xyxy": [
+            514,
+            2,
+            1022,
+            510
+          ]
+        },
+        "suspicious": {
+          "path": "assets/new_npc/night_shades/suspicious.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 214322,
+          "sha256": "282a1607156463f65a7eead954d80402e7f3c51336e478697ab04b9ffd382316",
+          "source_bbox_xyxy": [
+            1026,
+            2,
+            1534,
+            510
+          ]
+        },
+        "shocked": {
+          "path": "assets/new_npc/night_shades/shocked.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 214368,
+          "sha256": "06fbbce007f105276a3ca7a210edab0b6106ff5bbb2e70a32f02a7b136e25f01",
+          "source_bbox_xyxy": [
+            2,
+            514,
+            510,
+            1022
+          ]
+        },
+        "sad": {
+          "path": "assets/new_npc/night_shades/sad.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 214782,
+          "sha256": "ad1d74609f5f88c7efc4e170426509f1a0d8e1d9308bb603dd76aed17e483938",
+          "source_bbox_xyxy": [
+            514,
+            514,
+            1022,
+            1022
+          ]
+        },
+        "angry": {
+          "path": "assets/new_npc/night_shades/angry.webp",
+          "width": 508,
+          "height": 508,
+          "bytes": 214652,
+          "sha256": "759ac4b8c53802624e02ada29b30bcaf76fa94261052640dccc163f14dfc703c",
+          "source_bbox_xyxy": [
+            1026,
+            514,
+            1534,
+            1022
+          ]
+        }
+      },
+      "stage_policy": {
+        "preserve_full_silhouette_or_reference_crop": true,
+        "object_fit": "contain",
+        "lock_aspect_ratio_within_npc": true,
+        "standing_or_seated": "portrait_bust",
+        "do_not_remove_backdrop": true
+      },
+      "behavior_policy": "The appearance and expression of an NPC are never evidence of its honesty, motives, or personality. The role comes from scene context and dialogue."
+    }
+  }
+}

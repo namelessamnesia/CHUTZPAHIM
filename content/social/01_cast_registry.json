@@ -1,0 +1,1140 @@
+{
+  "schema_version": 1,
+  "source_archive": "all_31_characters_372_emotions(2).zip",
+  "total_actors": 31,
+  "total_frames": 372,
+  "emotion_keys": [
+    "neutral",
+    "joy",
+    "surprise",
+    "sadness",
+    "anger",
+    "confusion",
+    "skepticism",
+    "nervous",
+    "confidence",
+    "annoyance",
+    "thoughtful",
+    "empathy"
+  ],
+  "cast": [
+    {
+      "id": "social_01",
+      "name": "Лея",
+      "visual_reference": "длинные чёрные волосы, чёрный костюм",
+      "fictional_hook": "организует выставки; ценит ясность",
+      "source_folder": "character_01",
+      "assets": {
+        "neutral": "character_01/01_neutral.webp",
+        "joy": "character_01/02_joy.webp",
+        "surprise": "character_01/03_surprise.webp",
+        "sadness": "character_01/04_sadness.webp",
+        "anger": "character_01/05_anger.webp",
+        "confusion": "character_01/06_confusion.webp",
+        "skepticism": "character_01/07_skepticism.webp",
+        "nervous": "character_01/08_nervous.webp",
+        "confidence": "character_01/09_confidence.webp",
+        "annoyance": "character_01/10_annoyance.webp",
+        "thoughtful": "character_01/11_thoughtful.webp",
+        "empathy": "character_01/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_02",
+      "name": "Ида",
+      "visual_reference": "светлые волосы, очки, светлый комплект",
+      "fictional_hook": "любит графический дизайн; замечает детали",
+      "source_folder": "character_02",
+      "assets": {
+        "neutral": "character_02/01_neutral.webp",
+        "joy": "character_02/02_joy.webp",
+        "surprise": "character_02/03_surprise.webp",
+        "sadness": "character_02/04_sadness.webp",
+        "anger": "character_02/05_anger.webp",
+        "confusion": "character_02/06_confusion.webp",
+        "skepticism": "character_02/07_skepticism.webp",
+        "nervous": "character_02/08_nervous.webp",
+        "confidence": "character_02/09_confidence.webp",
+        "annoyance": "character_02/10_annoyance.webp",
+        "thoughtful": "character_02/11_thoughtful.webp",
+        "empathy": "character_02/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_03",
+      "name": "Ника",
+      "visual_reference": "голубое каре, бирюзовый верх",
+      "fictional_hook": "делает плейлисты, помогает в медиакружке",
+      "source_folder": "character_03",
+      "assets": {
+        "neutral": "character_03/01_neutral.webp",
+        "joy": "character_03/02_joy.webp",
+        "surprise": "character_03/03_surprise.webp",
+        "sadness": "character_03/04_sadness.webp",
+        "anger": "character_03/05_anger.webp",
+        "confusion": "character_03/06_confusion.webp",
+        "skepticism": "character_03/07_skepticism.webp",
+        "nervous": "character_03/08_nervous.webp",
+        "confidence": "character_03/09_confidence.webp",
+        "annoyance": "character_03/10_annoyance.webp",
+        "thoughtful": "character_03/11_thoughtful.webp",
+        "empathy": "character_03/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_04",
+      "name": "Соня",
+      "visual_reference": "светлые волосы, клетчатая юбка",
+      "fictional_hook": "новенькая в творческом коллективе",
+      "source_folder": "character_04",
+      "assets": {
+        "neutral": "character_04/01_neutral.webp",
+        "joy": "character_04/02_joy.webp",
+        "surprise": "character_04/03_surprise.webp",
+        "sadness": "character_04/04_sadness.webp",
+        "anger": "character_04/05_anger.webp",
+        "confusion": "character_04/06_confusion.webp",
+        "skepticism": "character_04/07_skepticism.webp",
+        "nervous": "character_04/08_nervous.webp",
+        "confidence": "character_04/09_confidence.webp",
+        "annoyance": "character_04/10_annoyance.webp",
+        "thoughtful": "character_04/11_thoughtful.webp",
+        "empathy": "character_04/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_05",
+      "name": "Марта",
+      "visual_reference": "коричневое каре, розовые брюки",
+      "fictional_hook": "ведёт книжный клуб; умеет менять мнение",
+      "source_folder": "character_05",
+      "assets": {
+        "neutral": "character_05/01_neutral.webp",
+        "joy": "character_05/02_joy.webp",
+        "surprise": "character_05/03_surprise.webp",
+        "sadness": "character_05/04_sadness.webp",
+        "anger": "character_05/05_anger.webp",
+        "confusion": "character_05/06_confusion.webp",
+        "skepticism": "character_05/07_skepticism.webp",
+        "nervous": "character_05/08_nervous.webp",
+        "confidence": "character_05/09_confidence.webp",
+        "annoyance": "character_05/10_annoyance.webp",
+        "thoughtful": "character_05/11_thoughtful.webp",
+        "empathy": "character_05/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_06",
+      "name": "Ася",
+      "visual_reference": "розовые косы, светлый верх",
+      "fictional_hook": "участница йога-группы; любит тихие прогулки",
+      "source_folder": "character_06",
+      "assets": {
+        "neutral": "character_06/01_neutral.webp",
+        "joy": "character_06/02_joy.webp",
+        "surprise": "character_06/03_surprise.webp",
+        "sadness": "character_06/04_sadness.webp",
+        "anger": "character_06/05_anger.webp",
+        "confusion": "character_06/06_confusion.webp",
+        "skepticism": "character_06/07_skepticism.webp",
+        "nervous": "character_06/08_nervous.webp",
+        "confidence": "character_06/09_confidence.webp",
+        "annoyance": "character_06/10_annoyance.webp",
+        "thoughtful": "character_06/11_thoughtful.webp",
+        "empathy": "character_06/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_07",
+      "name": "Вера",
+      "visual_reference": "белые волнистые волосы, синий комплект",
+      "fictional_hook": "часто помогает с логистикой занятий",
+      "source_folder": "character_07",
+      "assets": {
+        "neutral": "character_07/01_neutral.webp",
+        "joy": "character_07/02_joy.webp",
+        "surprise": "character_07/03_surprise.webp",
+        "sadness": "character_07/04_sadness.webp",
+        "anger": "character_07/05_anger.webp",
+        "confusion": "character_07/06_confusion.webp",
+        "skepticism": "character_07/07_skepticism.webp",
+        "nervous": "character_07/08_nervous.webp",
+        "confidence": "character_07/09_confidence.webp",
+        "annoyance": "character_07/10_annoyance.webp",
+        "thoughtful": "character_07/11_thoughtful.webp",
+        "empathy": "character_07/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_08",
+      "name": "Рина",
+      "visual_reference": "розовые кончики волос, тёмный наряд",
+      "fictional_hook": "занимается фотографией и монтажом",
+      "source_folder": "character_08",
+      "assets": {
+        "neutral": "character_08/01_neutral.webp",
+        "joy": "character_08/02_joy.webp",
+        "surprise": "character_08/03_surprise.webp",
+        "sadness": "character_08/04_sadness.webp",
+        "anger": "character_08/05_anger.webp",
+        "confusion": "character_08/06_confusion.webp",
+        "skepticism": "character_08/07_skepticism.webp",
+        "nervous": "character_08/08_nervous.webp",
+        "confidence": "character_08/09_confidence.webp",
+        "annoyance": "character_08/10_annoyance.webp",
+        "thoughtful": "character_08/11_thoughtful.webp",
+        "empathy": "character_08/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.05801,
+        0.0,
+        0.93923,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          483
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_09",
+      "name": "Мила",
+      "visual_reference": "длинные каштановые волосы, розовый комплект",
+      "fictional_hook": "собирает людей на совместные проекты",
+      "source_folder": "character_09",
+      "assets": {
+        "neutral": "character_09/01_neutral.webp",
+        "joy": "character_09/02_joy.webp",
+        "surprise": "character_09/03_surprise.webp",
+        "sadness": "character_09/04_sadness.webp",
+        "anger": "character_09/05_anger.webp",
+        "confusion": "character_09/06_confusion.webp",
+        "skepticism": "character_09/07_skepticism.webp",
+        "nervous": "character_09/08_nervous.webp",
+        "confidence": "character_09/09_confidence.webp",
+        "annoyance": "character_09/10_annoyance.webp",
+        "thoughtful": "character_09/11_thoughtful.webp",
+        "empathy": "character_09/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_10",
+      "name": "Тая",
+      "visual_reference": "тёмные волосы, розовый костюм",
+      "fictional_hook": "помогает с организацией мероприятий",
+      "source_folder": "character_10",
+      "assets": {
+        "neutral": "character_10/01_neutral.webp",
+        "joy": "character_10/02_joy.webp",
+        "surprise": "character_10/03_surprise.webp",
+        "sadness": "character_10/04_sadness.webp",
+        "anger": "character_10/05_anger.webp",
+        "confusion": "character_10/06_confusion.webp",
+        "skepticism": "character_10/07_skepticism.webp",
+        "nervous": "character_10/08_nervous.webp",
+        "confidence": "character_10/09_confidence.webp",
+        "annoyance": "character_10/10_annoyance.webp",
+        "thoughtful": "character_10/11_thoughtful.webp",
+        "empathy": "character_10/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_11",
+      "name": "Дана",
+      "visual_reference": "полосатая шапка, розовые сапоги",
+      "fictional_hook": "рисует комиксы, любит шутки",
+      "source_folder": "character_11",
+      "assets": {
+        "neutral": "character_11/01_neutral.webp",
+        "joy": "character_11/02_joy.webp",
+        "surprise": "character_11/03_surprise.webp",
+        "sadness": "character_11/04_sadness.webp",
+        "anger": "character_11/05_anger.webp",
+        "confusion": "character_11/06_confusion.webp",
+        "skepticism": "character_11/07_skepticism.webp",
+        "nervous": "character_11/08_nervous.webp",
+        "confidence": "character_11/09_confidence.webp",
+        "annoyance": "character_11/10_annoyance.webp",
+        "thoughtful": "character_11/11_thoughtful.webp",
+        "empathy": "character_11/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_12",
+      "name": "Эмма",
+      "visual_reference": "длинные кудри, красная юбка",
+      "fictional_hook": "записывает подкаст о городской культуре",
+      "source_folder": "character_12",
+      "assets": {
+        "neutral": "character_12/01_neutral.webp",
+        "joy": "character_12/02_joy.webp",
+        "surprise": "character_12/03_surprise.webp",
+        "sadness": "character_12/04_sadness.webp",
+        "anger": "character_12/05_anger.webp",
+        "confusion": "character_12/06_confusion.webp",
+        "skepticism": "character_12/07_skepticism.webp",
+        "nervous": "character_12/08_nervous.webp",
+        "confidence": "character_12/09_confidence.webp",
+        "annoyance": "character_12/10_annoyance.webp",
+        "thoughtful": "character_12/11_thoughtful.webp",
+        "empathy": "character_12/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_13",
+      "name": "Лора",
+      "visual_reference": "рыжие кудри, полосатый костюм",
+      "fictional_hook": "работает над коллективными творческими задачами",
+      "source_folder": "character_13",
+      "assets": {
+        "neutral": "character_13/01_neutral.webp",
+        "joy": "character_13/02_joy.webp",
+        "surprise": "character_13/03_surprise.webp",
+        "sadness": "character_13/04_sadness.webp",
+        "anger": "character_13/05_anger.webp",
+        "confusion": "character_13/06_confusion.webp",
+        "skepticism": "character_13/07_skepticism.webp",
+        "nervous": "character_13/08_nervous.webp",
+        "confidence": "character_13/09_confidence.webp",
+        "annoyance": "character_13/10_annoyance.webp",
+        "thoughtful": "character_13/11_thoughtful.webp",
+        "empathy": "character_13/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_14",
+      "name": "Женя",
+      "visual_reference": "короткие светлые волосы, очки",
+      "fictional_hook": "посещает тренажёрный зал, читает научпоп",
+      "source_folder": "character_14",
+      "assets": {
+        "neutral": "character_14/01_neutral.webp",
+        "joy": "character_14/02_joy.webp",
+        "surprise": "character_14/03_surprise.webp",
+        "sadness": "character_14/04_sadness.webp",
+        "anger": "character_14/05_anger.webp",
+        "confusion": "character_14/06_confusion.webp",
+        "skepticism": "character_14/07_skepticism.webp",
+        "nervous": "character_14/08_nervous.webp",
+        "confidence": "character_14/09_confidence.webp",
+        "annoyance": "character_14/10_annoyance.webp",
+        "thoughtful": "character_14/11_thoughtful.webp",
+        "empathy": "character_14/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_15",
+      "name": "Инес",
+      "visual_reference": "собранные волосы, нейтральный костюм",
+      "fictional_hook": "координирует волонтёрские проекты",
+      "source_folder": "character_15",
+      "assets": {
+        "neutral": "character_15/01_neutral.webp",
+        "joy": "character_15/02_joy.webp",
+        "surprise": "character_15/03_surprise.webp",
+        "sadness": "character_15/04_sadness.webp",
+        "anger": "character_15/05_anger.webp",
+        "confusion": "character_15/06_confusion.webp",
+        "skepticism": "character_15/07_skepticism.webp",
+        "nervous": "character_15/08_nervous.webp",
+        "confidence": "character_15/09_confidence.webp",
+        "annoyance": "character_15/10_annoyance.webp",
+        "thoughtful": "character_15/11_thoughtful.webp",
+        "empathy": "character_15/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_16",
+      "name": "Кира",
+      "visual_reference": "пучок, розовая куртка",
+      "fictional_hook": "любит уютные встречи; не всегда разговорчива",
+      "source_folder": "character_16",
+      "assets": {
+        "neutral": "character_16/01_neutral.webp",
+        "joy": "character_16/02_joy.webp",
+        "surprise": "character_16/03_surprise.webp",
+        "sadness": "character_16/04_sadness.webp",
+        "anger": "character_16/05_anger.webp",
+        "confusion": "character_16/06_confusion.webp",
+        "skepticism": "character_16/07_skepticism.webp",
+        "nervous": "character_16/08_nervous.webp",
+        "confidence": "character_16/09_confidence.webp",
+        "annoyance": "character_16/10_annoyance.webp",
+        "thoughtful": "character_16/11_thoughtful.webp",
+        "empathy": "character_16/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_17",
+      "name": "Мэй",
+      "visual_reference": "длинные зеленоватые волосы",
+      "fictional_hook": "художница, внимательна к тишине",
+      "source_folder": "character_17",
+      "assets": {
+        "neutral": "character_17/01_neutral.webp",
+        "joy": "character_17/02_joy.webp",
+        "surprise": "character_17/03_surprise.webp",
+        "sadness": "character_17/04_sadness.webp",
+        "anger": "character_17/05_anger.webp",
+        "confusion": "character_17/06_confusion.webp",
+        "skepticism": "character_17/07_skepticism.webp",
+        "nervous": "character_17/08_nervous.webp",
+        "confidence": "character_17/09_confidence.webp",
+        "annoyance": "character_17/10_annoyance.webp",
+        "thoughtful": "character_17/11_thoughtful.webp",
+        "empathy": "character_17/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_18",
+      "name": "Зоя",
+      "visual_reference": "красное каре, красная водолазка",
+      "fictional_hook": "пишет городские заметки",
+      "source_folder": "character_18",
+      "assets": {
+        "neutral": "character_18/01_neutral.webp",
+        "joy": "character_18/02_joy.webp",
+        "surprise": "character_18/03_surprise.webp",
+        "sadness": "character_18/04_sadness.webp",
+        "anger": "character_18/05_anger.webp",
+        "confusion": "character_18/06_confusion.webp",
+        "skepticism": "character_18/07_skepticism.webp",
+        "nervous": "character_18/08_nervous.webp",
+        "confidence": "character_18/09_confidence.webp",
+        "annoyance": "character_18/10_annoyance.webp",
+        "thoughtful": "character_18/11_thoughtful.webp",
+        "empathy": "character_18/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_19",
+      "name": "Рада",
+      "visual_reference": "кудри, тёмная куртка, очки",
+      "fictional_hook": "увлекается музыкой и уличной фотографией",
+      "source_folder": "character_19",
+      "assets": {
+        "neutral": "character_19/01_neutral.webp",
+        "joy": "character_19/02_joy.webp",
+        "surprise": "character_19/03_surprise.webp",
+        "sadness": "character_19/04_sadness.webp",
+        "anger": "character_19/05_anger.webp",
+        "confusion": "character_19/06_confusion.webp",
+        "skepticism": "character_19/07_skepticism.webp",
+        "nervous": "character_19/08_nervous.webp",
+        "confidence": "character_19/09_confidence.webp",
+        "annoyance": "character_19/10_annoyance.webp",
+        "thoughtful": "character_19/11_thoughtful.webp",
+        "empathy": "character_19/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_20",
+      "name": "Лина",
+      "visual_reference": "очки, объёмный пуховик",
+      "fictional_hook": "часто организует поездки друзей",
+      "source_folder": "character_20",
+      "assets": {
+        "neutral": "character_20/01_neutral.webp",
+        "joy": "character_20/02_joy.webp",
+        "surprise": "character_20/03_surprise.webp",
+        "sadness": "character_20/04_sadness.webp",
+        "anger": "character_20/05_anger.webp",
+        "confusion": "character_20/06_confusion.webp",
+        "skepticism": "character_20/07_skepticism.webp",
+        "nervous": "character_20/08_nervous.webp",
+        "confidence": "character_20/09_confidence.webp",
+        "annoyance": "character_20/10_annoyance.webp",
+        "thoughtful": "character_20/11_thoughtful.webp",
+        "empathy": "character_20/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_21",
+      "name": "Юна",
+      "visual_reference": "два пучка, оливковый комплект",
+      "fictional_hook": "придумывает оформление событий",
+      "source_folder": "character_21",
+      "assets": {
+        "neutral": "character_21/01_neutral.webp",
+        "joy": "character_21/02_joy.webp",
+        "surprise": "character_21/03_surprise.webp",
+        "sadness": "character_21/04_sadness.webp",
+        "anger": "character_21/05_anger.webp",
+        "confusion": "character_21/06_confusion.webp",
+        "skepticism": "character_21/07_skepticism.webp",
+        "nervous": "character_21/08_nervous.webp",
+        "confidence": "character_21/09_confidence.webp",
+        "annoyance": "character_21/10_annoyance.webp",
+        "thoughtful": "character_21/11_thoughtful.webp",
+        "empathy": "character_21/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_22",
+      "name": "Тина",
+      "visual_reference": "два пучка, розовый комплект",
+      "fictional_hook": "играет в настольные игры",
+      "source_folder": "character_22",
+      "assets": {
+        "neutral": "character_22/01_neutral.webp",
+        "joy": "character_22/02_joy.webp",
+        "surprise": "character_22/03_surprise.webp",
+        "sadness": "character_22/04_sadness.webp",
+        "anger": "character_22/05_anger.webp",
+        "confusion": "character_22/06_confusion.webp",
+        "skepticism": "character_22/07_skepticism.webp",
+        "nervous": "character_22/08_nervous.webp",
+        "confidence": "character_22/09_confidence.webp",
+        "annoyance": "character_22/10_annoyance.webp",
+        "thoughtful": "character_22/11_thoughtful.webp",
+        "empathy": "character_22/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_23",
+      "name": "Поля",
+      "visual_reference": "оранжевые волосы, яркие очки",
+      "fictional_hook": "разрабатывает афиши и стикеры",
+      "source_folder": "character_23",
+      "assets": {
+        "neutral": "character_23/01_neutral.webp",
+        "joy": "character_23/02_joy.webp",
+        "surprise": "character_23/03_surprise.webp",
+        "sadness": "character_23/04_sadness.webp",
+        "anger": "character_23/05_anger.webp",
+        "confusion": "character_23/06_confusion.webp",
+        "skepticism": "character_23/07_skepticism.webp",
+        "nervous": "character_23/08_nervous.webp",
+        "confidence": "character_23/09_confidence.webp",
+        "annoyance": "character_23/10_annoyance.webp",
+        "thoughtful": "character_23/11_thoughtful.webp",
+        "empathy": "character_23/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_24",
+      "name": "Саша",
+      "visual_reference": "две гульки, роликовые коньки",
+      "fictional_hook": "ходит на роллер-площадку",
+      "source_folder": "character_24",
+      "assets": {
+        "neutral": "character_24/01_neutral.webp",
+        "joy": "character_24/02_joy.webp",
+        "surprise": "character_24/03_surprise.webp",
+        "sadness": "character_24/04_sadness.webp",
+        "anger": "character_24/05_anger.webp",
+        "confusion": "character_24/06_confusion.webp",
+        "skepticism": "character_24/07_skepticism.webp",
+        "nervous": "character_24/08_nervous.webp",
+        "confidence": "character_24/09_confidence.webp",
+        "annoyance": "character_24/10_annoyance.webp",
+        "thoughtful": "character_24/11_thoughtful.webp",
+        "empathy": "character_24/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_25",
+      "name": "Нора",
+      "visual_reference": "длинные волосы, зелёная куртка",
+      "fictional_hook": "любит прогулки и скетчи",
+      "source_folder": "character_25",
+      "assets": {
+        "neutral": "character_25/01_neutral.webp",
+        "joy": "character_25/02_joy.webp",
+        "surprise": "character_25/03_surprise.webp",
+        "sadness": "character_25/04_sadness.webp",
+        "anger": "character_25/05_anger.webp",
+        "confusion": "character_25/06_confusion.webp",
+        "skepticism": "character_25/07_skepticism.webp",
+        "nervous": "character_25/08_nervous.webp",
+        "confidence": "character_25/09_confidence.webp",
+        "annoyance": "character_25/10_annoyance.webp",
+        "thoughtful": "character_25/11_thoughtful.webp",
+        "empathy": "character_25/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_26",
+      "name": "Рита",
+      "visual_reference": "хвост, спортивный костюм",
+      "fictional_hook": "ходит в зал, предпочитает свой темп",
+      "source_folder": "character_26",
+      "assets": {
+        "neutral": "character_26/01_neutral.webp",
+        "joy": "character_26/02_joy.webp",
+        "surprise": "character_26/03_surprise.webp",
+        "sadness": "character_26/04_sadness.webp",
+        "anger": "character_26/05_anger.webp",
+        "confusion": "character_26/06_confusion.webp",
+        "skepticism": "character_26/07_skepticism.webp",
+        "nervous": "character_26/08_nervous.webp",
+        "confidence": "character_26/09_confidence.webp",
+        "annoyance": "character_26/10_annoyance.webp",
+        "thoughtful": "character_26/11_thoughtful.webp",
+        "empathy": "character_26/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_27",
+      "name": "Эля",
+      "visual_reference": "розовые кудри, белое платье",
+      "fictional_hook": "занимается сценографией",
+      "source_folder": "character_27",
+      "assets": {
+        "neutral": "character_27/01_neutral.webp",
+        "joy": "character_27/02_joy.webp",
+        "surprise": "character_27/03_surprise.webp",
+        "sadness": "character_27/04_sadness.webp",
+        "anger": "character_27/05_anger.webp",
+        "confusion": "character_27/06_confusion.webp",
+        "skepticism": "character_27/07_skepticism.webp",
+        "nervous": "character_27/08_nervous.webp",
+        "confidence": "character_27/09_confidence.webp",
+        "annoyance": "character_27/10_annoyance.webp",
+        "thoughtful": "character_27/11_thoughtful.webp",
+        "empathy": "character_27/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_28",
+      "name": "Сима",
+      "visual_reference": "тёмные волосы, очки, зелёные брюки",
+      "fictional_hook": "ведёт чат участников арт-проекта",
+      "source_folder": "character_28",
+      "assets": {
+        "neutral": "character_28/01_neutral.webp",
+        "joy": "character_28/02_joy.webp",
+        "surprise": "character_28/03_surprise.webp",
+        "sadness": "character_28/04_sadness.webp",
+        "anger": "character_28/05_anger.webp",
+        "confusion": "character_28/06_confusion.webp",
+        "skepticism": "character_28/07_skepticism.webp",
+        "nervous": "character_28/08_nervous.webp",
+        "confidence": "character_28/09_confidence.webp",
+        "annoyance": "character_28/10_annoyance.webp",
+        "thoughtful": "character_28/11_thoughtful.webp",
+        "empathy": "character_28/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_29",
+      "name": "Люся",
+      "visual_reference": "красные волосы, красный комплект",
+      "fictional_hook": "отвечает за игры на встречах друзей",
+      "source_folder": "character_29",
+      "assets": {
+        "neutral": "character_29/01_neutral.webp",
+        "joy": "character_29/02_joy.webp",
+        "surprise": "character_29/03_surprise.webp",
+        "sadness": "character_29/04_sadness.webp",
+        "anger": "character_29/05_anger.webp",
+        "confusion": "character_29/06_confusion.webp",
+        "skepticism": "character_29/07_skepticism.webp",
+        "nervous": "character_29/08_nervous.webp",
+        "confidence": "character_29/09_confidence.webp",
+        "annoyance": "character_29/10_annoyance.webp",
+        "thoughtful": "character_29/11_thoughtful.webp",
+        "empathy": "character_29/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_30",
+      "name": "Ада",
+      "visual_reference": "фиолетовый пучок, жёлтый комплект",
+      "fictional_hook": "помогает новичкам на мастер-классах",
+      "source_folder": "character_30",
+      "assets": {
+        "neutral": "character_30/01_neutral.webp",
+        "joy": "character_30/02_joy.webp",
+        "surprise": "character_30/03_surprise.webp",
+        "sadness": "character_30/04_sadness.webp",
+        "anger": "character_30/05_anger.webp",
+        "confusion": "character_30/06_confusion.webp",
+        "skepticism": "character_30/07_skepticism.webp",
+        "nervous": "character_30/08_nervous.webp",
+        "confidence": "character_30/09_confidence.webp",
+        "annoyance": "character_30/10_annoyance.webp",
+        "thoughtful": "character_30/11_thoughtful.webp",
+        "empathy": "character_30/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    },
+    {
+      "id": "social_31",
+      "name": "Вита",
+      "visual_reference": "розово-сиреневые волосы, сиреневый костюм",
+      "fictional_hook": "участница йога-группы, любит растения",
+      "source_folder": "character_31",
+      "assets": {
+        "neutral": "character_31/01_neutral.webp",
+        "joy": "character_31/02_joy.webp",
+        "surprise": "character_31/03_surprise.webp",
+        "sadness": "character_31/04_sadness.webp",
+        "anger": "character_31/05_anger.webp",
+        "confusion": "character_31/06_confusion.webp",
+        "skepticism": "character_31/07_skepticism.webp",
+        "nervous": "character_31/08_nervous.webp",
+        "confidence": "character_31/09_confidence.webp",
+        "annoyance": "character_31/10_annoyance.webp",
+        "thoughtful": "character_31/11_thoughtful.webp",
+        "empathy": "character_31/12_empathy.webp"
+      },
+      "alpha_envelope": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "actual_sizes": [
+        [
+          362,
+          362
+        ]
+      ],
+      "pose": "standing",
+      "background": "transparent",
+      "notes": "Характер и мотивы определяются сценой; внешность не свидетельствует о намерениях."
+    }
+  ],
+  "asset_root": "assets/characters/social",
+  "fully_resolved_paths_in": "content/full_character_registry.json"
+}

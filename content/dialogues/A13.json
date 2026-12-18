@@ -1,0 +1,602 @@
+{
+  "schema_version": 1,
+  "id": "A13",
+  "chapter": 3,
+  "title": "Первый шаг — другой случай",
+  "type": "alternate",
+  "source_type": "original_fictional_scenario",
+  "source_id": null,
+  "status": "scripted_static_validated_not_runtime",
+  "difficulty": 3,
+  "goal": "Планирование",
+  "context": "План изучения языка неделю лежит в блокноте.",
+  "character_ids": [
+    "skater_joker",
+    "terminal"
+  ],
+  "scene": {
+    "focus": "skater_joker",
+    "cast": [
+      "skater_joker",
+      "terminal"
+    ],
+    "background": "neuro_lab",
+    "layout": "dialogue",
+    "entry_shot": "full_body",
+    "speaking_shot": "speaker_profile",
+    "reaction_shot": "speaker_profile",
+    "transition": "cut_or_220ms_crossfade",
+    "camera_policy": "fit_set_envelope",
+    "dialogue_overlay": "below_stage",
+    "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+  },
+  "entry": "start",
+  "skills": [
+    "Initiative",
+    "Decision Making",
+    "Cognitive Flexibility"
+  ],
+  "unlock_conditions": {
+    "all_of": [
+      "M13"
+    ],
+    "optional": true
+  },
+  "scoring": {
+    "weights": {
+      "understanding": 20,
+      "logic": 20,
+      "information": 20,
+      "clarity": 15,
+      "independence": 15,
+      "consequences": 10
+    },
+    "max_points": 6,
+    "points_note": "Игровые показатели решения, не личности; итог не зависит от эмоции NPC.",
+    "criterion_model": "Normalize each dimension by its max eligible decision-group points; apply weights. On incomplete paths show insufficient practice instead of 0 for unobserved criteria. Boss endings still use points/max_points.",
+    "criterion_max": {
+      "understanding": 2,
+      "logic": 2,
+      "information": 2,
+      "clarity": 2,
+      "independence": 2,
+      "consequences": 2
+    }
+  },
+  "timer": null,
+  "shuffle_choices": true,
+  "nodes": {
+    "start": {
+      "character": "skater_joker",
+      "emotion": "happy",
+      "line": "Хочешь знать язык? Окей, что сделаешь прямо сейчас?",
+      "choices": [
+        {
+          "id": "ask",
+          "text": "Что можно сделать за десять минут?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "rash",
+          "text": "Сначала найду безупречный учебник.",
+          "next": "jump",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "pause",
+          "text": "Секунду, мне нужно подумать.",
+          "next": "pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "full_body",
+        "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+        "background": "neuro_lab",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skater_joker",
+          "emotion": "happy"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "План изучения языка неделю лежит в блокноте."
+    },
+    "pause": {
+      "character": "skater_joker",
+      "emotion": "neutral",
+      "line": "Хорошо. Как хочешь продолжить?",
+      "choices": [
+        {
+          "id": "pause_verify",
+          "text": "Что можно сделать за десять минут?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "pause_exit",
+          "text": "Сейчас не готов продолжить. Вернусь к вопросу позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "full_body",
+        "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+        "background": "neuro_lab",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skater_joker",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "jump": {
+      "character": "skater_joker",
+      "emotion": "confused",
+      "line": "Подожди. Есть деталь, которую ты не учёл: Повторить пять знакомых слов и записать одну фразу.",
+      "choices": [
+        {
+          "id": "jump_repair",
+          "text": "Тогда пересмотрю первый ответ. Что можно сделать за десять минут?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "understanding": 1,
+            "information": 1
+          }
+        },
+        {
+          "id": "jump_keep",
+          "text": "Оставлю первоначальное решение, не буду проверять.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "jump_stop",
+          "text": "Поставлю решение на паузу.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "full_body",
+        "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+        "background": "neuro_lab",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skater_joker",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "evidence": {
+      "character": "skater_joker",
+      "emotion": "neutral",
+      "line": "Повторить пять знакомых слов и записать одну фразу.",
+      "choices": [
+        {
+          "id": "apply",
+          "text": "Сделаю пять карточек и одну фразу.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 2,
+            "clarity": 2
+          }
+        },
+        {
+          "id": "ignore",
+          "text": "Сначала найду безупречный учебник.",
+          "next": "misread",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "evidence_exit",
+          "text": "Пока не принимаю решение; сохраню выясненные условия.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "full_body",
+        "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+        "background": "neuro_lab",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skater_joker",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "misread": {
+      "character": "skater_joker",
+      "emotion": "suspicious",
+      "line": "Мы ещё не разобрали последствия. Одно слово не запоминается.",
+      "choices": [
+        {
+          "id": "misread_repair",
+          "text": "Учту это. Сделаю пять карточек и одну фразу.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "logic": 1,
+            "clarity": 1
+          }
+        },
+        {
+          "id": "misread_keep",
+          "text": "Не меняю решение.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "misread_exit",
+          "text": "Остановлюсь, пока не уверен в решении.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "full_body",
+        "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+        "background": "neuro_lab",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skater_joker",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "challenge": {
+      "character": "skater_joker",
+      "emotion": "suspicious",
+      "line": "Одно слово не запоминается.",
+      "choices": [
+        {
+          "id": "resolve",
+          "text": "Оставлю его на повтор завтра.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "resolve",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 2,
+            "consequences": 2
+          }
+        },
+        {
+          "id": "ignore_twist",
+          "text": "Оставлю прежнее решение, новую деталь учитывать не буду.",
+          "next": "reconsider",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "challenge_exit",
+          "text": "Возьму паузу или закончу разговор без нового обязательства.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "full_body",
+        "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+        "background": "neuro_lab",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skater_joker",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "reconsider": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Новая деталь влияет на решение. Маленький проверяемый шаг создаёт обратную связь.",
+      "choices": [
+        {
+          "id": "reconsider_repair",
+          "text": "Оставлю его на повтор завтра.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "independence": 1,
+            "consequences": 1
+          }
+        },
+        {
+          "id": "reconsider_keep",
+          "text": "Оставлю решение без изменения.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "reconsider_exit",
+          "text": "Сохраню ситуацию и вернусь позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "end_done": {
+      "character": "skater_joker",
+      "emotion": "happy",
+      "line": "Первое занятие завершено.",
+      "choices": [],
+      "direction": {
+        "shot": "full_body",
+        "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+        "background": "neuro_lab",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "skater_joker",
+          "emotion": "happy"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "resolved",
+      "report": {
+        "insight": "Маленький проверяемый шаг создаёт обратную связь.",
+        "observed": "Повторить пять знакомых слов и записать одну фразу.",
+        "new_information": "Одно слово не запоминается.",
+        "better_response": "Сделаю пять карточек и одну фразу.",
+        "resolution": "Оставлю его на повтор завтра.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Проверяемый итог: Первое занятие завершено.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_weak": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Разговор завершён до проверки важной детали.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "unresolved",
+      "report": {
+        "insight": "Маленький проверяемый шаг создаёт обратную связь.",
+        "observed": "Повторить пять знакомых слов и записать одну фразу.",
+        "new_information": "Одно слово не запоминается.",
+        "better_response": "Сделаю пять карточек и одну фразу.",
+        "resolution": "Оставлю его на повтор завтра.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Решение осталось без нужной проверки. Маленький проверяемый шаг создаёт обратную связь.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_exit": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Ты завершил разговор без нового обязательства.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "qualified_exit",
+      "report": {
+        "insight": "Маленький проверяемый шаг создаёт обратную связь.",
+        "observed": "Повторить пять знакомых слов и записать одну фразу.",
+        "new_information": "Одно слово не запоминается.",
+        "better_response": "Сделаю пять карточек и одну фразу.",
+        "resolution": "Оставлю его на повтор завтра.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Выход допустим; если цель требует данных, вернись к проверке позже.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    }
+  },
+  "visible_facts": [
+    {
+      "id": "context",
+      "text": "План изучения языка неделю лежит в блокноте."
+    }
+  ],
+  "hidden_facts": [
+    {
+      "id": "fact_1",
+      "text": "Повторить пять знакомых слов и записать одну фразу."
+    },
+    {
+      "id": "fact_2",
+      "text": "Одно слово не запоминается."
+    }
+  ],
+  "replay_variants": [
+    "M13"
+  ],
+  "max_decisions": 8,
+  "ending_policy": "resolved: complete; unresolved: replay; qualified_exit: complete if deliberate, no mastery bonus; partial: complete with reflection suggestion",
+  "progression": {
+    "xp_cap": 60,
+    "award": "max(0, new_best_xp - previously_awarded_xp), no rewards for repeated same score",
+    "skill_update": "Record rubric evidence for these skills. No personality diagnosis.",
+    "completion_status": {
+      "resolved": "complete",
+      "partial": "complete_with_review",
+      "unresolved": "replay_recommended",
+      "qualified_exit": "closed_without_commitment; unlock only if deliberate goal addressed; user may replay freely"
+    }
+  }
+}

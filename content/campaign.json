@@ -1,0 +1,1156 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "title": "THE BEGINNING",
+      "character": "friendly",
+      "background": "silver_studio",
+      "boss": {
+        "id": "B01",
+        "title": "THE MIRROR",
+        "outline": "Пять ходов: реакция, уточнение, решение, новая информация, пересмотр. Friendly, Joker и Analyst проверяют приоритеты и факты.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B01.json"
+      }
+    },
+    {
+      "id": 2,
+      "title": "CHUTZPAH",
+      "character": "opportunist",
+      "background": "white_studio",
+      "boss": {
+        "id": "B02",
+        "title": "THE CROWD",
+        "outline": "Пять NPC, мнение большинства, авторитет, лесть; выяснить условия и решить независимо, допускается согласие с группой.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B02.json"
+      }
+    },
+    {
+      "id": 3,
+      "title": "ACTION",
+      "character": "joker",
+      "background": "pink_studio",
+      "boss": {
+        "id": "B03",
+        "title": "THE LOOP",
+        "outline": "Небольшой проект: критика, ошибки, изменение требований, соблазн начать заново. Довести согласованный результат.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B03.json"
+      }
+    },
+    {
+      "id": 4,
+      "title": "PILPUL",
+      "character": "analyst",
+      "background": "blue_glass",
+      "boss": {
+        "id": "B04",
+        "title": "THE PARADOX",
+        "outline": "Восьмиходовой спор: меняющиеся определения, сильные доводы, ошибки. Признать верное, выявить противоречия.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B04.json"
+      }
+    },
+    {
+      "id": 5,
+      "title": "SOCIAL CHESS",
+      "character": "opportunist",
+      "background": "amber_room",
+      "boss": {
+        "id": "B05",
+        "title": "THE DEAL",
+        "outline": "Три стороны с разными интересами; выяснить ограничения, предложить условия, выбрать соглашение или обоснованный отказ.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B05.json"
+      }
+    },
+    {
+      "id": 6,
+      "title": "DARK PATTERNS",
+      "character": "mask",
+      "background": "black_stage",
+      "boss": {
+        "id": "B06",
+        "title": "THE MASK",
+        "outline": "Десять ходов: лесть, спорные сведения, давление и обвинения. Проверять факты, журнал, задавать вопросы или выйти. Разбор приёмов после прохождения.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B06.json"
+      }
+    },
+    {
+      "id": 7,
+      "title": "THE OBSERVER",
+      "character": "skeptic",
+      "background": "silver_studio",
+      "boss": {
+        "id": "B07",
+        "title": "WHO IS WHO?",
+        "outline": "Шесть NPC, противоречивые сведения: восстановить факты, различить ошибку и обман, калибровать уверенность.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B07.json"
+      }
+    },
+    {
+      "id": 8,
+      "title": "SEINFELD",
+      "character": "joker",
+      "background": "white_studio",
+      "boss": {
+        "id": "B08",
+        "title": "THE CONVERSATION",
+        "outline": "Свободная беседа с четырьмя NPC: интересные вопросы, юмор, слушание, ясность, собственная позиция.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B08.json"
+      }
+    },
+    {
+      "id": 9,
+      "title": "LARRY DAVID",
+      "character": "paradox",
+      "background": "graphite",
+      "boss": {
+        "id": "B09",
+        "title": "THE UNWRITTEN RULE",
+        "outline": "Восемь ходов: негласные правила, ожидания, личные предпочтения; выбрать, какие конфликты существенны.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B09.json"
+      }
+    },
+    {
+      "id": 10,
+      "title": "MASTERY",
+      "character": "trickster",
+      "background": "final_stage",
+      "boss": {
+        "id": "B10",
+        "title": "THE GAME OF MASKS",
+        "outline": "Около 20 ходов: совместный проект, знакомство, цель, переговоры, предложения, новые факты, давление, спор, изменение условий, решение, последствия. 9 исходных NPC; новых подключать в альтернативных прохождениях.",
+        "status": "scripted_static_validated_not_runtime",
+        "dialogue_path": "content/dialogues/B10.json"
+      }
+    }
+  ],
+  "missions": [
+    {
+      "id": "M01",
+      "chapter": 1,
+      "title": "Автопилот",
+      "character": "friendly",
+      "background": "silver_studio",
+      "setup": "Friendly: Ты можешь мне помочь прямо сейчас? Это всего на несколько минут.",
+      "flow": "Согласиться; уточнить задачу; обозначить занятость. Открывается факт: просьба займёт два часа. Разрешить пересмотр.",
+      "skill": "Автоматическое согласие",
+      "alternate": {
+        "id": "A01",
+        "setup": "Неожиданный звонок с просьбой изменить планы.",
+        "dialogue_path": "content/dialogues/A01.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M01.json"
+    },
+    {
+      "id": "M02",
+      "chapter": 1,
+      "title": "Чужая оценка",
+      "character": "friendly",
+      "background": "silver_studio",
+      "setup": "Friendly: По-моему, у тебя ничего не получится.",
+      "flow": "Запросить основания; отделить мнение от прогноза. В одной ветке критика обоснована, в другой нет.",
+      "skill": "Анализ критики",
+      "alternate": {
+        "id": "A02",
+        "setup": "Знакомый высмеивает новую идею.",
+        "dialogue_path": "content/dialogues/A02.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M02.json"
+    },
+    {
+      "id": "M03",
+      "chapter": 1,
+      "title": "Импульс",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Joker: Серьёзно? Ты даже этого не понимаешь?",
+      "flow": "Выбрать реакцию: оправдание, ответный выпад, уточнение мысли, игнорирование. Показать последствия.",
+      "skill": "Контроль импульса",
+      "alternate": {
+        "id": "A03",
+        "setup": "Насмешка в групповом чате.",
+        "dialogue_path": "content/dialogues/A03.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M03.json"
+    },
+    {
+      "id": "M04",
+      "chapter": 1,
+      "title": "Что я знаю?",
+      "character": "analyst",
+      "background": "blue_glass",
+      "setup": "Два персонажа дают противоречащие версии истории.",
+      "flow": "Разложить карточки: факт, утверждение, предположение, неизвестное. Новый факт требует пересмотра.",
+      "skill": "Метакогниция",
+      "alternate": {
+        "id": "A04",
+        "setup": "Противоречивые отзывы о третьем человеке.",
+        "dialogue_path": "content/dialogues/A04.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M04.json"
+    },
+    {
+      "id": "M05",
+      "chapter": 1,
+      "title": "Неопределённость",
+      "character": "friendly",
+      "background": "silver_studio",
+      "setup": "Friendly перестаёт отвечать на сообщения.",
+      "flow": "Предложить альтернативы: занят, забыл, расстроен, нет интереса, техническая проблема. Оценить уверенность.",
+      "skill": "Неопределённость",
+      "alternate": {
+        "id": "A05",
+        "setup": "Неожиданная отмена встречи.",
+        "dialogue_path": "content/dialogues/A05.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M05.json"
+    },
+    {
+      "id": "M06",
+      "chapter": 1,
+      "title": "Мои приоритеты",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Три несовместимых предложения от NPC.",
+      "flow": "Определить собственную цель, выбрать действие и объяснить критерий.",
+      "skill": "Самостоятельность",
+      "alternate": {
+        "id": "A06",
+        "setup": "Чужие ожидания против собственного проекта.",
+        "dialogue_path": "content/dialogues/A06.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M06.json"
+    },
+    {
+      "id": "M07",
+      "chapter": 2,
+      "title": "Слово «нет»",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Opportunist: Ну что тебе стоит? Просто сделай это.",
+      "flow": "Короткий отказ, отказ с причиной или встречное предложение. NPC повторяет просьбу на втором и третьем ходе.",
+      "skill": "Границы",
+      "alternate": {
+        "id": "A07",
+        "setup": "Навязчивое приглашение.",
+        "dialogue_path": "content/dialogues/A07.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M07.json"
+    },
+    {
+      "id": "M08",
+      "chapter": 2,
+      "title": "Право спросить",
+      "character": "analyst",
+      "background": "blue_glass",
+      "setup": "Analyst объясняет сложное, остальные делают вид, что поняли.",
+      "flow": "Задать уточняющий вопрос; выясняется, что другие тоже не поняли.",
+      "skill": "Социальная смелость",
+      "alternate": {
+        "id": "A08",
+        "setup": "Непонятное условие общего проекта.",
+        "dialogue_path": "content/dialogues/A08.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M08.json"
+    },
+    {
+      "id": "M09",
+      "chapter": 2,
+      "title": "Несогласие",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Opportunist: Все здесь согласны со мной. Один ты споришь.",
+      "flow": "Изложить основания; ответить на «мы все ошибаемся?»; большинство не определяет истину.",
+      "skill": "Независимость",
+      "alternate": {
+        "id": "A09",
+        "setup": "Спор о популярном фильме.",
+        "dialogue_path": "content/dialogues/A09.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M09.json"
+    },
+    {
+      "id": "M10",
+      "chapter": 2,
+      "title": "Просьба",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Opportunist: Почему мы должны согласиться?",
+      "flow": "Сформулировать просьбу, её основания и принять возможность отказа.",
+      "skill": "Инициатива",
+      "alternate": {
+        "id": "A10",
+        "setup": "Запрос помощи или обратной связи.",
+        "dialogue_path": "content/dialogues/A10.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M10.json"
+    },
+    {
+      "id": "M11",
+      "chapter": 2,
+      "title": "Авторитет",
+      "character": "analyst",
+      "background": "blue_glass",
+      "setup": "Analyst: Я занимаюсь этим дольше тебя. Просто доверься опыту.",
+      "flow": "Уважать опыт, проверить основания. В разных ветках эксперт прав или ошибается.",
+      "skill": "Проверка аргументов",
+      "alternate": {
+        "id": "A11",
+        "setup": "Опытный участник предлагает сомнительное решение.",
+        "dialogue_path": "content/dialogues/A11.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M11.json"
+    },
+    {
+      "id": "M12",
+      "chapter": 2,
+      "title": "Неловкость",
+      "character": "charmer",
+      "background": "white_studio",
+      "setup": "Charmer: Все ждут, что ты скажешь что-нибудь интересное.",
+      "flow": "Ответить просто, отказаться от выступления либо сменить тему. Не искать одобрения любой ценой.",
+      "skill": "Выдержка",
+      "alternate": {
+        "id": "A12",
+        "setup": "Неожиданная пауза при знакомстве.",
+        "dialogue_path": "content/dialogues/A12.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M12.json"
+    },
+    {
+      "id": "M13",
+      "chapter": 3,
+      "title": "Первый шаг",
+      "character": "terminal",
+      "background": "terminal_dark",
+      "setup": "Terminal: Есть цель, но нет выполненного действия.",
+      "flow": "Разбить цель на шаги. Например открыть музыкальный проект и создать один фрагмент.",
+      "skill": "Планирование",
+      "alternate": {
+        "id": "A13",
+        "setup": "Начать изучение языка.",
+        "dialogue_path": "content/dialogues/A13.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M13.json"
+    },
+    {
+      "id": "M14",
+      "chapter": 3,
+      "title": "Перфекционист",
+      "character": "skeptic",
+      "background": "black_stage",
+      "setup": "Skeptic: Это ещё недостаточно хорошо.",
+      "flow": "Определить критерий готовности и момент проверки первой версии.",
+      "skill": "Инициатива",
+      "alternate": {
+        "id": "A14",
+        "setup": "Незавершённый дизайн приложения.",
+        "dialogue_path": "content/dialogues/A14.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M14.json"
+    },
+    {
+      "id": "M15",
+      "chapter": 3,
+      "title": "Если — то",
+      "character": "impulse",
+      "background": "white_studio",
+      "setup": "Привычное препятствие мешает начать.",
+      "flow": "Составить план если–то; в следующем эпизоде препятствие возникает.",
+      "skill": "Намерение к действию",
+      "alternate": {
+        "id": "A15",
+        "setup": "Отложенная учебная задача.",
+        "dialogue_path": "content/dialogues/A15.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M15.json"
+    },
+    {
+      "id": "M16",
+      "chapter": 3,
+      "title": "Неудачная попытка",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Joker: Ну и результат. Стоило вообще начинать?",
+      "flow": "Разобрать причину; повторить, изменить метод или отказаться от неподходящей цели.",
+      "skill": "Устойчивость",
+      "alternate": {
+        "id": "A16",
+        "setup": "Неудачный творческий эксперимент.",
+        "dialogue_path": "content/dialogues/A16.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M16.json"
+    },
+    {
+      "id": "M17",
+      "chapter": 3,
+      "title": "Новый опыт",
+      "character": "skater_joker",
+      "background": "neuro_lab",
+      "setup": "Три незнакомых безопасных занятия.",
+      "flow": "Выбрать одно, записать ожидания и сравнить с результатом.",
+      "skill": "Любознательность",
+      "alternate": {
+        "id": "A17",
+        "setup": "Новый метод обучения.",
+        "dialogue_path": "content/dialogues/A17.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M17.json"
+    },
+    {
+      "id": "M18",
+      "chapter": 3,
+      "title": "Противоречивые цели",
+      "character": "friendly",
+      "background": "silver_studio",
+      "setup": "Friendly предлагает отдых, Analyst обучение, Opportunist проект.",
+      "flow": "Распределить время с учётом здоровья, обязательств и ресурсов.",
+      "skill": "Приоритеты",
+      "alternate": {
+        "id": "A18",
+        "setup": "Планирование перегруженной недели.",
+        "dialogue_path": "content/dialogues/A18.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M18.json"
+    },
+    {
+      "id": "M19",
+      "chapter": 4,
+      "title": "Ложная дилемма",
+      "character": "analyst",
+      "background": "blue_glass",
+      "setup": "Analyst: Либо ты полностью поддерживаешь мою идею, либо против неё.",
+      "flow": "Найти третью возможность: поддержать цель, но не метод.",
+      "skill": "Логика",
+      "alternate": {
+        "id": "A19",
+        "setup": "Два якобы единственных решения.",
+        "dialogue_path": "content/dialogues/A19.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M19.json"
+    },
+    {
+      "id": "M20",
+      "chapter": 4,
+      "title": "Подмена тезиса",
+      "character": "analyst",
+      "background": "blue_glass",
+      "setup": "Игрок: Мне не нравится решение. Analyst: Тебе вообще ничего не нравится.",
+      "flow": "Сопоставить исходный и подменённый тезис.",
+      "skill": "Аргументация",
+      "alternate": {
+        "id": "A20",
+        "setup": "Критика идеи превращена в критику проекта.",
+        "dialogue_path": "content/dialogues/A20.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M20.json"
+    },
+    {
+      "id": "M21",
+      "chapter": 4,
+      "title": "Скрытая предпосылка",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Opportunist: Если ты компетентен, зачем дополнительная проверка?",
+      "flow": "Обнаружить необоснованную связь компетентности и отказа от проверки.",
+      "skill": "Предпосылки",
+      "alternate": {
+        "id": "A21",
+        "setup": "Сомнение объявляется неуверенностью.",
+        "dialogue_path": "content/dialogues/A21.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M21.json"
+    },
+    {
+      "id": "M22",
+      "chapter": 4,
+      "title": "Контрпример",
+      "character": "skeptic",
+      "background": "black_stage",
+      "setup": "Skeptic: Все успешные люди обладают одним качеством.",
+      "flow": "Найти контрпример среди вымышленных биографий, уточнить обобщение.",
+      "skill": "Логика",
+      "alternate": {
+        "id": "A22",
+        "setup": "Чрезмерное обобщение о поведении.",
+        "dialogue_path": "content/dialogues/A22.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M22.json"
+    },
+    {
+      "id": "M23",
+      "chapter": 4,
+      "title": "Двойной стандарт",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Opportunist оправдывает своё опоздание, но осуждает такое же чужое.",
+      "flow": "Сравнить критерии и обстоятельства.",
+      "skill": "Последовательность",
+      "alternate": {
+        "id": "A23",
+        "setup": "Разные требования к участникам команды.",
+        "dialogue_path": "content/dialogues/A23.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M23.json"
+    },
+    {
+      "id": "M24",
+      "chapter": 4,
+      "title": "THE OTHER SIDE",
+      "character": "paradox",
+      "background": "graphite",
+      "setup": "Terminal меняет роль игрока в споре.",
+      "flow": "Представить сильную версию обеих сторон и условия их правоты.",
+      "skill": "Гибкость",
+      "alternate": {
+        "id": "A24",
+        "setup": "Свобода творчества против строгих правил.",
+        "dialogue_path": "content/dialogues/A24.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M24.json"
+    },
+    {
+      "id": "M25",
+      "chapter": 5,
+      "title": "Слова и интересы",
+      "character": "charmer",
+      "background": "white_studio",
+      "setup": "Charmer: Я предлагаю это исключительно ради твоего блага.",
+      "flow": "Выяснить выгоду персонажа; не считать личный интерес доказательством обмана.",
+      "skill": "Интересы",
+      "alternate": {
+        "id": "A25",
+        "setup": "Участник команды предлагает выгодное ему решение.",
+        "dialogue_path": "content/dialogues/A25.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M25.json"
+    },
+    {
+      "id": "M26",
+      "chapter": 5,
+      "title": "Переговорная позиция",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Opportunist: Это единственные условия.",
+      "flow": "Уточнить ограничения и альтернативы; встречное предложение, соглашение либо отказ.",
+      "skill": "Переговоры",
+      "alternate": {
+        "id": "A26",
+        "setup": "Цена виртуального предмета.",
+        "dialogue_path": "content/dialogues/A26.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M26.json"
+    },
+    {
+      "id": "M27",
+      "chapter": 5,
+      "title": "Убедительная подача",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Одна идея для Analyst, Friendly и Skeptic.",
+      "flow": "Адаптировать под факты, удобство взаимодействия и ограничения без искажения сведений.",
+      "skill": "Убеждение",
+      "alternate": {
+        "id": "A27",
+        "setup": "Презентация проекта разным участникам.",
+        "dialogue_path": "content/dialogues/A27.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M27.json"
+    },
+    {
+      "id": "M28",
+      "chapter": 5,
+      "title": "Инициатива в разговоре",
+      "character": "charmer",
+      "background": "white_studio",
+      "setup": "Charmer постоянно меняет предмет обсуждения.",
+      "flow": "Вернуться к первоначальному вопросу и проверить, получен ли ответ.",
+      "skill": "Ведение разговора",
+      "alternate": {
+        "id": "A28",
+        "setup": "Существенное условие переговоров остаётся неясным.",
+        "dialogue_path": "content/dialogues/A28.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M28.json"
+    },
+    {
+      "id": "M29",
+      "chapter": 5,
+      "title": "Сильная позиция",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Opportunist: Без моего предложения ничего не останется.",
+      "flow": "Проверить реальные альтернативы и ограничения.",
+      "skill": "Стратегия",
+      "alternate": {
+        "id": "A29",
+        "setup": "Несколько способов достижения одной цели.",
+        "dialogue_path": "content/dialogues/A29.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M29.json"
+    },
+    {
+      "id": "M30",
+      "chapter": 5,
+      "title": "Репутация",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Немедленная выгода конфликтует с прежним соглашением.",
+      "flow": "Оценить последствия через 1, 3, 10 ходов.",
+      "skill": "Последствия",
+      "alternate": {
+        "id": "A30",
+        "setup": "Конкуренция за ресурсы.",
+        "dialogue_path": "content/dialogues/A30.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M30.json"
+    },
+    {
+      "id": "M31",
+      "chapter": 6,
+      "title": "Лесть",
+      "character": "trickster",
+      "background": "final_stage",
+      "setup": "Trickster: Ты гораздо умнее остальных. Уверен, ты согласишься.",
+      "flow": "Отделить комплимент от условий; раскрыть дополнительные условия.",
+      "skill": "Распознавание лести",
+      "alternate": {
+        "id": "A31",
+        "setup": "Предложение присоединиться к избранной группе.",
+        "dialogue_path": "content/dialogues/A31.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M31.json"
+    },
+    {
+      "id": "M32",
+      "chapter": 6,
+      "title": "Чувство вины",
+      "character": "friendly",
+      "background": "silver_studio",
+      "setup": "Friendly: После всего, что я для тебя сделал, ты не можешь выполнить мелочь?",
+      "flow": "Различить благодарность и нынешние обязательства.",
+      "skill": "Распознавание давления",
+      "alternate": {
+        "id": "A32",
+        "setup": "Отказ связывают с отсутствием дружбы.",
+        "dialogue_path": "content/dialogues/A32.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M32.json"
+    },
+    {
+      "id": "M33",
+      "chapter": 6,
+      "title": "Ложная срочность",
+      "character": "opportunist",
+      "background": "amber_room",
+      "setup": "Opportunist: Решай сейчас, иначе предложение исчезнет.",
+      "flow": "Уточнить происхождение ограничения; таймер необязательный, проверить реальность дедлайна.",
+      "skill": "Проверка срочности",
+      "alternate": {
+        "id": "A33",
+        "setup": "Срочная виртуальная покупка.",
+        "dialogue_path": "content/dialogues/A33.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M33.json"
+    },
+    {
+      "id": "M34",
+      "chapter": 6,
+      "title": "Подмена реальности",
+      "character": "mask",
+      "background": "black_stage",
+      "setup": "Mask: Я никогда этого не говорил. Ты неправильно запомнил.",
+      "flow": "Сопоставить журнал. В одном случае отрицание, в другом недопонимание.",
+      "skill": "Проверка событий",
+      "alternate": {
+        "id": "A34",
+        "setup": "Спор о прежней договорённости.",
+        "dialogue_path": "content/dialogues/A34.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M34.json"
+    },
+    {
+      "id": "M35",
+      "chapter": 6,
+      "title": "Провокация",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Joker: Ты просто боишься признать, что проиграл.",
+      "flow": "Отделить аргумент от выпада, вернуть тему или закончить разговор.",
+      "skill": "Выдержка",
+      "alternate": {
+        "id": "A35",
+        "setup": "Насмешки после отказа.",
+        "dialogue_path": "content/dialogues/A35.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M35.json"
+    },
+    {
+      "id": "M36",
+      "chapter": 6,
+      "title": "Переворот ответственности",
+      "character": "mask",
+      "background": "black_stage",
+      "setup": "Mask: Теперь виноватым выставляют меня? Ты всё начал.",
+      "flow": "Восстановить хронологию, разделить ответственность за отдельные действия.",
+      "skill": "Анализ ответственности",
+      "alternate": {
+        "id": "A36",
+        "setup": "Конфликт о невыполненном обещании.",
+        "dialogue_path": "content/dialogues/A36.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M36.json"
+    },
+    {
+      "id": "M37",
+      "chapter": 7,
+      "title": "Слова против поступков",
+      "character": "mask",
+      "background": "black_stage",
+      "setup": "Mask: Главное — выполнять обещания.",
+      "flow": "Сопоставить историю договорённостей с заявленным принципом.",
+      "skill": "Наблюдение",
+      "alternate": {
+        "id": "A37",
+        "setup": "Заявленная беспристрастность и разные решения.",
+        "dialogue_path": "content/dialogues/A37.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M37.json"
+    },
+    {
+      "id": "M38",
+      "chapter": 7,
+      "title": "Недостающая информация",
+      "character": "skeptic",
+      "background": "black_stage",
+      "setup": "Два NPC обвиняют друг друга в срыве дела.",
+      "flow": "Запросить сообщения, условия, последовательность вместо немедленного обвинения.",
+      "skill": "Проверка",
+      "alternate": {
+        "id": "A38",
+        "setup": "Известна только одна версия конфликта.",
+        "dialogue_path": "content/dialogues/A38.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M38.json"
+    },
+    {
+      "id": "M39",
+      "chapter": 7,
+      "title": "Обман или волнение?",
+      "character": "friendly",
+      "background": "silver_studio",
+      "setup": "Friendly запинается, нервничает и отводит взгляд.",
+      "flow": "Не считать мимику доказательством; раскрыть разные причины.",
+      "skill": "Калибровка",
+      "alternate": {
+        "id": "A39",
+        "setup": "Уверенный обаятельный собеседник сообщает неверные сведения.",
+        "dialogue_path": "content/dialogues/A39.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M39.json"
+    },
+    {
+      "id": "M40",
+      "chapter": 7,
+      "title": "Одна история — три личности",
+      "character": "paradox",
+      "background": "graphite",
+      "setup": "Одинаковый поступок, разные причины.",
+      "flow": "Создать альтернативные гипотезы и вопросы для проверки.",
+      "skill": "Анализ",
+      "alternate": {
+        "id": "A40",
+        "setup": "Три объяснения внезапного отказа.",
+        "dialogue_path": "content/dialogues/A40.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M40.json"
+    },
+    {
+      "id": "M41",
+      "chapter": 7,
+      "title": "Слепая зона",
+      "character": "spiked_knight_analyst",
+      "background": "blue_glass",
+      "setup": "Неприятный NPC приводит верный довод, симпатичный ошибается.",
+      "flow": "Оценить аргумент независимо от симпатии.",
+      "skill": "Интеллектуальная честность",
+      "alternate": {
+        "id": "A41",
+        "setup": "Неприятный критик и ошибающийся советчик.",
+        "dialogue_path": "content/dialogues/A41.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M41.json"
+    },
+    {
+      "id": "M42",
+      "chapter": 7,
+      "title": "Прогноз поведения",
+      "character": "skeptic",
+      "background": "black_stage",
+      "setup": "Серия решений одного NPC.",
+      "flow": "Спрогнозировать ход, получить новое обстоятельство, скорректировать прогноз.",
+      "skill": "Вероятностное мышление",
+      "alternate": {
+        "id": "A42",
+        "setup": "Переговоры с изменившимися условиями.",
+        "dialogue_path": "content/dialogues/A42.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M42.json"
+    },
+    {
+      "id": "M43",
+      "chapter": 8,
+      "title": "Наблюдение",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Joker: Что здесь происходит такого, чего другие не замечают?",
+      "flow": "Найти неочевидную деталь бытовой сцены.",
+      "skill": "Наблюдательность",
+      "alternate": {
+        "id": "A43",
+        "setup": "Абсурдная сцена в общественном месте.",
+        "dialogue_path": "content/dialogues/A43.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M43.json"
+    },
+    {
+      "id": "M44",
+      "chapter": 8,
+      "title": "Неожиданный ракурс",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Joker: Почему простые вещи превращают в церемонии?",
+      "flow": "Три перспективы; оригинальное наблюдение без копирования шуток.",
+      "skill": "Юмор",
+      "alternate": {
+        "id": "A44",
+        "setup": "Негласные правила переписки.",
+        "dialogue_path": "content/dialogues/A44.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M44.json"
+    },
+    {
+      "id": "M45",
+      "chapter": 8,
+      "title": "Искусство короткой речи",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Длинная фраза с лишними оправданиями.",
+      "flow": "Сократить до ясного смысла: Предлагаю попробовать другой подход.",
+      "skill": "Речь",
+      "alternate": {
+        "id": "A45",
+        "setup": "Сократить перегруженное объяснение.",
+        "dialogue_path": "content/dialogues/A45.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M45.json"
+    },
+    {
+      "id": "M46",
+      "chapter": 8,
+      "title": "Остроумный ответ",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Joker: Ты что, всегда настолько серьёзен?",
+      "flow": "Сравнить прямой, иронический, нейтральный ответ. Пример: Нет, это моя праздничная версия.",
+      "skill": "Остроумие",
+      "alternate": {
+        "id": "A46",
+        "setup": "Неожиданное замечание в беседе.",
+        "dialogue_path": "content/dialogues/A46.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M46.json"
+    },
+    {
+      "id": "M47",
+      "chapter": 8,
+      "title": "Собственный стандарт",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Analyst, Joker и Friendly дают несовместимые отзывы.",
+      "flow": "Определить назначение работы; отделить полезную критику от вкусов.",
+      "skill": "Независимость",
+      "alternate": {
+        "id": "A47",
+        "setup": "Отзывы о дизайне приложения.",
+        "dialogue_path": "content/dialogues/A47.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M47.json"
+    },
+    {
+      "id": "M48",
+      "chapter": 8,
+      "title": "PERSONA",
+      "character": "joker",
+      "background": "black_stage",
+      "setup": "Одна ситуация, разные стили общения.",
+      "flow": "Лаконичный, дипломатичный, аналитический, иронический, спокойный. Сравнить впечатление.",
+      "skill": "Самопрезентация",
+      "alternate": {
+        "id": "A48",
+        "setup": "Первое знакомство с группой.",
+        "dialogue_path": "content/dialogues/A48.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M48.json"
+    },
+    {
+      "id": "M49",
+      "chapter": 9,
+      "title": "Кто придумал правило?",
+      "character": "paradox",
+      "background": "graphite",
+      "setup": "Charmer: Так просто принято.",
+      "flow": "Выяснить цель, происхождение и последствия правила.",
+      "skill": "Социальные нормы",
+      "alternate": {
+        "id": "A49",
+        "setup": "Ожидание, которое никто не объясняет.",
+        "dialogue_path": "content/dialogues/A49.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M49.json"
+    },
+    {
+      "id": "M50",
+      "chapter": 9,
+      "title": "Необязательное одобрение",
+      "character": "friendly",
+      "background": "silver_studio",
+      "setup": "Friendly: Что о тебе подумают остальные?",
+      "flow": "Различить реальные последствия и воображаемое неодобрение.",
+      "skill": "Независимость",
+      "alternate": {
+        "id": "A50",
+        "setup": "Непопулярное личное предпочтение.",
+        "dialogue_path": "content/dialogues/A50.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M50.json"
+    },
+    {
+      "id": "M51",
+      "chapter": 9,
+      "title": "Принцип или упрямство?",
+      "character": "paradox",
+      "background": "graphite",
+      "setup": "Paradox: Ты придерживаешься позиции только потому, что уже высказал её?",
+      "flow": "Пересмотреть основания после изменения обстоятельств.",
+      "skill": "Гибкость",
+      "alternate": {
+        "id": "A51",
+        "setup": "Спор потерял первоначальное значение.",
+        "dialogue_path": "content/dialogues/A51.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M51.json"
+    },
+    {
+      "id": "M52",
+      "chapter": 9,
+      "title": "Цена маленького конфликта",
+      "character": "paradox",
+      "background": "graphite",
+      "setup": "NPC нарушает незначительную договорённость.",
+      "flow": "Сравнить разговор, игнорирование, границу или выход по цене и последствиям.",
+      "skill": "Стратегия",
+      "alternate": {
+        "id": "A52",
+        "setup": "Неприятная несущественная бытовая ситуация.",
+        "dialogue_path": "content/dialogues/A52.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M52.json"
+    },
+    {
+      "id": "M53",
+      "chapter": 9,
+      "title": "LARRY WAS WRONG",
+      "character": "paradox",
+      "background": "graphite",
+      "setup": "Герой уверен в правоте, но упускает обстоятельства.",
+      "flow": "Определить границу между независимостью и неспособностью слушать.",
+      "skill": "Самокритика",
+      "alternate": {
+        "id": "A53",
+        "setup": "Прямолинейность создаёт лишний конфликт.",
+        "dialogue_path": "content/dialogues/A53.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M53.json"
+    },
+    {
+      "id": "M54",
+      "chapter": 9,
+      "title": "Творческая независимость",
+      "character": "paradox",
+      "background": "graphite",
+      "setup": "Группа хочет привести уникальную идею к привычному формату.",
+      "flow": "Определить принципиальное, гибкое и альтернативы.",
+      "skill": "Переговоры",
+      "alternate": {
+        "id": "A54",
+        "setup": "Концепция творческого проекта.",
+        "dialogue_path": "content/dialogues/A54.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M54.json"
+    },
+    {
+      "id": "M55",
+      "chapter": 10,
+      "title": "Неизвестный собеседник",
+      "character": "trickster",
+      "background": "final_stage",
+      "setup": "Новый NPC, неизвестные интересы.",
+      "flow": "Вести разговор, задавать вопросы, строить проверяемые гипотезы.",
+      "skill": "Социальный анализ",
+      "alternate": {
+        "id": "A55",
+        "setup": "Похожая внешность, другие намерения.",
+        "dialogue_path": "content/dialogues/A55.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M55.json"
+    },
+    {
+      "id": "M56",
+      "chapter": 10,
+      "title": "Конфликт версий",
+      "character": "mask",
+      "background": "black_stage",
+      "setup": "Три участника, четыре версии: ошибка, сокрытие, неверная интерпретация.",
+      "flow": "Восстановить последовательность.",
+      "skill": "Расследование",
+      "alternate": {
+        "id": "A56",
+        "setup": "Участники переговоров знают разное.",
+        "dialogue_path": "content/dialogues/A56.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M56.json"
+    },
+    {
+      "id": "M57",
+      "chapter": 10,
+      "title": "Сильный оппонент",
+      "character": "skeptic",
+      "background": "black_stage",
+      "setup": "Skeptic замечает ошибки игрока.",
+      "flow": "Ответить на сильные аргументы и скорректировать позицию.",
+      "skill": "Диалектика",
+      "alternate": {
+        "id": "A57",
+        "setup": "Защита идеи с достоинствами и недостатками.",
+        "dialogue_path": "content/dialogues/A57.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M57.json"
+    },
+    {
+      "id": "M58",
+      "chapter": 10,
+      "title": "Несколько ходов вперёд",
+      "character": "trickster",
+      "background": "final_stage",
+      "setup": "Первое решение меняет возможности на третьем и пятом ходе.",
+      "flow": "Планировать, учитывать поздние последствия.",
+      "skill": "Стратегия",
+      "alternate": {
+        "id": "A58",
+        "setup": "Переговоры с меняющимися условиями.",
+        "dialogue_path": "content/dialogues/A58.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M58.json"
+    },
+    {
+      "id": "M59",
+      "chapter": 10,
+      "title": "Выбрать свои сражения",
+      "character": "trickster",
+      "background": "final_stage",
+      "setup": "Спор, проект, возможность и бессмысленный конфликт.",
+      "flow": "Распределить внимание по цели.",
+      "skill": "Приоритеты",
+      "alternate": {
+        "id": "A59",
+        "setup": "Конкуренция задач за время.",
+        "dialogue_path": "content/dialogues/A59.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M59.json"
+    },
+    {
+      "id": "M60",
+      "chapter": 10,
+      "title": "Кто ты?",
+      "character": "terminal_plush_ivory",
+      "background": "white_studio",
+      "setup": "Повтор ранних эпизодов без подсказок.",
+      "flow": "Сравнить нынешние и первоначальные решения, показать профиль игровых навыков.",
+      "skill": "Интеграция",
+      "alternate": {
+        "id": "A60",
+        "setup": "Новая версия ранних ситуаций.",
+        "dialogue_path": "content/dialogues/A60.json"
+      },
+      "status": "scripted_static_validated_not_runtime",
+      "dialogue_path": "content/dialogues/M60.json"
+    }
+  ]
+}

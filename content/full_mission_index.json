@@ -1,0 +1,1916 @@
+{
+  "mission_count": 229,
+  "scripted_count": 166,
+  "concept_count": 63,
+  "entries": [
+    {
+      "id": "M01",
+      "title": "Автопилот",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M01.json"
+    },
+    {
+      "id": "M02",
+      "title": "Чужая оценка",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M02.json"
+    },
+    {
+      "id": "M03",
+      "title": "Импульс",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M03.json"
+    },
+    {
+      "id": "M04",
+      "title": "Что я знаю?",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M04.json"
+    },
+    {
+      "id": "M05",
+      "title": "Неопределённость",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M05.json"
+    },
+    {
+      "id": "M06",
+      "title": "Мои приоритеты",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M06.json"
+    },
+    {
+      "id": "A01",
+      "title": "Автопилот — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A01.json"
+    },
+    {
+      "id": "A02",
+      "title": "Чужая оценка — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A02.json"
+    },
+    {
+      "id": "A03",
+      "title": "Импульс — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A03.json"
+    },
+    {
+      "id": "A04",
+      "title": "Что я знаю? — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A04.json"
+    },
+    {
+      "id": "A05",
+      "title": "Неопределённость — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A05.json"
+    },
+    {
+      "id": "A06",
+      "title": "Мои приоритеты — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A06.json"
+    },
+    {
+      "id": "B01",
+      "title": "THE MIRROR",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B01.json"
+    },
+    {
+      "id": "E01",
+      "title": "Доверие и просьба",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E01.json"
+    },
+    {
+      "id": "X01",
+      "title": "Домашний разбор",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X01.json"
+    },
+    {
+      "id": "X02",
+      "title": "Социальная усталость",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X02.json"
+    },
+    {
+      "id": "M07",
+      "title": "Слово «нет»",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M07.json"
+    },
+    {
+      "id": "M08",
+      "title": "Право спросить",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M08.json"
+    },
+    {
+      "id": "M09",
+      "title": "Несогласие",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M09.json"
+    },
+    {
+      "id": "M10",
+      "title": "Просьба",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M10.json"
+    },
+    {
+      "id": "M11",
+      "title": "Авторитет",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M11.json"
+    },
+    {
+      "id": "M12",
+      "title": "Неловкость",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M12.json"
+    },
+    {
+      "id": "A07",
+      "title": "Слово «нет» — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A07.json"
+    },
+    {
+      "id": "A08",
+      "title": "Право спросить — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A08.json"
+    },
+    {
+      "id": "A09",
+      "title": "Несогласие — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A09.json"
+    },
+    {
+      "id": "A10",
+      "title": "Просьба — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A10.json"
+    },
+    {
+      "id": "A11",
+      "title": "Авторитет — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A11.json"
+    },
+    {
+      "id": "A12",
+      "title": "Неловкость — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A12.json"
+    },
+    {
+      "id": "B02",
+      "title": "THE CROWD",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B02.json"
+    },
+    {
+      "id": "E02",
+      "title": "Авторитет и критерии",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E02.json"
+    },
+    {
+      "id": "X04",
+      "title": "Триба и давление",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X04.json"
+    },
+    {
+      "id": "X12",
+      "title": "Обычная жизнь",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X12.json"
+    },
+    {
+      "id": "M13",
+      "title": "Первый шаг",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M13.json"
+    },
+    {
+      "id": "M14",
+      "title": "Перфекционист",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M14.json"
+    },
+    {
+      "id": "M15",
+      "title": "Если — то",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M15.json"
+    },
+    {
+      "id": "M16",
+      "title": "Неудачная попытка",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M16.json"
+    },
+    {
+      "id": "M17",
+      "title": "Новый опыт",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M17.json"
+    },
+    {
+      "id": "M18",
+      "title": "Противоречивые цели",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M18.json"
+    },
+    {
+      "id": "A13",
+      "title": "Первый шаг — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A13.json"
+    },
+    {
+      "id": "A14",
+      "title": "Перфекционист — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A14.json"
+    },
+    {
+      "id": "A15",
+      "title": "Если — то — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A15.json"
+    },
+    {
+      "id": "A16",
+      "title": "Неудачная попытка — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A16.json"
+    },
+    {
+      "id": "A17",
+      "title": "Новый опыт — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A17.json"
+    },
+    {
+      "id": "A18",
+      "title": "Противоречивые цели — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A18.json"
+    },
+    {
+      "id": "B03",
+      "title": "THE LOOP",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B03.json"
+    },
+    {
+      "id": "E03",
+      "title": "Первая попытка",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E03.json"
+    },
+    {
+      "id": "X13",
+      "title": "Пробуй",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X13.json"
+    },
+    {
+      "id": "M19",
+      "title": "Ложная дилемма",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M19.json"
+    },
+    {
+      "id": "M20",
+      "title": "Подмена тезиса",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M20.json"
+    },
+    {
+      "id": "M21",
+      "title": "Скрытая предпосылка",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M21.json"
+    },
+    {
+      "id": "M22",
+      "title": "Контрпример",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M22.json"
+    },
+    {
+      "id": "M23",
+      "title": "Двойной стандарт",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M23.json"
+    },
+    {
+      "id": "M24",
+      "title": "THE OTHER SIDE",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M24.json"
+    },
+    {
+      "id": "A19",
+      "title": "Ложная дилемма — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A19.json"
+    },
+    {
+      "id": "A20",
+      "title": "Подмена тезиса — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A20.json"
+    },
+    {
+      "id": "A21",
+      "title": "Скрытая предпосылка — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A21.json"
+    },
+    {
+      "id": "A22",
+      "title": "Контрпример — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A22.json"
+    },
+    {
+      "id": "A23",
+      "title": "Двойной стандарт — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A23.json"
+    },
+    {
+      "id": "A24",
+      "title": "THE OTHER SIDE — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A24.json"
+    },
+    {
+      "id": "B04",
+      "title": "THE PARADOX",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B04.json"
+    },
+    {
+      "id": "E09",
+      "title": "Ответ до проверки",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E09.json"
+    },
+    {
+      "id": "M25",
+      "title": "Слова и интересы",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M25.json"
+    },
+    {
+      "id": "M26",
+      "title": "Переговорная позиция",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M26.json"
+    },
+    {
+      "id": "M27",
+      "title": "Убедительная подача",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M27.json"
+    },
+    {
+      "id": "M28",
+      "title": "Инициатива в разговоре",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M28.json"
+    },
+    {
+      "id": "M29",
+      "title": "Сильная позиция",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M29.json"
+    },
+    {
+      "id": "M30",
+      "title": "Репутация",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M30.json"
+    },
+    {
+      "id": "A25",
+      "title": "Слова и интересы — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A25.json"
+    },
+    {
+      "id": "A26",
+      "title": "Переговорная позиция — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A26.json"
+    },
+    {
+      "id": "A27",
+      "title": "Убедительная подача — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A27.json"
+    },
+    {
+      "id": "A28",
+      "title": "Инициатива в разговоре — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A28.json"
+    },
+    {
+      "id": "A29",
+      "title": "Сильная позиция — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A29.json"
+    },
+    {
+      "id": "A30",
+      "title": "Репутация — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A30.json"
+    },
+    {
+      "id": "B05",
+      "title": "THE DEAL",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B05.json"
+    },
+    {
+      "id": "E07",
+      "title": "Лидер и альтернатива",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E07.json"
+    },
+    {
+      "id": "X03",
+      "title": "Холодная вежливость",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X03.json"
+    },
+    {
+      "id": "X08",
+      "title": "Холодное доминирование",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X08.json"
+    },
+    {
+      "id": "M31",
+      "title": "Лесть",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M31.json"
+    },
+    {
+      "id": "M32",
+      "title": "Чувство вины",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M32.json"
+    },
+    {
+      "id": "M33",
+      "title": "Ложная срочность",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M33.json"
+    },
+    {
+      "id": "M34",
+      "title": "Подмена реальности",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M34.json"
+    },
+    {
+      "id": "M35",
+      "title": "Провокация",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M35.json"
+    },
+    {
+      "id": "M36",
+      "title": "Переворот ответственности",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M36.json"
+    },
+    {
+      "id": "A31",
+      "title": "Лесть — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A31.json"
+    },
+    {
+      "id": "A32",
+      "title": "Чувство вины — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A32.json"
+    },
+    {
+      "id": "A33",
+      "title": "Ложная срочность — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A33.json"
+    },
+    {
+      "id": "A34",
+      "title": "Подмена реальности — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A34.json"
+    },
+    {
+      "id": "A35",
+      "title": "Провокация — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A35.json"
+    },
+    {
+      "id": "A36",
+      "title": "Переворот ответственности — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A36.json"
+    },
+    {
+      "id": "B06",
+      "title": "THE MASK",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B06.json"
+    },
+    {
+      "id": "E06",
+      "title": "Благодарность без долга",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E06.json"
+    },
+    {
+      "id": "X05",
+      "title": "Жертва или давление?",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X05.json"
+    },
+    {
+      "id": "X06",
+      "title": "Очарование и насмешка",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X06.json"
+    },
+    {
+      "id": "X07",
+      "title": "Запугивание",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X07.json"
+    },
+    {
+      "id": "X09",
+      "title": "Ложная срочность 2.0",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X09.json"
+    },
+    {
+      "id": "X11",
+      "title": "Милая маска",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X11.json"
+    },
+    {
+      "id": "M37",
+      "title": "Слова против поступков",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M37.json"
+    },
+    {
+      "id": "M38",
+      "title": "Недостающая информация",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M38.json"
+    },
+    {
+      "id": "M39",
+      "title": "Обман или волнение?",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M39.json"
+    },
+    {
+      "id": "M40",
+      "title": "Одна история — три личности",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M40.json"
+    },
+    {
+      "id": "M41",
+      "title": "Слепая зона",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M41.json"
+    },
+    {
+      "id": "M42",
+      "title": "Прогноз поведения",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M42.json"
+    },
+    {
+      "id": "A37",
+      "title": "Слова против поступков — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A37.json"
+    },
+    {
+      "id": "A38",
+      "title": "Недостающая информация — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A38.json"
+    },
+    {
+      "id": "A39",
+      "title": "Обман или волнение? — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A39.json"
+    },
+    {
+      "id": "A40",
+      "title": "Одна история — три личности — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A40.json"
+    },
+    {
+      "id": "A41",
+      "title": "Слепая зона — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A41.json"
+    },
+    {
+      "id": "A42",
+      "title": "Прогноз поведения — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A42.json"
+    },
+    {
+      "id": "B07",
+      "title": "WHO IS WHO?",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B07.json"
+    },
+    {
+      "id": "E05",
+      "title": "Тишина не доказательство",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E05.json"
+    },
+    {
+      "id": "X10",
+      "title": "Жёсткая критика",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/X10.json"
+    },
+    {
+      "id": "M43",
+      "title": "Наблюдение",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M43.json"
+    },
+    {
+      "id": "M44",
+      "title": "Неожиданный ракурс",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M44.json"
+    },
+    {
+      "id": "M45",
+      "title": "Искусство короткой речи",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M45.json"
+    },
+    {
+      "id": "M46",
+      "title": "Остроумный ответ",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M46.json"
+    },
+    {
+      "id": "M47",
+      "title": "Собственный стандарт",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M47.json"
+    },
+    {
+      "id": "M48",
+      "title": "PERSONA",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M48.json"
+    },
+    {
+      "id": "A43",
+      "title": "Наблюдение — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A43.json"
+    },
+    {
+      "id": "A44",
+      "title": "Неожиданный ракурс — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A44.json"
+    },
+    {
+      "id": "A45",
+      "title": "Искусство короткой речи — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A45.json"
+    },
+    {
+      "id": "A46",
+      "title": "Остроумный ответ — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A46.json"
+    },
+    {
+      "id": "A47",
+      "title": "Собственный стандарт — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A47.json"
+    },
+    {
+      "id": "A48",
+      "title": "PERSONA — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A48.json"
+    },
+    {
+      "id": "B08",
+      "title": "THE CONVERSATION",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B08.json"
+    },
+    {
+      "id": "E04",
+      "title": "Шутка или выпад",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E04.json"
+    },
+    {
+      "id": "M49",
+      "title": "Кто придумал правило?",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M49.json"
+    },
+    {
+      "id": "M50",
+      "title": "Необязательное одобрение",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M50.json"
+    },
+    {
+      "id": "M51",
+      "title": "Принцип или упрямство?",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M51.json"
+    },
+    {
+      "id": "M52",
+      "title": "Цена маленького конфликта",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M52.json"
+    },
+    {
+      "id": "M53",
+      "title": "LARRY WAS WRONG",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M53.json"
+    },
+    {
+      "id": "M54",
+      "title": "Творческая независимость",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M54.json"
+    },
+    {
+      "id": "A49",
+      "title": "Кто придумал правило? — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A49.json"
+    },
+    {
+      "id": "A50",
+      "title": "Необязательное одобрение — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A50.json"
+    },
+    {
+      "id": "A51",
+      "title": "Принцип или упрямство? — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A51.json"
+    },
+    {
+      "id": "A52",
+      "title": "Цена маленького конфликта — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A52.json"
+    },
+    {
+      "id": "A53",
+      "title": "LARRY WAS WRONG — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A53.json"
+    },
+    {
+      "id": "A54",
+      "title": "Творческая независимость — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A54.json"
+    },
+    {
+      "id": "B09",
+      "title": "THE UNWRITTEN RULE",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B09.json"
+    },
+    {
+      "id": "E08",
+      "title": "Неловкое правило",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E08.json"
+    },
+    {
+      "id": "M55",
+      "title": "Неизвестный собеседник",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M55.json"
+    },
+    {
+      "id": "M56",
+      "title": "Конфликт версий",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M56.json"
+    },
+    {
+      "id": "M57",
+      "title": "Сильный оппонент",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M57.json"
+    },
+    {
+      "id": "M58",
+      "title": "Несколько ходов вперёд",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M58.json"
+    },
+    {
+      "id": "M59",
+      "title": "Выбрать свои сражения",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M59.json"
+    },
+    {
+      "id": "M60",
+      "title": "Кто ты?",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/M60.json"
+    },
+    {
+      "id": "A55",
+      "title": "Неизвестный собеседник — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A55.json"
+    },
+    {
+      "id": "A56",
+      "title": "Конфликт версий — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A56.json"
+    },
+    {
+      "id": "A57",
+      "title": "Сильный оппонент — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A57.json"
+    },
+    {
+      "id": "A58",
+      "title": "Несколько ходов вперёд — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A58.json"
+    },
+    {
+      "id": "A59",
+      "title": "Выбрать свои сражения — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A59.json"
+    },
+    {
+      "id": "A60",
+      "title": "Кто ты? — другой случай",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/A60.json"
+    },
+    {
+      "id": "B10",
+      "title": "THE GAME OF MASKS",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/B10.json"
+    },
+    {
+      "id": "E10",
+      "title": "Неизвестная сторона",
+      "group": "classic",
+      "status": "scripted_static_validated",
+      "graph_schema": "legacy_1",
+      "graph_path": "content/dialogues/E10.json"
+    },
+    {
+      "id": "CITY01",
+      "title": "Тишина по расписанию",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "strict_neighbor",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY01_ALT",
+      "title": "Чья очередь убирать подъезд — составить проверяемый график вместо спора о характере соседей.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "strict_neighbor",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY02",
+      "title": "Не та цитата",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "redhead_reader",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY02_ALT",
+      "title": "Последний экземпляр — придумать способ справедливого бронирования книги.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "redhead_reader",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY03",
+      "title": "Слишком необычно",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "rainbow_visor",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY03_ALT",
+      "title": "Анонимное жюри — сравнить оценки одной работы до и после раскрытия имени автора.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "rainbow_visor",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY04",
+      "title": "Молчаливая очередь",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "pink_shades",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY04_ALT",
+      "title": "Личное пространство — уважительно попросить оставить проход свободным.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "pink_shades",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY05",
+      "title": "Уверенный ответ",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "prism_monitor",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY05_ALT",
+      "title": "Рейтинг без объяснения — разобраться, почему список рекомендаций не равен объективной оценке.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "prism_monitor",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY06",
+      "title": "Красный крестик",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "paper_face",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY06_ALT",
+      "title": "Два черновика — найти совместимый способ объединить разные версии текста.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "paper_face",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY07",
+      "title": "Не услышал",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "earbud_cap",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY07_ALT",
+      "title": "Два объявления — сопоставить табло и расписание, не опираясь на одну догадку.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "earbud_cap",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY08",
+      "title": "Ты меня услышал?",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "pink_head",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY08_ALT",
+      "title": "Слова и пересказ — восстановить смысл сообщения без добавления личных предположений.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "pink_head",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY09",
+      "title": "Все говорят сразу",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "orange_glasses",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY09_ALT",
+      "title": "Два хороших плана — найти критерий выбора, а не победителя по громкости.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "orange_glasses",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY10",
+      "title": "Любимая модель",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "heart_beanie",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY10_ALT",
+      "title": "Любимый участник — проверить решение голосования без знания имён авторов.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "heart_beanie",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY11",
+      "title": "Я уже почти пришёл",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "smiley_sweater",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY11_ALT",
+      "title": "План на двоих — разделить задачи с учётом доступного времени.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "smiley_sweater",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY12",
+      "title": "Похожее — не одинаковое",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "green_stylist",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY12_ALT",
+      "title": "Цвет и смысл — проверить, одинаково ли люди читают цветовые указатели в магазине.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "green_stylist",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY13",
+      "title": "Назови один пример",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "seated_red_coat",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY13_ALT",
+      "title": "Вопрос с предпосылкой — уточнить предпосылку интервьюера до ответа.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "seated_red_coat",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY14",
+      "title": "Шутка в чате",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "cat_hat",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY14_ALT",
+      "title": "Не тот адресат — восстановить контекст переписки и исправить случайную двусмысленность.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "cat_hat",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY15",
+      "title": "Пауза после вопроса",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "seated_fuzzy",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY15_ALT",
+      "title": "Мало информации — намеренно выбрать отсрочку решения до появления сведений.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "seated_fuzzy",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY16",
+      "title": "Правило хорошего вкуса",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "fashion_editor",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY16_ALT",
+      "title": "Обложка против содержания — оценить один текст без обложки и потом сравнить.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "fashion_editor",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY17",
+      "title": "Кажется, это уже было",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "cloud_cap",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY17_ALT",
+      "title": "Плавающие подсказки — отсортировать наблюдения по надёжности.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "cloud_cap",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY18",
+      "title": "Не обязательно участвовать",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "black_cap",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY18_ALT",
+      "title": "Личный выбор — сравнить участие, помощь организаторам и спокойный отказ.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "black_cap",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "CITY19",
+      "title": "Кто ведёт программу",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "night_shades",
+      "source_field": "draft"
+    },
+    {
+      "id": "CITY19_ALT",
+      "title": "Громкий анонс — отделить обещание организатора от официального подтверждения.",
+      "group": "city",
+      "status": "concept",
+      "source": "content/city/mission_concepts.json",
+      "source_actor": "night_shades",
+      "source_field": "draft.other_mission"
+    },
+    {
+      "id": "GS01",
+      "title": "Все уже согласились",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS02",
+      "title": "Шутка для своих",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS03",
+      "title": "Одно место, три ожидания",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS04",
+      "title": "Рядом с публикой",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS05",
+      "title": "Кому принадлежит подпись?",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS06",
+      "title": "Третья сторона",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS07",
+      "title": "Чужая уверенность",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS08",
+      "title": "Скриншот без начала",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS09",
+      "title": "Мы решили за тебя",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS10",
+      "title": "Смешно или неудобно?",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS35",
+      "title": "Проверка лояльности",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS36",
+      "title": "Два разных разговора",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS37",
+      "title": "Пост не является приглашением",
+      "group": "social",
+      "status": "scripted_static_validated",
+      "graph_schema": "group_prototype_1",
+      "graph_path": "content/social/04_dialogue_graphs.json",
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS11",
+      "title": "Пять минут в очереди",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS12",
+      "title": "Случайный знакомый",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS13",
+      "title": "У двери мастерской",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS14",
+      "title": "Одна и та же история",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS15",
+      "title": "Голосование без вопроса",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS16",
+      "title": "Поделиться афишей?",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS17",
+      "title": "Неверная цитата",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS18",
+      "title": "Старая дружба",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS19",
+      "title": "Чужой смех",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS20",
+      "title": "Моя идея, твои слова",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS21",
+      "title": "Вежливое согласие",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS22",
+      "title": "Два чата",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS23",
+      "title": "Чей это план?",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS24",
+      "title": "Не тот адресат",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS25",
+      "title": "На чей стороне алгоритм?",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS26",
+      "title": "Решение до вопроса",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS27",
+      "title": "Двойной смысл приглашения",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS28",
+      "title": "Критик в кругу друзей",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS29",
+      "title": "Помощь без обязательства",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS30",
+      "title": "Смысл не в реакции",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS31",
+      "title": "Сообщение после встречи",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS32",
+      "title": "Вдвоём и на публике",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS33",
+      "title": "Подруги перед зеркалом",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS34",
+      "title": "Кто остался за кадром?",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    },
+    {
+      "id": "GS38",
+      "title": "Лозунг и исключение",
+      "group": "social",
+      "status": "concept",
+      "graph_schema": null,
+      "graph_path": null,
+      "catalog_path": "content/social/05_mission_catalog.json"
+    }
+  ],
+  "note": "City secondary IDs ending _ALT are newly assigned stable planning identifiers, not graph IDs. All classic and social IDs preserved. Concepts are not playable graphs."
+}

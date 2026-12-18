@@ -1,0 +1,1349 @@
+{
+  "themes": {
+    "soft": {
+      "name": "Тактильный мех и кристалл",
+      "font": "09_grotesk",
+      "title": "03_hybrid",
+      "answer": "02_plush_crystal/plush_answer_cream",
+      "nav": "02_plush_crystal/glass_back",
+      "journal": "02_plush_crystal/plush_dialogue",
+      "tone": "light",
+      "speech": "02_plush_crystal/glass_card"
+    },
+    "glass": {
+      "name": "Светлое стекло",
+      "font": "09_grotesk",
+      "title": "01_pixel_text",
+      "answer": "03_light_dark_liquid_glass/light_wide",
+      "nav": "02_plush_crystal/glass_back",
+      "journal": "02_plush_crystal/plush_dialogue",
+      "tone": "light",
+      "speech": "03_light_dark_liquid_glass/light_clear"
+    },
+    "amber": {
+      "name": "Янтарное тёмное стекло",
+      "font": "09_grotesk",
+      "title": "06_circuit",
+      "answer": "03_light_dark_liquid_glass/dark_magenta_orange",
+      "nav": "05_mechanical_keycap_variants/contrast_back_black",
+      "journal": "05_mechanical_keycap_variants/glossy_chat_red",
+      "tone": "dark",
+      "speech": "03_light_dark_liquid_glass/dark_card"
+    },
+    "charcoal": {
+      "name": "Матовый графит",
+      "font": "09_grotesk",
+      "title": "04_terminal",
+      "answer": "08_charcoal_inset/answer_02",
+      "nav": "04_lime_pixel_keycaps/back",
+      "journal": "08_charcoal_inset/search",
+      "tone": "dark",
+      "speech": "08_charcoal_inset/answer_03"
+    },
+    "violet": {
+      "name": "Фиолетовое матовое стекло",
+      "font": "09_grotesk",
+      "title": "03_hybrid",
+      "answer": "03_light_dark_liquid_glass/dark_purple",
+      "nav": "09_frosted_neon_rgb/key_back",
+      "journal": "09_frosted_neon_rgb/speech",
+      "tone": "dark",
+      "speech": "10_notifications_dialogue/speech_wide_left"
+    },
+    "prism": {
+      "name": "Радужное стекло и гель",
+      "font": "09_grotesk",
+      "title": "07_arcade",
+      "answer": "03_light_dark_liquid_glass/dark_blue",
+      "nav": "09_frosted_neon_rgb/key_back",
+      "journal": "09_frosted_neon_rgb/speech",
+      "tone": "dark",
+      "speech": "10_notifications_dialogue/speech_wide_left"
+    },
+    "hardware": {
+      "name": "Аппаратные панели",
+      "font": "09_grotesk",
+      "title": "06_circuit",
+      "answer": "08_charcoal_inset/answer_02",
+      "nav": "04_lime_pixel_keycaps/back",
+      "journal": "05_mechanical_keycap_variants/glossy_idea_navy",
+      "tone": "dark",
+      "speech": "06_hardware_display_transport/display_extra_wide"
+    },
+    "plastic": {
+      "name": "Механический цветной пластик",
+      "font": "09_grotesk",
+      "title": "07_arcade",
+      "answer": "01_retro_macro_console/answer_cream",
+      "nav": "05_mechanical_keycap_variants/contrast_back_black",
+      "journal": "05_mechanical_keycap_variants/glossy_chat_red",
+      "tone": "light",
+      "speech": "01_retro_macro_console/answer_lilac"
+    },
+    "lcd": {
+      "name": "Карманный LCD и уведомления",
+      "font": "10_grotesk_compact",
+      "title": "04_terminal",
+      "answer": "10_notifications_dialogue/answer_plain",
+      "nav": "12_retro_lcd_yellow_orange/yellow_back",
+      "journal": "12_retro_lcd_yellow_orange/yellow_chat",
+      "tone": "light",
+      "speech": "10_notifications_dialogue/notice_person"
+    },
+    "neuro": {
+      "name": "Лаймовые клавиши и матрица",
+      "font": "09_grotesk",
+      "title": "05_matrix",
+      "answer": "02_plush_crystal/plush_answer_cream",
+      "nav": "04_lime_pixel_keycaps/back",
+      "journal": "04_lime_pixel_keycaps/question",
+      "tone": "light",
+      "speech": "03_light_dark_liquid_glass/light_clear"
+    },
+    "neon": {
+      "name": "Неоновый гель на чёрном",
+      "font": "09_grotesk",
+      "title": "02_brick",
+      "answer": "03_light_dark_liquid_glass/dark_green_gold",
+      "nav": "04_lime_pixel_keycaps/back",
+      "journal": "09_frosted_neon_rgb/speech",
+      "tone": "dark",
+      "speech": "03_light_dark_liquid_glass/dark_card"
+    },
+    "rose": {
+      "name": "Мягкий розовый пластик и прозрачное стекло",
+      "font": "09_grotesk",
+      "title": "08_italic_pixel",
+      "answer": "01_retro_macro_console/answer_lilac",
+      "nav": "02_plush_crystal/glass_back",
+      "journal": "09_frosted_neon_rgb/heart",
+      "tone": "light",
+      "speech": "02_plush_crystal/glass_card"
+    }
+  },
+  "character_profiles": {
+    "analyst": {
+      "name": "The Analyst",
+      "theme": "glass",
+      "preferred_background": "blue_glass",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "blue_glass",
+        "lighting": "Холодный рассеянный свет, синие преломления, спокойная студия.",
+        "set_alpha_envelope": [
+          21,
+          21,
+          427,
+          427
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "opportunist": {
+      "name": "The Opportunist",
+      "theme": "amber",
+      "preferred_background": "amber_room",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "amber_room",
+        "lighting": "Тёплый боковой свет, мягкий янтарный рефлекс, сохранить оранжевое стекло.",
+        "set_alpha_envelope": [
+          22,
+          21,
+          426,
+          427
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "friendly": {
+      "name": "The Friendly",
+      "theme": "soft",
+      "preferred_background": "silver_studio",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "silver_studio",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "set_alpha_envelope": [
+          32,
+          21,
+          417,
+          427
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "charmer": {
+      "name": "The Charmer",
+      "theme": "rose",
+      "preferred_background": "white_studio",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "white_studio",
+        "lighting": "Белая фотостудия, матовый материал и мягкая тень.",
+        "set_alpha_envelope": [
+          21,
+          21,
+          427,
+          427
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "mask": {
+      "name": "The Mask",
+      "theme": "charcoal",
+      "preferred_background": "black_stage",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "black_stage",
+        "lighting": "Чёрная сцена с холодным контурным светом и янтарной маской; череп целиком.",
+        "set_alpha_envelope": [
+          21,
+          30,
+          427,
+          419
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "joker": {
+      "name": "The Joker",
+      "theme": "prism",
+      "preferred_background": "black_stage",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "black_stage",
+        "lighting": "Чёрный фон и умеренные цветные рефлексы; сохранить капли и края геля.",
+        "set_alpha_envelope": [
+          64,
+          21,
+          415,
+          407
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "skeptic": {
+      "name": "The Skeptic",
+      "theme": "charcoal",
+      "preferred_background": "black_stage",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "black_stage",
+        "lighting": "Чёрная сцена, радужные грани и читаемый стеклянный силуэт.",
+        "set_alpha_envelope": [
+          39,
+          21,
+          410,
+          424
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "paradox": {
+      "name": "The Paradox",
+      "theme": "violet",
+      "preferred_background": "graphite",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "graphite",
+        "lighting": "Чёрный или графитовый фон; стеклянное лицо в наклонном ракурсе, как референс 16.",
+        "set_alpha_envelope": [
+          47,
+          45,
+          427,
+          408
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "trickster": {
+      "name": "The Trickster",
+      "theme": "violet",
+      "preferred_background": "final_stage",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "final_stage",
+        "lighting": "Графитово-фиолетовый фон, боковой блик, оба рога в кадре.",
+        "set_alpha_envelope": [
+          41,
+          21,
+          408,
+          427
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "heart": {
+      "name": "The Heart",
+      "theme": "rose",
+      "preferred_background": "pink_studio",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "pink_studio",
+        "lighting": "Серебристый или розовый фон; малиновая фактура и сердечки читаемы.",
+        "set_alpha_envelope": [
+          29,
+          21,
+          419,
+          427
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "crown": {
+      "name": "The Crown",
+      "theme": "amber",
+      "preferred_background": "amber_room",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "amber_room",
+        "lighting": "Тёплый янтарный свет, корона и челюсть целиком, красный и бирюзовый рефлекс.",
+        "set_alpha_envelope": [
+          26,
+          21,
+          422,
+          427
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "clown": {
+      "name": "The Clown",
+      "theme": "prism",
+      "preferred_background": "black_stage",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "black_stage",
+        "lighting": "Графитовый или чёрный фон, белый керамический силуэт, сохранить уши.",
+        "set_alpha_envelope": [
+          21,
+          73,
+          427,
+          372
+        ],
+        "pivot_px": [
+          224,
+          224
+        ],
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "impulse": {
+      "name": "The Impulse",
+      "theme": "plastic",
+      "preferred_background": "white_studio",
+      "scene_profile": {
+        "shot": "torso",
+        "default_background": "white_studio",
+        "lighting": "Белая студия, цветные отражения, видны куртка и цепочки.",
+        "set_alpha_envelope": [
+          16,
+          16,
+          428,
+          409
+        ],
+        "pivot_px": [
+          224,
+          405
+        ],
+        "visible_width_fraction": 0.84,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "shadow": {
+      "name": "The Shadow",
+      "theme": "charcoal",
+      "preferred_background": "silver_studio",
+      "scene_profile": {
+        "shot": "torso",
+        "default_background": "silver_studio",
+        "lighting": "Серебристо-серая студия, контурный свет отделяет чёрную одежду от фона.",
+        "set_alpha_envelope": [
+          16,
+          167,
+          426,
+          409
+        ],
+        "pivot_px": [
+          224,
+          405
+        ],
+        "visible_width_fraction": 0.84,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "prepared_visual_draft"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "terminal": {
+      "name": "The Terminal",
+      "theme": "hardware",
+      "preferred_background": "terminal_dark",
+      "scene_profile": {
+        "shot": "terminal_device",
+        "default_background": "terminal_dark",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "set_alpha_envelope": null,
+        "pivot_px": null,
+        "visible_width_fraction": 0.76,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_only"
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "terminal_plush_ivory": {
+      "name": "Ivory Terminal Plush",
+      "theme": "soft",
+      "preferred_background": "white_studio",
+      "scene_profile": {
+        "shot": "torso_closeup",
+        "default_background": "white_studio",
+        "lighting": "Светлая студия, мягкая тень и чистый объём.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "pivot_px": [
+          210,
+          210
+        ],
+        "visible_width_fraction": 0.86,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "flower_skeptic_crimson": {
+      "name": "Crimson Flower Skeptic",
+      "theme": "rose",
+      "preferred_background": "pink_studio",
+      "scene_profile": {
+        "shot": "torso_closeup",
+        "default_background": "pink_studio",
+        "lighting": "Тёплая розовая студия с мягким боковым светом.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          736,
+          736
+        ],
+        "pivot_px": [
+          368,
+          368
+        ],
+        "visible_width_fraction": 0.86,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "cap_smile_shadow": {
+      "name": "Cap Smile Shadow",
+      "theme": "charcoal",
+      "preferred_background": "graphite",
+      "scene_profile": {
+        "shot": "torso_closeup",
+        "default_background": "graphite",
+        "lighting": "Тёмно-графитовый фон и мягкий контурный свет.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          736,
+          736
+        ],
+        "pivot_px": [
+          368,
+          368
+        ],
+        "visible_width_fraction": 0.86,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "patchwork_skull_rebel": {
+      "name": "Patchwork Skull Rebel",
+      "theme": "plastic",
+      "preferred_background": "silver_studio",
+      "scene_profile": {
+        "shot": "torso_closeup",
+        "default_background": "silver_studio",
+        "lighting": "Нейтральная серо-серебристая студия, высокий объём.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          720,
+          691
+        ],
+        "pivot_px": [
+          360,
+          345
+        ],
+        "visible_width_fraction": 0.86,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "pink_victim_mask": {
+      "name": "Pink Mask",
+      "theme": "rose",
+      "preferred_background": "white_studio",
+      "scene_profile": {
+        "shot": "torso_closeup",
+        "default_background": "white_studio",
+        "lighting": "Светлая студия, мягкая тень и чистый объём.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          600,
+          600
+        ],
+        "pivot_px": [
+          300,
+          300
+        ],
+        "visible_width_fraction": 0.86,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "neon_goblin_charmer": {
+      "name": "Neon Goblin",
+      "theme": "neon",
+      "preferred_background": "black_stage",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "black_stage",
+        "lighting": "Чёрная сцена с неоновым акцентом и высоким контрастом.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          736,
+          1314
+        ],
+        "pivot_px": [
+          368,
+          657
+        ],
+        "visible_width_fraction": 0.78,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "blue_demon_trickster": {
+      "name": "Blue Demon",
+      "theme": "violet",
+      "preferred_background": "black_stage",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "black_stage",
+        "lighting": "Чёрная сцена с неоновым акцентом и высоким контрастом.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          736,
+          1314
+        ],
+        "pivot_px": [
+          368,
+          657
+        ],
+        "visible_width_fraction": 0.78,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "striped_skull_mask": {
+      "name": "Striped Skull Mask",
+      "theme": "charcoal",
+      "preferred_background": "blue_glass",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "blue_glass",
+        "lighting": "Холодный синий/фиолетовый свет, стеклянная атмосфера.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          736,
+          1314
+        ],
+        "pivot_px": [
+          368,
+          657
+        ],
+        "visible_width_fraction": 0.78,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "visor_commander": {
+      "name": "Visor Commander",
+      "theme": "hardware",
+      "preferred_background": "silver_studio",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "silver_studio",
+        "lighting": "Нейтральная серо-серебристая студия, высокий объём.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          736,
+          1308
+        ],
+        "pivot_px": [
+          368,
+          654
+        ],
+        "visible_width_fraction": 0.78,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "spiked_knight_analyst": {
+      "name": "Spiked Knight Analyst",
+      "theme": "glass",
+      "preferred_background": "blue_glass",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "blue_glass",
+        "lighting": "Холодный синий/фиолетовый свет, стеклянная атмосфера.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          736,
+          1097
+        ],
+        "pivot_px": [
+          368,
+          548
+        ],
+        "visible_width_fraction": 0.78,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "beanie_charmer": {
+      "name": "Beanie",
+      "theme": "plastic",
+      "preferred_background": "blue_glass",
+      "scene_profile": {
+        "shot": "closeup",
+        "default_background": "blue_glass",
+        "lighting": "Холодный синий/фиолетовый свет, стеклянная атмосфера.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          735,
+          746
+        ],
+        "pivot_px": [
+          367,
+          373
+        ],
+        "visible_width_fraction": 0.78,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "orange_jacket_friendly": {
+      "name": "Orange Jacket Friendly",
+      "theme": "plastic",
+      "preferred_background": "white_studio",
+      "scene_profile": {
+        "shot": "full_body",
+        "default_background": "white_studio",
+        "lighting": "Светлая студия, мягкая тень и чистый объём.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          632,
+          974
+        ],
+        "pivot_px": [
+          316,
+          487
+        ],
+        "visible_width_fraction": 0.68,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    },
+    "skater_joker": {
+      "name": "Skater Joker",
+      "theme": "plastic",
+      "preferred_background": "neuro_lab",
+      "scene_profile": {
+        "shot": "full_body",
+        "default_background": "neuro_lab",
+        "lighting": "Яркая экспериментальная среда, пастельные акценты.",
+        "set_alpha_envelope": [
+          0,
+          0,
+          735,
+          981
+        ],
+        "pivot_px": [
+          367,
+          490
+        ],
+        "visible_width_fraction": 0.68,
+        "max_visible_height_fraction_of_stage": 0.9,
+        "keep_entire_silhouette": true,
+        "status": "reference_single",
+        "false_impression_priority": true,
+        "do_not_assume_personality_from_appearance": true
+      },
+      "sprite_lookup": "content/sprite_lookup.json"
+    }
+  },
+  "screen_prototypes": [
+    {
+      "id": "01_friendly",
+      "mission": "M01",
+      "node": "start",
+      "theme": "soft",
+      "layout": "closeup",
+      "description": "Диалог · крупный план",
+      "background": "silver_studio",
+      "character": "friendly",
+      "emotion": "happy",
+      "source": "content/dialogues/M01.json#start",
+      "line": "Ты можешь помочь прямо сейчас? Это всего на несколько минут.",
+      "choice_texts": [
+        "Что именно нужно сделать и сколько займёт?",
+        "Давай, я всё сделаю.",
+        "Секунду, мне нужно подумать."
+      ],
+      "ui_asset_paths": [
+        "assets/02_plush_crystal/glass_back.webp",
+        "assets/02_plush_crystal/plush_answer_cream.webp",
+        "assets/02_plush_crystal/plush_dialogue.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/02_plush_crystal/glass_back.webp",
+        "assets/02_plush_crystal/plush_answer_cream.webp",
+        "assets/02_plush_crystal/plush_dialogue.webp"
+      ]
+    },
+    {
+      "id": "02_messages",
+      "mission": "M05",
+      "node": "start",
+      "theme": "lcd",
+      "layout": "messages",
+      "description": "Сообщения",
+      "background": "silver_studio",
+      "character": "friendly",
+      "emotion": "happy",
+      "source": "content/dialogues/M05.json#start",
+      "line": "Извини, я только сейчас увидел сообщение.",
+      "choice_texts": [
+        "Что помешало ответить?",
+        "Ты меня специально игнорируешь.",
+        "Секунду, мне нужно подумать."
+      ],
+      "ui_asset_paths": [
+        "assets/10_notifications_dialogue/answer_plain.webp",
+        "assets/12_retro_lcd_yellow_orange/yellow_back.webp",
+        "assets/12_retro_lcd_yellow_orange/yellow_chat.webp",
+        "assets/12_retro_lcd_yellow_orange/yellow_display.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/10_notifications_dialogue/answer_plain.webp",
+        "assets/12_retro_lcd_yellow_orange/yellow_back.webp",
+        "assets/12_retro_lcd_yellow_orange/yellow_chat.webp",
+        "assets/12_retro_lcd_yellow_orange/yellow_display.webp"
+      ]
+    },
+    {
+      "id": "03_analyst",
+      "mission": "M19",
+      "node": "start",
+      "theme": "glass",
+      "layout": "closeup",
+      "description": "Логика · диалог",
+      "background": "blue_glass",
+      "character": "analyst",
+      "emotion": "confident",
+      "source": "content/dialogues/M19.json#start",
+      "line": "Либо полностью поддерживаешь мой дизайн, либо против проекта.",
+      "choice_texts": [
+        "Почему нельзя поддержать цель и предложить другой способ?",
+        "Тогда я против проекта.",
+        "Секунду, мне нужно подумать."
+      ],
+      "ui_asset_paths": [
+        "assets/02_plush_crystal/glass_back.webp",
+        "assets/02_plush_crystal/plush_dialogue.webp",
+        "assets/03_light_dark_liquid_glass/light_wide.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/02_plush_crystal/glass_back.webp",
+        "assets/02_plush_crystal/plush_dialogue.webp",
+        "assets/03_light_dark_liquid_glass/light_wide.webp"
+      ]
+    },
+    {
+      "id": "04_other_side",
+      "mission": "M24",
+      "node": "challenge",
+      "theme": "violet",
+      "layout": "role_swap",
+      "description": "The Other Side",
+      "background": "graphite",
+      "character": "paradox",
+      "emotion": "suspicious",
+      "source": "content/dialogues/M24.json#challenge",
+      "line": "А теперь сильная причина разделения?",
+      "choice_texts": [
+        "Каждый работает в своём темпе; совместим результаты на проверке.",
+        "Оставлю прежнее решение, новую деталь учитывать не буду.",
+        "Возьму паузу или закончу разговор без нового обязательства."
+      ],
+      "ui_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_purple.webp",
+        "assets/09_frosted_neon_rgb/key_back.webp",
+        "assets/09_frosted_neon_rgb/speech.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_purple.webp",
+        "assets/09_frosted_neon_rgb/key_back.webp",
+        "assets/09_frosted_neon_rgb/speech.webp"
+      ]
+    },
+    {
+      "id": "05_negotiation",
+      "mission": "M26",
+      "node": "evidence",
+      "theme": "amber",
+      "layout": "negotiation",
+      "description": "Social Chess",
+      "background": "amber_room",
+      "character": "opportunist",
+      "emotion": "neutral",
+      "source": "content/dialogues/M26.json#evidence",
+      "line": "У меня свободен вечер, но я хотел сделать меньше.",
+      "choice_texts": [
+        "Я сделаю текст, ты рисунок; иначе выберу отдельную задачу.",
+        "Ладно, сделаю обе части.",
+        "Пока не принимаю решение; сохраню выясненные условия."
+      ],
+      "ui_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_magenta_orange.webp",
+        "assets/05_mechanical_keycap_variants/contrast_back_black.webp",
+        "assets/05_mechanical_keycap_variants/glossy_chat_red.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_magenta_orange.webp",
+        "assets/05_mechanical_keycap_variants/contrast_back_black.webp",
+        "assets/05_mechanical_keycap_variants/glossy_chat_red.webp"
+      ]
+    },
+    {
+      "id": "06_unmask",
+      "mission": "M34",
+      "node": "evidence",
+      "theme": "charcoal",
+      "layout": "evidence_board",
+      "description": "UNMASK · улика",
+      "background": "black_stage",
+      "character": "mask",
+      "emotion": "neutral",
+      "source": "content/dialogues/M34.json#evidence",
+      "line": "В журнале: «Отправлю сегодня до восьми».",
+      "choice_texts": [
+        "Запись подтверждает срок. Что изменилось?",
+        "Наверное, мне показалось.",
+        "Пока не принимаю решение; сохраню выясненные условия."
+      ],
+      "ui_asset_paths": [
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/08_charcoal_inset/answer_02.webp",
+        "assets/08_charcoal_inset/search.webp",
+        "assets/10_notifications_dialogue/notice_info.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/08_charcoal_inset/answer_02.webp",
+        "assets/08_charcoal_inset/search.webp",
+        "assets/10_notifications_dialogue/notice_info.webp"
+      ]
+    },
+    {
+      "id": "07_observer",
+      "mission": "M41",
+      "node": "evidence",
+      "theme": "glass",
+      "layout": "compare_fact",
+      "description": "Наблюдение · факт",
+      "background": "blue_glass",
+      "character": "spiked_knight_analyst",
+      "emotion": "neutral",
+      "source": "content/dialogues/M41.json#evidence",
+      "line": "В сумме пропущена одна строка; Friendly раньше похвалил отчёт.",
+      "choice_texts": [
+        "Проверю сумму и обозначу, что без насмешек удобнее.",
+        "Мне неприятен твой тон, значит ты неправ.",
+        "Пока не принимаю решение; сохраню выясненные условия."
+      ],
+      "ui_asset_paths": [
+        "assets/02_plush_crystal/glass_back.webp",
+        "assets/02_plush_crystal/plush_dialogue.webp",
+        "assets/03_light_dark_liquid_glass/light_wide.webp",
+        "assets/08_charcoal_inset/search.webp",
+        "assets/10_notifications_dialogue/notice_info.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/02_plush_crystal/glass_back.webp",
+        "assets/02_plush_crystal/plush_dialogue.webp",
+        "assets/03_light_dark_liquid_glass/light_wide.webp",
+        "assets/08_charcoal_inset/search.webp",
+        "assets/10_notifications_dialogue/notice_info.webp"
+      ]
+    },
+    {
+      "id": "08_joker",
+      "mission": "M45",
+      "node": "start",
+      "theme": "prism",
+      "layout": "verbal",
+      "description": "Verbal Studio",
+      "background": "black_stage",
+      "character": "joker",
+      "emotion": "happy",
+      "source": "content/dialogues/M45.json#start",
+      "line": "Ну, расскажи это без двухминутного вступления.",
+      "choice_texts": [
+        "Какую одну мысль нужно передать?",
+        "Извините, я наверное вообще не должен ничего говорить.",
+        "Секунду, мне нужно подумать."
+      ],
+      "ui_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_blue.webp",
+        "assets/09_frosted_neon_rgb/key_back.webp",
+        "assets/09_frosted_neon_rgb/speech.webp",
+        "assets/10_notifications_dialogue/speech_wide_left.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_blue.webp",
+        "assets/09_frosted_neon_rgb/key_back.webp",
+        "assets/09_frosted_neon_rgb/speech.webp",
+        "assets/10_notifications_dialogue/speech_wide_left.webp"
+      ]
+    },
+    {
+      "id": "09_impulse",
+      "mission": "M15",
+      "node": "evidence",
+      "theme": "plastic",
+      "layout": "if_then",
+      "description": "План «если — то»",
+      "background": "white_studio",
+      "character": "impulse",
+      "emotion": "neutral",
+      "source": "content/dialogues/M15.json#evidence",
+      "line": "Телефон беру при первом уведомлении.",
+      "choice_texts": [
+        "Если начну задачу, отключу уведомления на 15 минут.",
+        "Буду просто заставлять себя.",
+        "Пока не принимаю решение; сохраню выясненные условия."
+      ],
+      "ui_asset_paths": [
+        "assets/01_retro_macro_console/answer_cream.webp",
+        "assets/05_mechanical_keycap_variants/contrast_back_black.webp",
+        "assets/05_mechanical_keycap_variants/glossy_chat_red.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/01_retro_macro_console/answer_cream.webp",
+        "assets/05_mechanical_keycap_variants/contrast_back_black.webp",
+        "assets/05_mechanical_keycap_variants/glossy_chat_red.webp"
+      ]
+    },
+    {
+      "id": "10_terminal",
+      "mission": "M13",
+      "node": "start",
+      "theme": "hardware",
+      "layout": "terminal_action",
+      "description": "Первый шаг · устройство",
+      "background": "terminal_dark",
+      "character": "terminal",
+      "emotion": "neutral",
+      "source": "content/dialogues/M13.json#start",
+      "line": "Есть цель. Где первое действие?",
+      "choice_texts": [
+        "Какой минимальный результат можно сделать сегодня?",
+        "Сначала идеально изучу всё оборудование.",
+        "Секунду, мне нужно подумать."
+      ],
+      "ui_asset_paths": [
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/05_mechanical_keycap_variants/glossy_idea_navy.webp",
+        "assets/06_hardware_display_transport/display_extra_wide.webp",
+        "assets/06_hardware_display_transport/keypad_4.webp",
+        "assets/07_robot_expressions/friendly.webp",
+        "assets/08_charcoal_inset/answer_02.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/05_mechanical_keycap_variants/glossy_idea_navy.webp",
+        "assets/06_hardware_display_transport/display_extra_wide.webp",
+        "assets/06_hardware_display_transport/keypad_4.webp",
+        "assets/07_robot_expressions/friendly.webp",
+        "assets/08_charcoal_inset/answer_02.webp"
+      ]
+    },
+    {
+      "id": "11_heart",
+      "mission": "E01",
+      "node": "start",
+      "theme": "rose",
+      "layout": "closeup",
+      "description": "Бонус · границы",
+      "background": "pink_studio",
+      "character": "heart",
+      "emotion": "happy",
+      "source": "content/dialogues/E01.json#start",
+      "line": "Можешь помочь? Если занят, ничего страшного.",
+      "choice_texts": [
+        "Что именно и сколько времени?",
+        "Ты наверняка хочешь меня использовать.",
+        "Секунду, мне нужно подумать."
+      ],
+      "ui_asset_paths": [
+        "assets/01_retro_macro_console/answer_lilac.webp",
+        "assets/02_plush_crystal/glass_back.webp",
+        "assets/09_frosted_neon_rgb/heart.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/01_retro_macro_console/answer_lilac.webp",
+        "assets/02_plush_crystal/glass_back.webp",
+        "assets/09_frosted_neon_rgb/heart.webp"
+      ]
+    },
+    {
+      "id": "12_shadow",
+      "mission": "E05",
+      "node": "start",
+      "theme": "charcoal",
+      "layout": "shadow",
+      "description": "Бонус · тишина",
+      "background": "silver_studio",
+      "character": "shadow",
+      "emotion": "neutral",
+      "source": "content/dialogues/E05.json#start",
+      "line": "... Мне надо немного подумать.",
+      "choice_texts": [
+        "Хочешь паузу или вопрос непонятен?",
+        "Ты что-то скрываешь.",
+        "Секунду, мне нужно подумать."
+      ],
+      "ui_asset_paths": [
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/08_charcoal_inset/answer_02.webp",
+        "assets/08_charcoal_inset/search.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/08_charcoal_inset/answer_02.webp",
+        "assets/08_charcoal_inset/search.webp"
+      ]
+    },
+    {
+      "id": "13_goblin",
+      "mission": "X06",
+      "node": "start",
+      "theme": "neon",
+      "layout": "closeup",
+      "description": "Дополнительный сценарий",
+      "background": "black_stage",
+      "character": "neon_goblin_charmer",
+      "emotion": "happy",
+      "source": "content/dialogues/X06.json#start",
+      "line": "Ты круто выглядишь на сцене, неужели откажешься показать работу?",
+      "choice_texts": [
+        "Участие добровольное? Какие условия?",
+        "Пойду, чтобы не выглядел слабым.",
+        "Секунду, мне нужно подумать."
+      ],
+      "ui_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_green_gold.webp",
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/09_frosted_neon_rgb/speech.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_green_gold.webp",
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/09_frosted_neon_rgb/speech.webp"
+      ]
+    },
+    {
+      "id": "14_neurolab",
+      "mission": "NL_SWITCH",
+      "node": null,
+      "theme": "neuro",
+      "layout": "neuro",
+      "description": "NeuroLab · образец механики",
+      "background": "neuro_lab",
+      "character": "terminal",
+      "emotion": "neutral",
+      "source": null,
+      "line": "Новый пример, не сюжетный граф",
+      "choice_texts": [],
+      "ui_asset_paths": [
+        "assets/02_plush_crystal/plush_answer_cream.webp",
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/04_lime_pixel_keycaps/pause.webp",
+        "assets/04_lime_pixel_keycaps/question.webp",
+        "assets/04_lime_pixel_keycaps/retry.webp",
+        "assets/07_robot_expressions/friendly.webp",
+        "assets/09_frosted_neon_rgb/key_help.webp",
+        "assets/11_violet_cloud_emotions/idea.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/02_plush_crystal/plush_answer_cream.webp",
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/04_lime_pixel_keycaps/pause.webp",
+        "assets/04_lime_pixel_keycaps/question.webp",
+        "assets/04_lime_pixel_keycaps/retry.webp",
+        "assets/07_robot_expressions/friendly.webp",
+        "assets/09_frosted_neon_rgb/key_help.webp",
+        "assets/11_violet_cloud_emotions/idea.webp"
+      ]
+    },
+    {
+      "id": "15_boss",
+      "mission": "B10",
+      "node": "p04",
+      "theme": "amber",
+      "layout": "boss",
+      "description": "Финал · фаза 4",
+      "background": "amber_room",
+      "character": "crown",
+      "emotion": "confident",
+      "source": "content/dialogues/B10.json#p04",
+      "line": "Начнём с моей работы.",
+      "choice_texts": [
+        "Сравним порядок по цели и времени.",
+        "Твой статус решает, начинай.",
+        "Пока не подтверждаю решение. Нужны данные."
+      ],
+      "ui_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_magenta_orange.webp",
+        "assets/05_mechanical_keycap_variants/contrast_back_black.webp",
+        "assets/05_mechanical_keycap_variants/glossy_chat_red.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_magenta_orange.webp",
+        "assets/05_mechanical_keycap_variants/contrast_back_black.webp",
+        "assets/05_mechanical_keycap_variants/glossy_chat_red.webp"
+      ],
+      "layout_note": "boss preview corresponds to boss_sequence in map"
+    },
+    {
+      "id": "16_report",
+      "mission": "M01",
+      "node": "end_done",
+      "theme": "hardware",
+      "layout": "report",
+      "description": "Разбор результата",
+      "background": "terminal_dark",
+      "character": "friendly",
+      "emotion": "happy",
+      "source": "content/dialogues/M01.json#end_done",
+      "line": "Договорились. Стартуем с самой срочной части.",
+      "choice_texts": [],
+      "ui_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_green_gold.webp",
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/05_mechanical_keycap_variants/glossy_idea_navy.webp",
+        "assets/07_robot_expressions/friendly.webp",
+        "assets/08_charcoal_inset/answer_03.webp"
+      ],
+      "mockup_asset_paths": [
+        "assets/03_light_dark_liquid_glass/dark_green_gold.webp",
+        "assets/04_lime_pixel_keycaps/back.webp",
+        "assets/05_mechanical_keycap_variants/glossy_idea_navy.webp",
+        "assets/07_robot_expressions/friendly.webp",
+        "assets/08_charcoal_inset/answer_03.webp"
+      ],
+      "source_background": "silver_studio",
+      "background_note": "Report terminal overlay: dark surface over canonical silver background; illustration uses terminal_dark as preview of overlay. Do not replace node background in game.",
+      "source_character": "friendly",
+      "character_note": "The Terminal appears as report narrator, not as a change to source node character."
+    }
+  ],
+  "font_roles": {
+    "body_default": "09_grotesk",
+    "long_text": "09_grotesk",
+    "compact": "10_grotesk_compact",
+    "pixel_title": "01_pixel_text",
+    "boss_title": "02_brick",
+    "mixed_title": "03_hybrid",
+    "status": "04_terminal",
+    "dot_matrix": "05_matrix",
+    "hardware_title": "06_circuit",
+    "verbal_title": "07_arcade",
+    "editorial": "08_italic_pixel"
+  },
+  "background_policy": "Always preserve source node.direction.background; theme adapts contrast, no moral labels.",
+  "terminal_ui_sprite_policy": {
+    "neutral": "assets/07_robot_expressions/friendly.webp",
+    "happy": "assets/07_robot_expressions/happy.webp",
+    "laughing": "assets/07_robot_expressions/laughing.webp",
+    "smug": "assets/07_robot_expressions/mischievous.webp",
+    "confident": "assets/07_robot_expressions/friendly.webp",
+    "suspicious": "assets/07_robot_expressions/skeptical.webp",
+    "sad": "assets/07_robot_expressions/sad.webp",
+    "defeated": "assets/07_robot_expressions/sad.webp",
+    "angry": "assets/07_robot_expressions/angry.webp",
+    "furious": "assets/07_robot_expressions/angry.webp",
+    "shocked": "assets/07_robot_expressions/surprised.webp",
+    "confused": "assets/07_robot_expressions/confused.webp"
+  }
+}

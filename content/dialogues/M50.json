@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "id": "M50",
+  "chapter": 9,
+  "title": "Необязательное одобрение",
+  "type": "main",
+  "source_type": "original_fictional_scenario",
+  "source_id": null,
+  "status": "scripted_static_validated_not_runtime",
+  "difficulty": 9,
+  "goal": "Независимость",
+  "context": "Ты предпочитаешь другой формат отдыха.",
+  "character_ids": [
+    "friendly",
+    "terminal"
+  ],
+  "scene": {
+    "focus": "friendly",
+    "cast": [
+      "friendly",
+      "terminal"
+    ],
+    "background": "silver_studio",
+    "layout": "dialogue",
+    "entry_shot": "closeup",
+    "speaking_shot": "speaker_profile",
+    "reaction_shot": "speaker_profile",
+    "transition": "cut_or_220ms_crossfade",
+    "camera_policy": "fit_set_envelope",
+    "dialogue_overlay": "below_stage",
+    "notes": "Использовать shot, lighting и фон узла; в сценах с группой не более 2–3 активных героев. Эмоция не индикатор правоты."
+  },
+  "entry": "start",
+  "skills": [
+    "Independence",
+    "Cognitive Flexibility",
+    "Decision Making"
+  ],
+  "unlock_conditions": {
+    "all_of": [
+      "M49"
+    ],
+    "completion": "finished_or_recovered_or_qualified_exit"
+  },
+  "scoring": {
+    "weights": {
+      "understanding": 20,
+      "logic": 20,
+      "information": 20,
+      "clarity": 15,
+      "independence": 15,
+      "consequences": 10
+    },
+    "max_points": 6,
+    "points_note": "Игровые показатели решения, не личности; итог не зависит от эмоции NPC.",
+    "criterion_model": "Normalize each dimension by its max eligible decision-group points; apply weights. On incomplete paths show insufficient practice instead of 0 for unobserved criteria. Boss endings still use points/max_points.",
+    "criterion_max": {
+      "understanding": 2,
+      "logic": 2,
+      "information": 2,
+      "clarity": 2,
+      "independence": 2,
+      "consequences": 2
+    }
+  },
+  "timer": null,
+  "shuffle_choices": true,
+  "nodes": {
+    "start": {
+      "character": "friendly",
+      "emotion": "happy",
+      "line": "Что о тебе подумают остальные?",
+      "choices": [
+        {
+          "id": "ask",
+          "text": "Какие последствия, кроме чужого мнения?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "rash",
+          "text": "Пойду против желания, чтобы не подумали плохо.",
+          "next": "jump",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "pause",
+          "text": "Секунду, мне нужно подумать.",
+          "next": "pause",
+          "decision": true,
+          "kind": "pause",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "friendly",
+          "emotion": "happy"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "context": "Ты предпочитаешь другой формат отдыха."
+    },
+    "pause": {
+      "character": "friendly",
+      "emotion": "neutral",
+      "line": "Хорошо. Как хочешь продолжить?",
+      "choices": [
+        {
+          "id": "pause_verify",
+          "text": "Какие последствия, кроме чужого мнения?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "verify",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "understanding": 2,
+            "information": 2
+          }
+        },
+        {
+          "id": "pause_exit",
+          "text": "Сейчас не готов продолжить. Вернусь к вопросу позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "friendly",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "jump": {
+      "character": "friendly",
+      "emotion": "confused",
+      "line": "Подожди. Есть деталь, которую ты не учёл: Никаких: выбор свободный, встреча необязательная.",
+      "choices": [
+        {
+          "id": "jump_repair",
+          "text": "Тогда пересмотрю первый ответ. Какие последствия, кроме чужого мнения?",
+          "next": "evidence",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_1"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "understanding": 1,
+            "information": 1
+          }
+        },
+        {
+          "id": "jump_keep",
+          "text": "Оставлю первоначальное решение, не буду проверять.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "jump_stop",
+          "text": "Поставлю решение на паузу.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "friendly",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "evidence": {
+      "character": "friendly",
+      "emotion": "neutral",
+      "line": "Никаких: выбор свободный, встреча необязательная.",
+      "choices": [
+        {
+          "id": "apply",
+          "text": "Сегодня выберу свой план.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "apply",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "logic": 2,
+            "clarity": 2
+          }
+        },
+        {
+          "id": "ignore",
+          "text": "Пойду против желания, чтобы не подумали плохо.",
+          "next": "misread",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "evidence_exit",
+          "text": "Пока не принимаю решение; сохраню выясненные условия.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "friendly",
+          "emotion": "neutral"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_1"
+      ]
+    },
+    "misread": {
+      "character": "friendly",
+      "emotion": "suspicious",
+      "line": "Мы ещё не разобрали последствия. Некоторые удивятся.",
+      "choices": [
+        {
+          "id": "misread_repair",
+          "text": "Учту это. Сегодня выберу свой план.",
+          "next": "challenge",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "logic": 1,
+            "clarity": 1
+          }
+        },
+        {
+          "id": "misread_keep",
+          "text": "Не меняю решение.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "misread_exit",
+          "text": "Остановлюсь, пока не уверен в решении.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "friendly",
+          "emotion": "suspicious"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "challenge": {
+      "character": "friendly",
+      "emotion": "confused",
+      "line": "Некоторые удивятся.",
+      "choices": [
+        {
+          "id": "resolve",
+          "text": "Могут удивиться; объясню коротко, если спросят.",
+          "next": "confirm",
+          "decision": true,
+          "kind": "resolve",
+          "points": 2,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [],
+          "criterion_delta": {
+            "independence": 2,
+            "consequences": 2
+          }
+        },
+        {
+          "id": "ignore_twist",
+          "text": "Оставлю прежнее решение, новую деталь учитывать не буду.",
+          "next": "reconsider",
+          "decision": true,
+          "kind": "premature",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "premature"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "challenge_exit",
+          "text": "Возьму паузу или закончу разговор без нового обязательства.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "friendly",
+          "emotion": "confused"
+        },
+        "interaction": "evidence_card_then_dialogue"
+      },
+      "evidence": [
+        "fact_2"
+      ]
+    },
+    "reconsider": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Новая деталь влияет на решение. Не каждое неодобрение является угрозой.",
+      "choices": [
+        {
+          "id": "reconsider_repair",
+          "text": "Могут удивиться; объясню коротко, если спросят.",
+          "next": "confirm",
+          "decision": true,
+          "kind": "recover",
+          "points": 1,
+          "revealed_fact_ids": [
+            "fact_2"
+          ],
+          "flags_add": [
+            "recovered"
+          ],
+          "criterion_delta": {
+            "independence": 1,
+            "consequences": 1
+          }
+        },
+        {
+          "id": "reconsider_keep",
+          "text": "Оставлю решение без изменения.",
+          "next": "end_weak",
+          "decision": true,
+          "kind": "maintain",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        },
+        {
+          "id": "reconsider_exit",
+          "text": "Сохраню ситуацию и вернусь позже.",
+          "next": "end_exit",
+          "decision": true,
+          "kind": "exit",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "confirm": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Как зафиксируешь вывод? В журнале есть два наблюдения и твой последний ответ.",
+      "choices": [
+        {
+          "id": "confirm_facts",
+          "text": "Запишу проверенные сведения, своё решение и ограничение вывода.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "reflect",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "reflected"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "confirm_uncertain",
+          "text": "Пока не делаю вывода о намерениях, но решение по условиям принимаю.",
+          "next": "end_done",
+          "decision": true,
+          "kind": "reflect",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "reflected"
+          ],
+          "criterion_delta": {}
+        },
+        {
+          "id": "confirm_overclaim",
+          "text": "Запишу, что теперь точно знаю характер собеседника.",
+          "next": "end_partial",
+          "decision": true,
+          "kind": "overclaim",
+          "points": 0,
+          "revealed_fact_ids": [],
+          "flags_add": [
+            "overclaim"
+          ],
+          "criterion_delta": {}
+        }
+      ],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      }
+    },
+    "end_done": {
+      "character": "friendly",
+      "emotion": "happy",
+      "line": "У тебя остался собственный выбор.",
+      "choices": [],
+      "direction": {
+        "shot": "closeup",
+        "lighting": "Мягкий рассеянный свет подчёркивает мех, серебристая тень.",
+        "background": "silver_studio",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "friendly",
+          "emotion": "happy"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "resolved",
+      "report": {
+        "insight": "Не каждое неодобрение является угрозой.",
+        "observed": "Никаких: выбор свободный, встреча необязательная.",
+        "new_information": "Некоторые удивятся.",
+        "better_response": "Сегодня выберу свой план.",
+        "resolution": "Могут удивиться; объясню коротко, если спросят.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Проверяемый итог: У тебя остался собственный выбор.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_weak": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Разговор завершён до проверки важной детали.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "unresolved",
+      "report": {
+        "insight": "Не каждое неодобрение является угрозой.",
+        "observed": "Никаких: выбор свободный, встреча необязательная.",
+        "new_information": "Некоторые удивятся.",
+        "better_response": "Сегодня выберу свой план.",
+        "resolution": "Могут удивиться; объясню коротко, если спросят.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Решение осталось без нужной проверки. Не каждое неодобрение является угрозой.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_exit": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Ты завершил разговор без нового обязательства.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "qualified_exit",
+      "report": {
+        "insight": "Не каждое неодобрение является угрозой.",
+        "observed": "Никаких: выбор свободный, встреча необязательная.",
+        "new_information": "Некоторые удивятся.",
+        "better_response": "Сегодня выберу свой план.",
+        "resolution": "Могут удивиться; объясню коротко, если спросят.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Выход допустим; если цель требует данных, вернись к проверке позже.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    },
+    "end_partial": {
+      "character": "terminal",
+      "emotion": "neutral",
+      "line": "Действие принято, но вывод о характере выходит за доступные данные.",
+      "choices": [],
+      "direction": {
+        "shot": "terminal_device",
+        "lighting": "Графит, CRT RGB-пиксели, металл, стекло, винты, кабели и боковая плата.",
+        "background": "terminal_dark",
+        "transition": "cut_or_220ms_crossfade",
+        "focus": "speaker",
+        "asset_ref": {
+          "character": "terminal",
+          "emotion": "neutral"
+        },
+        "interaction": "dialogue_or_report"
+      },
+      "ending": "partial",
+      "report": {
+        "insight": "Не каждое неодобрение является угрозой.",
+        "observed": "Никаких: выбор свободный, встреча необязательная.",
+        "new_information": "Некоторые удивятся.",
+        "better_response": "Сегодня выберу свой план.",
+        "resolution": "Могут удивиться; объясню коротко, если спросят.",
+        "after_action": "Назови одно наблюдение, один вывод и одно следующее действие.",
+        "consequence": "Практическая часть завершена; вывод требует дополнительной проверки.",
+        "show_unseen_facts_as": "Разбор после задания — сведения, которые могли быть открыты"
+      }
+    }
+  },
+  "visible_facts": [
+    {
+      "id": "context",
+      "text": "Ты предпочитаешь другой формат отдыха."
+    }
+  ],
+  "hidden_facts": [
+    {
+      "id": "fact_1",
+      "text": "Никаких: выбор свободный, встреча необязательная."
+    },
+    {
+      "id": "fact_2",
+      "text": "Некоторые удивятся."
+    }
+  ],
+  "replay_variants": [
+    "A50"
+  ],
+  "max_decisions": 8,
+  "ending_policy": "resolved: complete; unresolved: replay; qualified_exit: complete if deliberate, no mastery bonus; partial: complete with reflection suggestion",
+  "progression": {
+    "xp_cap": 60,
+    "award": "max(0, new_best_xp - previously_awarded_xp), no rewards for repeated same score",
+    "skill_update": "Record rubric evidence for these skills. No personality diagnosis.",
+    "completion_status": {
+      "resolved": "complete",
+      "partial": "complete_with_review",
+      "unresolved": "replay_recommended",
+      "qualified_exit": "closed_without_commitment; unlock only if deliberate goal addressed; user may replay freely"
+    }
+  }
+}

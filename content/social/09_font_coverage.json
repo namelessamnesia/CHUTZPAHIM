@@ -1,0 +1,52 @@
+[
+  {
+    "path": "fonts/01_pixel_text.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/02_brick.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/03_hybrid.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/04_terminal.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/05_matrix.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/06_circuit.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/07_arcade.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/08_italic_pixel.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/09_grotesk.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  },
+  {
+    "path": "fonts/10_grotesk_compact.ttf",
+    "russian_alphabet_complete": true,
+    "missing": ""
+  }
+]

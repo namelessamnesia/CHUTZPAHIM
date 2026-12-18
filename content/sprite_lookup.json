@@ -1,0 +1,5820 @@
+{
+  "schema_version": 3,
+  "canvas": [
+    448,
+    448
+  ],
+  "pivot": [
+    224,
+    224
+  ],
+  "runtime_root": "assets/sprites",
+  "emotions": {
+    "neutral": "нейтральность",
+    "happy": "радость",
+    "laughing": "смех",
+    "smug": "ехидство",
+    "confident": "уверенность",
+    "suspicious": "подозрение",
+    "sad": "грусть",
+    "defeated": "разочарование",
+    "angry": "злость",
+    "furious": "ярость",
+    "shocked": "удивление",
+    "confused": "замешательство"
+  },
+  "characters": {
+    "analyst": {
+      "name": "The Analyst",
+      "preferred_background": "blue_glass",
+      "available_count": 6,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            21,
+            421,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/analyst/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            21,
+            21,
+            427,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/analyst/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            21,
+            427,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            23,
+            21,
+            421,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            23,
+            21,
+            421,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/analyst/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            22,
+            426,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/analyst/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            22,
+            426,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/analyst/sad.webp",
+          "actual_emotion": "sad",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            22,
+            22,
+            426,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/analyst/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            23,
+            424,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/analyst/angry.webp",
+          "actual_emotion": "angry",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            22,
+            23,
+            424,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/analyst/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            24,
+            427,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/analyst/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            21,
+            24,
+            427,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "opportunist": {
+      "name": "The Opportunist",
+      "preferred_background": "amber_room",
+      "available_count": 6,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/opportunist/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            23,
+            21,
+            425,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/opportunist/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            21,
+            425,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/opportunist/happy.webp",
+          "actual_emotion": "happy",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            23,
+            21,
+            425,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/opportunist/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            27,
+            21,
+            423,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/opportunist/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            21,
+            424,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/opportunist/confused.webp",
+          "actual_emotion": "confused",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            26,
+            23,
+            426,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/opportunist/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            26,
+            22,
+            424,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/opportunist/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            26,
+            22,
+            424,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/opportunist/furious.webp",
+          "actual_emotion": "furious",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            23,
+            24,
+            425,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/opportunist/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            24,
+            425,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/opportunist/confused.webp",
+          "actual_emotion": "confused",
+          "exact": false,
+          "status": "fallback",
+          "alpha_bbox": [
+            26,
+            23,
+            426,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/opportunist/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            26,
+            23,
+            426,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "friendly": {
+      "name": "The Friendly",
+      "preferred_background": "silver_studio",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            33,
+            22,
+            412,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/friendly/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            32,
+            22,
+            415,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/friendly/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            34,
+            22,
+            415,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/friendly/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            37,
+            22,
+            415,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/friendly/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            32,
+            22,
+            413,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/friendly/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            32,
+            22,
+            415,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/friendly/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            34,
+            21,
+            416,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/friendly/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            37,
+            22,
+            416,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/friendly/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            32,
+            27,
+            413,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/friendly/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            32,
+            27,
+            417,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/friendly/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            35,
+            27,
+            416,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/friendly/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            36,
+            27,
+            417,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "charmer": {
+      "name": "The Charmer",
+      "preferred_background": "white_studio",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            24,
+            426,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/charmer/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            24,
+            25,
+            424,
+            423
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/charmer/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            24,
+            25,
+            424,
+            423
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/charmer/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            26,
+            25,
+            424,
+            422
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/charmer/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            23,
+            427,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/charmer/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            24,
+            425,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/charmer/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            24,
+            425,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/charmer/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            25,
+            24,
+            427,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/charmer/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            21,
+            425,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/charmer/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            23,
+            425,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/charmer/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            22,
+            427,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/charmer/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            24,
+            23,
+            427,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "mask": {
+      "name": "The Mask",
+      "preferred_background": "black_stage",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            33,
+            423,
+            414
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/mask/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            35,
+            427,
+            413
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/mask/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            35,
+            427,
+            413
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/mask/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            35,
+            426,
+            413
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/mask/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            34,
+            424,
+            413
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/mask/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            34,
+            427,
+            414
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/mask/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            34,
+            427,
+            413
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/mask/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            35,
+            427,
+            413
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/mask/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            31,
+            424,
+            418
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/mask/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            31,
+            426,
+            417
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/mask/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            24,
+            30,
+            425,
+            419
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/mask/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            22,
+            32,
+            427,
+            415
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "joker": {
+      "name": "The Joker",
+      "preferred_background": "black_stage",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            71,
+            31,
+            377,
+            381
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/joker/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            72,
+            27,
+            375,
+            386
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/joker/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            70,
+            30,
+            378,
+            380
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/joker/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            68,
+            43,
+            378,
+            382
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/joker/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            73,
+            27,
+            389,
+            381
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/joker/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            71,
+            67,
+            375,
+            381
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/joker/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            73,
+            56,
+            376,
+            380
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/joker/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            70,
+            61,
+            376,
+            387
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/joker/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            70,
+            52,
+            378,
+            397
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/joker/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            64,
+            45,
+            385,
+            407
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/joker/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            75,
+            21,
+            415,
+            382
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/joker/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            70,
+            47,
+            381,
+            406
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "skeptic": {
+      "name": "The Skeptic",
+      "preferred_background": "black_stage",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/skeptic/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            34,
+            407,
+            412
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/skeptic/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            35,
+            409,
+            413
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/skeptic/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            42,
+            21,
+            406,
+            409
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/skeptic/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            35,
+            410,
+            411
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/skeptic/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            30,
+            409,
+            418
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/skeptic/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            41,
+            39,
+            407,
+            409
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/skeptic/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            39,
+            40,
+            408,
+            409
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/skeptic/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            39,
+            40,
+            409,
+            408
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/skeptic/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            39,
+            37,
+            409,
+            410
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/skeptic/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            29,
+            410,
+            423
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/skeptic/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            28,
+            410,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/skeptic/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            28,
+            410,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "paradox": {
+      "name": "The Paradox",
+      "preferred_background": "graphite",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/paradox/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            52,
+            49,
+            394,
+            398
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/paradox/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            51,
+            50,
+            396,
+            396
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/paradox/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            50,
+            48,
+            402,
+            400
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/paradox/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            52,
+            49,
+            401,
+            399
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/paradox/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            52,
+            48,
+            396,
+            400
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/paradox/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            54,
+            52,
+            395,
+            397
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/paradox/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            47,
+            54,
+            400,
+            396
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/paradox/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            52,
+            47,
+            401,
+            399
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/paradox/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            54,
+            59,
+            393,
+            389
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/paradox/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            54,
+            55,
+            395,
+            393
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/paradox/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            59,
+            45,
+            427,
+            408
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/paradox/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            52,
+            47,
+            401,
+            400
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "trickster": {
+      "name": "The Trickster",
+      "preferred_background": "final_stage",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            52,
+            25,
+            396,
+            422
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/trickster/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            51,
+            25,
+            396,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/trickster/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            50,
+            25,
+            397,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/trickster/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            50,
+            25,
+            397,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/trickster/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            48,
+            24,
+            401,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/trickster/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            51,
+            23,
+            397,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/trickster/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            50,
+            24,
+            397,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/trickster/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            50,
+            24,
+            398,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/trickster/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            48,
+            22,
+            401,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/trickster/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            48,
+            21,
+            408,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/trickster/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            41,
+            22,
+            407,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/trickster/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            48,
+            22,
+            400,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "heart": {
+      "name": "The Heart",
+      "preferred_background": "pink_studio",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/heart/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            30,
+            21,
+            416,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/heart/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            32,
+            23,
+            415,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/heart/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            29,
+            24,
+            419,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/heart/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            31,
+            23,
+            418,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/heart/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            29,
+            25,
+            416,
+            423
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/heart/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            32,
+            25,
+            415,
+            422
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/heart/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            31,
+            24,
+            417,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/heart/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            31,
+            25,
+            418,
+            422
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/heart/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            30,
+            24,
+            414,
+            425
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/heart/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            31,
+            22,
+            417,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/heart/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            31,
+            22,
+            418,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/heart/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            30,
+            24,
+            419,
+            424
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "crown": {
+      "name": "The Crown",
+      "preferred_background": "amber_room",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/crown/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            38,
+            21,
+            410,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/crown/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            35,
+            21,
+            414,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/crown/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            32,
+            21,
+            416,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/crown/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            38,
+            21,
+            410,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/crown/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            42,
+            23,
+            405,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/crown/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            42,
+            23,
+            405,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/crown/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            42,
+            23,
+            405,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/crown/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            41,
+            27,
+            408,
+            421
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/crown/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            38,
+            21,
+            410,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/crown/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            38,
+            21,
+            410,
+            427
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/crown/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            42,
+            23,
+            405,
+            426
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/crown/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            26,
+            27,
+            422,
+            421
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "clown": {
+      "name": "The Clown",
+      "preferred_background": "black_stage",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/clown/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            29,
+            90,
+            419,
+            362
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/clown/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            85,
+            407,
+            352
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/clown/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            36,
+            76,
+            414,
+            352
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/clown/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            52,
+            81,
+            396,
+            348
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/clown/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            77,
+            427,
+            353
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/clown/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            43,
+            93,
+            405,
+            354
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/clown/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            96,
+            410,
+            352
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/clown/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            46,
+            83,
+            402,
+            342
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/clown/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            21,
+            80,
+            427,
+            372
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/clown/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            39,
+            73,
+            409,
+            368
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/clown/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            44,
+            76,
+            403,
+            355
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/clown/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            46,
+            73,
+            402,
+            354
+          ],
+          "pivot": [
+            224,
+            224
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "head_closeup"
+    },
+    "impulse": {
+      "name": "The Impulse",
+      "preferred_background": "white_studio",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/impulse/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            55,
+            43,
+            394,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/impulse/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            57,
+            46,
+            392,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/impulse/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            54,
+            43,
+            395,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/impulse/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            55,
+            43,
+            394,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/impulse/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            62,
+            56,
+            386,
+            406
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/impulse/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            62,
+            46,
+            386,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/impulse/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            62,
+            39,
+            386,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/impulse/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            49,
+            38,
+            402,
+            408
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/impulse/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            33,
+            16,
+            417,
+            408
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/impulse/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            34,
+            20,
+            414,
+            409
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/impulse/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            43,
+            34,
+            404,
+            408
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/impulse/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            16,
+            16,
+            428,
+            408
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "bust"
+    },
+    "shadow": {
+      "name": "The Shadow",
+      "preferred_background": "silver_studio",
+      "available_count": 12,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            45,
+            169,
+            403,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "happy": {
+          "path": "assets/sprites/shadow/happy.webp",
+          "actual_emotion": "happy",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            45,
+            169,
+            403,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "laughing": {
+          "path": "assets/sprites/shadow/laughing.webp",
+          "actual_emotion": "laughing",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            49,
+            167,
+            400,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "smug": {
+          "path": "assets/sprites/shadow/smug.webp",
+          "actual_emotion": "smug",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            46,
+            167,
+            402,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "confident": {
+          "path": "assets/sprites/shadow/confident.webp",
+          "actual_emotion": "confident",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            46,
+            174,
+            402,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "suspicious": {
+          "path": "assets/sprites/shadow/suspicious.webp",
+          "actual_emotion": "suspicious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            47,
+            174,
+            403,
+            405
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "sad": {
+          "path": "assets/sprites/shadow/sad.webp",
+          "actual_emotion": "sad",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            46,
+            180,
+            402,
+            409
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "defeated": {
+          "path": "assets/sprites/shadow/defeated.webp",
+          "actual_emotion": "defeated",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            40,
+            180,
+            405,
+            409
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "angry": {
+          "path": "assets/sprites/shadow/angry.webp",
+          "actual_emotion": "angry",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            183,
+            424,
+            408
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "furious": {
+          "path": "assets/sprites/shadow/furious.webp",
+          "actual_emotion": "furious",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            23,
+            185,
+            424,
+            409
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "shocked": {
+          "path": "assets/sprites/shadow/shocked.webp",
+          "actual_emotion": "shocked",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            19,
+            179,
+            426,
+            409
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        },
+        "confused": {
+          "path": "assets/sprites/shadow/confused.webp",
+          "actual_emotion": "confused",
+          "exact": true,
+          "status": "exact",
+          "alpha_bbox": [
+            16,
+            179,
+            413,
+            409
+          ],
+          "pivot": [
+            224,
+            405
+          ],
+          "visual_quality": "draft"
+        }
+      },
+      "framing_id": "bust"
+    },
+    "terminal": {
+      "name": "The Terminal",
+      "preferred_background": "terminal_dark",
+      "available_count": 0,
+      "states": {
+        "neutral": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "happy": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "laughing": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "smug": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "confident": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "suspicious": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "sad": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "defeated": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "angry": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "furious": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "shocked": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        },
+        "confused": {
+          "path": null,
+          "actual_emotion": null,
+          "exact": false,
+          "status": "not_drawn"
+        }
+      }
+    },
+    "terminal_plush_ivory": {
+      "name": "Ivory Terminal Plush",
+      "preferred_background": "white_studio",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/terminal_plush_ivory/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            420,
+            420
+          ],
+          "pivot": [
+            210,
+            210
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "flower_skeptic_crimson": {
+      "name": "Crimson Flower Skeptic",
+      "preferred_background": "pink_studio",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/flower_skeptic_crimson/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "cap_smile_shadow": {
+      "name": "Cap Smile Shadow",
+      "preferred_background": "graphite",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/cap_smile_shadow/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            736
+          ],
+          "pivot": [
+            368,
+            368
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "patchwork_skull_rebel": {
+      "name": "Patchwork Skull Rebel",
+      "preferred_background": "silver_studio",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/patchwork_skull_rebel/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            720,
+            691
+          ],
+          "pivot": [
+            360,
+            345
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "pink_victim_mask": {
+      "name": "Pink Victim Mask",
+      "preferred_background": "white_studio",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/pink_victim_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            600,
+            600
+          ],
+          "pivot": [
+            300,
+            300
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "neon_goblin_charmer": {
+      "name": "Neon Goblin Charmer",
+      "preferred_background": "black_stage",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/neon_goblin_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "blue_demon_trickster": {
+      "name": "Blue Demon Trickster",
+      "preferred_background": "black_stage",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/blue_demon_trickster/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "striped_skull_mask": {
+      "name": "Striped Skull Mask",
+      "preferred_background": "blue_glass",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/striped_skull_mask/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1314
+          ],
+          "pivot": [
+            368,
+            657
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "visor_commander": {
+      "name": "Visor Commander",
+      "preferred_background": "silver_studio",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/visor_commander/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1308
+          ],
+          "pivot": [
+            368,
+            654
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "spiked_knight_analyst": {
+      "name": "Spiked Knight Analyst",
+      "preferred_background": "blue_glass",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/spiked_knight_analyst/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            736,
+            1097
+          ],
+          "pivot": [
+            368,
+            548
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "beanie_charmer": {
+      "name": "Beanie Charmer",
+      "preferred_background": "blue_glass",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/beanie_charmer/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            746
+          ],
+          "pivot": [
+            367,
+            373
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "orange_jacket_friendly": {
+      "name": "Orange Jacket Friendly",
+      "preferred_background": "white_studio",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/orange_jacket_friendly/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            632,
+            974
+          ],
+          "pivot": [
+            316,
+            487
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    },
+    "skater_joker": {
+      "name": "Skater Joker",
+      "preferred_background": "neuro_lab",
+      "available_count": 1,
+      "states": {
+        "neutral": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": true,
+          "status": "exact"
+        },
+        "happy": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "laughing": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "smug": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confident": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "suspicious": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "sad": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "defeated": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "angry": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "furious": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "shocked": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        },
+        "confused": {
+          "path": "assets/sprites/skater_joker/neutral.webp",
+          "actual_emotion": "neutral",
+          "alpha_bbox": [
+            0,
+            0,
+            735,
+            981
+          ],
+          "pivot": [
+            367,
+            490
+          ],
+          "visual_quality": "reference_png_single_character",
+          "exact": false,
+          "status": "fallback_missing_art"
+        }
+      }
+    }
+  },
+  "pivot_note": "Use per-frame pivot; actor-specific constant baseline for busts. Default is 224,224.",
+  "canvas_note": "Default 448x448 for legacy sets. Use indexed asset size and actor-specific pivot for expansion references. Do not crop again."
+}

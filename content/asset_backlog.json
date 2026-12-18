@@ -1,0 +1,477 @@
+{
+  "missing_frame_count": 173,
+  "characters": [
+    {
+      "id": "terminal",
+      "group": "classic",
+      "missing_emotions": [
+        "neutral",
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "terminal_plush_ivory",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "flower_skeptic_crimson",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "cap_smile_shadow",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "patchwork_skull_rebel",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "pink_victim_mask",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "neon_goblin_charmer",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "blue_demon_trickster",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "striped_skull_mask",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "visor_commander",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "spiked_knight_analyst",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "beanie_charmer",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "orange_jacket_friendly",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "skater_joker",
+      "group": "classic",
+      "missing_emotions": [
+        "happy",
+        "laughing",
+        "smug",
+        "confident",
+        "suspicious",
+        "sad",
+        "defeated",
+        "angry",
+        "furious",
+        "shocked",
+        "confused"
+      ]
+    },
+    {
+      "id": "fashion_editor",
+      "group": "city",
+      "missing_emotions": [
+        "laughing",
+        "smug",
+        "confident",
+        "defeated",
+        "furious",
+        "confused"
+      ]
+    },
+    {
+      "id": "black_cap",
+      "group": "city",
+      "missing_emotions": [
+        "laughing",
+        "smug",
+        "confident",
+        "defeated",
+        "furious",
+        "confused"
+      ]
+    },
+    {
+      "id": "night_shades",
+      "group": "city",
+      "missing_emotions": [
+        "laughing",
+        "smug",
+        "confident",
+        "defeated",
+        "furious",
+        "confused"
+      ]
+    }
+  ],
+  "new_locations": [
+    {
+      "id": "yoga",
+      "name": "Студия йоги",
+      "palette": "тёплая шалфейная и кремовая",
+      "background_brief": "деревянный пол, коврики, окно, растения, шкафчик",
+      "camera_angles": "вход; общий план ковриков; разговор у выхода",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "никаких оценок тел, никакого давления на нагрузку",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "gym",
+      "name": "Спортзал",
+      "palette": "графит, серо-голубой, лимонная маркировка",
+      "background_brief": "стойка, бутылки, скамья, матовое зеркало",
+      "camera_angles": "у стойки; проход; зона отдыха",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "фокус на коммуникации, доступе и согласии, не на упражнениях",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "cafe",
+      "name": "Кофейня",
+      "palette": "карамель, сливочный, тёмно-красный",
+      "background_brief": "столики, мягкий свет, чашки, окно",
+      "camera_angles": "стоя у стойки; крупный портрет; отдельный сидячий план в будущем",
+      "sprite_compatibility": "standing / portrait; seated pending",
+      "guardrail": "не ставить стоячие полные спрайты на кресла",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "park",
+      "name": "Парк и прогулочная аллея",
+      "palette": "оливковый, светло-бежевый",
+      "background_brief": "скамья, деревья, дорожка, велопарковка",
+      "camera_angles": "встреча; двое рядом; уход из кадра",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "свободный выход из диалога",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "gallery",
+      "name": "Выставка / арт-студия",
+      "palette": "молочный, красный акцент",
+      "background_brief": "постеры без брендов, подиум, проектор",
+      "camera_angles": "двое у стены; три участника на общем плане",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "авторство, обсуждение, разрешение на публикацию",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "bus_stop",
+      "name": "Остановка",
+      "palette": "сине-серый, жёлтый тёплый свет",
+      "background_brief": "стекло, табличка, мокрый асфальт",
+      "camera_angles": "двое; панорама улицы; лицо",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "разговоры короткие и не обязательные",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "market",
+      "name": "Супермаркет",
+      "palette": "нейтральный серый, бирюзовый указатель",
+      "background_brief": "стеллажи, корзины, стойка, табло очереди",
+      "camera_angles": "проход; очередь; крупная реакция",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "простые бытовые ошибки и право отказаться",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "library",
+      "name": "Книжный клуб / библиотека",
+      "palette": "песочный, тёмно-зелёный",
+      "background_brief": "стеллажи, доска, стол",
+      "camera_angles": "у полки; круг участников; портрет говорящего",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "тихая сценография; не копировать книги",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "workshop",
+      "name": "Медиакружок / мастерская",
+      "palette": "индиго, мел, цветные бумажные заметки",
+      "background_brief": "экран, инструменты для творчества, доска задач",
+      "camera_angles": "общий план; выделить документ; лицо",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "источники, совместная работа",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "music",
+      "name": "Музыкальное мероприятие для всех возрастов",
+      "palette": "чернильный, индиго, коралл",
+      "background_brief": "сцена, свет, афиши, зона общения",
+      "camera_angles": "группа у входа; взгляд; портрет",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "без алкоголя и возрастных ограничений",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "roller",
+      "name": "Роллер-площадка",
+      "palette": "голубой, лиловый, ярко-жёлтый",
+      "background_brief": "бортик, разметка, обзорная зона",
+      "camera_angles": "встреча возле борта; портрет; широкий план",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "без имитации опасных трюков",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "chat",
+      "name": "Групповой чат / личные сообщения",
+      "palette": "графит, молочный, лиловые акценты",
+      "background_brief": "аватары, время, цитата, непрочитанные",
+      "camera_angles": "переписка; сравнение двух веток; звонок",
+      "sprite_compatibility": "avatar",
+      "guardrail": "отдельный оригинальный интерфейс, приватность",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "profile",
+      "name": "Профили вымышленных участников клуба",
+      "palette": "чёрный, цветовые карточки",
+      "background_brief": "аватар, общие интересы, приглашение на мероприятие",
+      "camera_angles": "карточка; история активности",
+      "sprite_compatibility": "portrait",
+      "guardrail": "нет реального сервиса знакомств и механики доступа к нему",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "memory",
+      "name": "Ретроспектива эпизода",
+      "palette": "приглушённая сепия, сине-серый",
+      "background_brief": "рамка кадра, дата эпизода, заметка",
+      "camera_angles": "параллельные планы тогда / сейчас",
+      "sprite_compatibility": "portrait / standing",
+      "guardrail": "заметка о чьём-то рассказе не равна факту",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "sms",
+      "name": "Ретро-телефон / записка",
+      "palette": "тёмный бирюзовый корпус, зелёный LCD",
+      "background_brief": "вымышленные клавиши, пиксельный конверт",
+      "camera_angles": "крупный экран; переход в историю",
+      "sprite_compatibility": "avatar",
+      "guardrail": "оригинальный корпус, без чужого бренда",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "club_room",
+      "name": "Клубная комната / встреча друзей",
+      "palette": "тёмный сливовый, розово-бежевый",
+      "background_brief": "стулья на периферии, гирлянда, доска",
+      "camera_angles": "три стоящих героя; поочерёдные крупные планы",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "нейтральное пространство",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "street",
+      "name": "Городская улица / вход",
+      "palette": "сланцевый, тёплый свет витрин",
+      "background_brief": "пешеходная зона, навес, вывески без брендов",
+      "camera_angles": "прохожий; двое разговаривают; лицо",
+      "sprite_compatibility": "standing / portrait",
+      "guardrail": "не преследовать; право на прекращение общения",
+      "asset_status": "planned_background_not_generated"
+    },
+    {
+      "id": "date_observed",
+      "name": "Встреча двух вымышленных взрослых (наблюдение со стороны)",
+      "palette": "пудровый, тёплый серый",
+      "background_brief": "окно кафе, два места, нейтральные чашки",
+      "camera_angles": "два портрета или места за столом после генерации сидячих поз",
+      "sprite_compatibility": "portrait; seated pending",
+      "guardrail": "разбор уважения и автономии третьим лицом, без романтического ролевого взаимодействия",
+      "asset_status": "planned_background_not_generated"
+    }
+  ],
+  "pair_asset_plan": "content/social/07_pair_asset_plan.json",
+  "missing_ui_icons": [
+    "history/transcript (журнал реплик)",
+    "calendar (план событий)",
+    "compare (двойной кадр)",
+    "camera (смена плана)",
+    "people_link (связь двух участников)",
+    "filter (фильтр)",
+    "send (отправить)",
+    "bookmark (сохранить)",
+    "flame (интенсивность сцены, не очки/серия)",
+    "speaker (выделение говорящего; не звук)",
+    "checklist (разбор фактов)"
+  ],
+  "notes": "Missing means not generated. No alias is counted as art. No separate seated or high-resolution face sprites for social actors, nor new 18 finished location backgrounds. Base 10 backgrounds available, city backgrounds baked into frames."
+}

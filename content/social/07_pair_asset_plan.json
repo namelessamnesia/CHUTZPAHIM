@@ -1,0 +1,173 @@
+{
+  "existing_pair_support": "31 individual transparent full-body standing sets: independent states in one stage, no additional renders required for initial portraits or standing scenes.",
+  "pending_reference_pairs": [
+    {
+      "id": "pending_duo",
+      "members": [
+        "pending_duo_a",
+        "pending_duo_b"
+      ],
+      "reference": "две стилизованные подруги на красном фоне",
+      "status": "reference_only_not_in_31_archive",
+      "needed": "separate original fully visible character plates, standing/torso based on approved reference rights; props optional."
+    },
+    {
+      "id": "pending_plush",
+      "members": [
+        "pending_plush_a",
+        "pending_plush_b"
+      ],
+      "reference": "парный плюшевый гротеск",
+      "status": "reference_only_not_in_31_archive",
+      "needed": "original individual standing and seated poses with matching light, separate pair plates if linked arms/overlap."
+    }
+  ],
+  "independent_emotion_order": [
+    "speaker active",
+    "listener neutral or attentive",
+    "silent reaction shifts",
+    "speaker responds independently",
+    "third participant remains or changes only when new information arrives"
+  ],
+  "future_additions": [
+    {
+      "state": "attentive",
+      "purpose": "слушает, не обязательно соглашается",
+      "fallback": "neutral"
+    },
+    {
+      "state": "awkward",
+      "purpose": "социальная неловкость, без автоматического признания вины",
+      "fallback": "nervous"
+    },
+    {
+      "state": "polite_smile",
+      "purpose": "вежливый ответ, не автоматически интерес",
+      "fallback": "joy"
+    },
+    {
+      "state": "relief",
+      "purpose": "после конкретного разрешения ситуации",
+      "fallback": "joy"
+    },
+    {
+      "state": "disappointed",
+      "purpose": "ожидание не совпало с событием",
+      "fallback": "sadness"
+    },
+    {
+      "state": "hurt",
+      "purpose": "задета конкретной репликой, подтверждается контекстом",
+      "fallback": "sadness"
+    },
+    {
+      "state": "disapproval",
+      "purpose": "отдельная реакция, не автоматическая злоба",
+      "fallback": "skepticism"
+    },
+    {
+      "state": "suppressed_laughter",
+      "purpose": "реакция зависит от контекста, не доказательство насмешки",
+      "fallback": "joy"
+    },
+    {
+      "state": "look_side",
+      "purpose": "взгляд на второго собеседника",
+      "fallback": "thoughtful"
+    },
+    {
+      "state": "listen_side",
+      "purpose": "поворот в сторону собеседника",
+      "fallback": "neutral"
+    },
+    {
+      "state": "look_away",
+      "purpose": "отведённый взгляд; не трактовать как ложь",
+      "fallback": "nervous"
+    }
+  ],
+  "baked_pair_keys": [
+    [
+      "neutral",
+      "neutral",
+      "исходная композиция"
+    ],
+    [
+      "confidence",
+      "neutral",
+      "A говорит, B слушает"
+    ],
+    [
+      "neutral",
+      "confidence",
+      "B говорит, A слушает"
+    ],
+    [
+      "joy",
+      "skepticism",
+      "разные реакции на шутку"
+    ],
+    [
+      "skepticism",
+      "joy",
+      "обратная асимметрия"
+    ],
+    [
+      "confidence",
+      "nervous",
+      "A озвучивает предложение, B сомневается"
+    ],
+    [
+      "nervous",
+      "confidence",
+      "обратная асимметрия"
+    ],
+    [
+      "anger",
+      "thoughtful",
+      "A сердится, B обдумывает"
+    ],
+    [
+      "thoughtful",
+      "anger",
+      "B сердится, A обдумывает"
+    ],
+    [
+      "annoyance",
+      "empathy",
+      "A раздражён, B сочувствует"
+    ],
+    [
+      "empathy",
+      "annoyance",
+      "обратная асимметрия"
+    ],
+    [
+      "surprise",
+      "neutral",
+      "различия в осведомлённости"
+    ],
+    [
+      "neutral",
+      "surprise",
+      "обратная асимметрия"
+    ],
+    [
+      "sadness",
+      "empathy",
+      "A расстроен, B слушает"
+    ],
+    [
+      "empathy",
+      "sadness",
+      "обратная асимметрия"
+    ],
+    [
+      "joy",
+      "joy",
+      "совместная радость, если обоснована сценой"
+    ]
+  ],
+  "generation_plan": "Сначала независимые персонажи. Только для физического контакта/перекрытия — 16 ключевых парных композиций (не 144). Для сидящих — минимум neutral, confidence, thoughtful, skepticism, nervous, joy, annoyance у каждого в фиксированной позе; добавлять другие по реальной сцене. Для крупной головы создавать портретную версию лишь после проверки качества текущего кадрирования. Сохранить оригинальный фон на карточках, если это отдельный портрет.",
+  "groups": "3–6 участников: на мобильном экране активны 2–3; остальные аватары и контрпланы. Менять эмоции слушателей позже и выборочно; минимум один нейтральный/независимый участник в неоднозначной сцене. Не моделировать группу как один общий мозг."
+}
