@@ -68,6 +68,8 @@ data class GameProgress(
     val arenaStats: ArenaStats = ArenaStats(),
     val modeRuns: Map<String, ModeRun> = emptyMap(),
     val modeStats: Map<String, ModeStats> = emptyMap(),
+    val neuroRuns: Map<String, NeuroRun> = emptyMap(),
+    val neuroStats: Map<String, NeuroStats> = emptyMap(),
 ) {
     val completedIds: Set<String> get() = completedMissionIds + latestOutcomes.values.filter { it.unlocksNext }.map { it.missionId }
 

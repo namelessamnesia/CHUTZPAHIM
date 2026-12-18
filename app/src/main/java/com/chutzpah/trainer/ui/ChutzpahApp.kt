@@ -62,6 +62,7 @@ import com.chutzpah.trainer.engine.Scenario
 import com.chutzpah.trainer.engine.GameProgress
 import com.chutzpah.trainer.engine.DialogueEngine
 import com.chutzpah.trainer.engine.TrainingProfile
+import com.chutzpah.trainer.engine.neuroGames
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.launch
@@ -219,6 +220,18 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                             if (case == null || saved == null || !case.available(saved.completedIds)) Text("Тренировка ещё недоступна.")
                             else ModeCaseScreen(case, loaded, saved, store, loadScenario, !storageError)
                         }
+                        composable("neuro") {
+                            game?.let { saved ->
+                                NeuroLabScreen(loaded, saved, open = { nav.navigate("neuroGame/$it") },
+                                    openMission = { nav.navigate("mission/$it") })
+                            } ?: Text("Загрузка прогресса…")
+                        }
+                        composable("neuroGame/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
+                            val saved = game
+                            val exercise = neuroGames.firstOrNull { it.id == back.arguments?.getString("id") }
+                            if (saved == null || exercise == null || !exercise.available(saved.completedIds)) Text("Упражнение ещё недоступно.")
+                            else NeuroGameScreen(exercise, loaded, saved, store, !storageError)
+                        }
                         composable("characters") { CharacterList(loaded) { nav.navigate("character/${it.id}") } }
                         composable("character/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
                             val actor = loaded.characters.firstOrNull { it.id == back.arguments?.getString("id") }
@@ -308,10 +321,11 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
             }
         }
         item { MenuButton("Режимы", "Arena · Unmask · The Other Side", "assets/09_frosted_neon_rgb/brain.webp") { navigate("modes") } }
+        item { MenuButton("NeuroLab", "12 упражнений · внимание, память и мышление", "assets/09_frosted_neon_rgb/brain.webp") { navigate("neuro") } }
         item { MenuButton("Повторение", "Тренировки и рекомендации", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("review") } }
         item { MenuButton("Профиль", game?.let { "Уровень ${TrainingProfile(it, catalog).level} · ${TrainingProfile(it, catalog).xp} XP" } ?: "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
         item { MenuButton("Настройки", "Оформление и доступность", "assets/08_charcoal_inset/settings.webp") { navigate("settings") } }
-        item { Text("Версия 0.5.1", style = MaterialTheme.typography.bodySmall) }
+        item { Text("Версия 0.5.2", style = MaterialTheme.typography.bodySmall) }
     }
 }
 

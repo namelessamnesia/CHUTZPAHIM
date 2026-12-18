@@ -119,6 +119,34 @@ class ProgressStore(private val store: DataStore<Preferences>, private val now: 
         }
     }
 
+    suspend fun startNeuro(pack: NeuroPack, id: String, difficulty: Int, expected: NeuroRun?,
+        seed: Int = kotlin.random.Random.nextInt()) {
+        val next = NeuroRun(id, seed, difficulty)
+        val engine = NeuroLabEngine(pack, next)
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(engine.game.available(current.completedIds) && current.neuroRuns[id] == expected)
+            check(expected == null || NeuroLabEngine(pack, expected).finished)
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(),
+                current.copy(neuroRuns = current.neuroRuns + (id to next)))
+        }
+    }
+
+    // null action hides study material; otherwise commits an answer and its result atomically.
+    suspend fun updateNeuro(pack: NeuroPack, expected: NeuroRun, answer: NeuroAnswer?) {
+        val engine = NeuroLabEngine(pack, expected)
+        val next = if (answer == null) engine.hideStudy() else engine.submit(answer)
+        val updated = NeuroLabEngine(pack, next)
+        store.edit { preferences ->
+            val current = gameFrom(preferences)
+            check(engine.game.available(current.completedIds) && current.neuroRuns[expected.gameId] == expected)
+            val stats = if (updated.finished) current.neuroStats + (updated.key to
+                (current.neuroStats[updated.key] ?: NeuroStats()).record(updated.percent())) else current.neuroStats
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(),
+                current.copy(neuroRuns = current.neuroRuns + (expected.gameId to next), neuroStats = stats))
+        }
+    }
+
     suspend fun toggleFavorite(id: String) {
         store.edit { preferences ->
             val current = gameFrom(preferences)

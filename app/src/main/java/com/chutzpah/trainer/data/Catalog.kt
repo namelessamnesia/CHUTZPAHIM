@@ -2,6 +2,8 @@ package com.chutzpah.trainer.data
 
 import com.chutzpah.trainer.engine.ModeCase
 import com.chutzpah.trainer.engine.ModeCasePack
+import com.chutzpah.trainer.engine.NeuroPack
+import com.chutzpah.trainer.engine.neuroGames
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -80,7 +82,7 @@ data class FrameEntry(
 @Serializable
 data class CharacterRegistry(val characters: Map<String, CharacterEntry>)
 
-data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>, val visuals: VisualRegistry = VisualRegistry(), val modeCases: List<ModeCase> = emptyList()) {
+data class Catalog(val missions: List<Mission>, val characters: List<CharacterEntry>, val visuals: VisualRegistry = VisualRegistry(), val modeCases: List<ModeCase> = emptyList(), val neuroPack: NeuroPack = NeuroPack(emptyList())) {
     val scriptedCount: Int get() = missions.count { it.scripted }
     val playableCount: Int get() = missions.count { it.playable }
     fun availableCount(completed: Set<String>) = missions.count { it.available(completed) }
@@ -117,6 +119,9 @@ object CatalogReader {
             case.validate()
             require(missions.any { it.id == case.sourceMissionId && it.playable })
         }
-        return Catalog(missions, registry.characters.values.toList(), VisualRegistry.read(open), cases)
+        val neuro = json.decodeFromString<NeuroPack>(open("modes/neuro_cases.json"))
+        neuro.validate()
+        require(neuroGames.all { game -> missions.any { it.id == game.unlock && it.playable } })
+        return Catalog(missions, registry.characters.values.toList(), VisualRegistry.read(open), cases, neuro)
     }
 }

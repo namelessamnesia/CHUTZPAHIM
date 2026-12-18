@@ -112,6 +112,20 @@ object ProgressBackupCodec {
             require(id in game.modeRuns && stats.completed in 1..1_000_000 &&
                 stats.bestPercent != null && stats.bestPercent in 0..100)
         }
+        for ((id, run) in game.neuroRuns) {
+            require(id == run.gameId && neuroGames.any { it.id == id })
+            val e = NeuroLabEngine(catalog.neuroPack, run)
+            require(e.game.available(game.completedIds))
+            if (e.finished) {
+                val stats = requireNotNull(game.neuroStats[e.key])
+                require(stats.lastPercent == e.percent() && stats.bestPercent >= e.percent())
+            }
+        }
+        val keys = neuroGames.flatMap { g -> (if (g.generated) 1..3 else 1..1).map { level -> "${g.id}/$level" } }.toSet()
+        for ((key, stats) in game.neuroStats) {
+            require(key in keys && key.substringBefore('/') in game.neuroRuns && stats.completed in 1..1_000_000)
+            require(stats.lastPercent in 0..100 && stats.bestPercent in stats.lastPercent..100)
+        }
         for ((id, outcome) in game.latestOutcomes) {
             require(outcome.missionId == id && engine(id).graph.nodes.values.any { it.ending == outcome.ending })
         }
