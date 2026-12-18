@@ -42,7 +42,7 @@ fun NeuroLabScreen(catalog: Catalog, game: GameProgress, open: (String) -> Unit,
                             }
                         }
                     }
-                    Text("Практика конкретных задач, а не измерение IQ. Без гонки со временем и штрафов за пропуски.",
+                    Text("Практика конкретных задач, а не измерение IQ. Без таймера и штрафов за пропущенные дни.",
                         Modifier.padding(vertical = 8.dp))
                 }
                 items(neuroGames, key = { it.id }) { exercise ->
@@ -240,7 +240,7 @@ private fun NeuroTaskContent(task: NeuroTask, run: NeuroRun, theme: VisualTheme,
                     TexturedAnswer(theme, opt.text, enabled) { submit(NeuroAnswer(listOf(opt.id))) }
                 }
             }
-            TextButton({ submit(NeuroAnswer(skipped = true)) }, enabled = enabled) { Text("Пропустить задание") }
+            TextButton({ submit(NeuroAnswer(skipped = true)) }, enabled = enabled) { Text("Пропустить (0 баллов)") }
         }
     }
 }
