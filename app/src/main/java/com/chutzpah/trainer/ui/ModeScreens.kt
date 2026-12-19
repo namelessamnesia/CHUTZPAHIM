@@ -230,7 +230,7 @@ fun ModeCaseScreen(case: ModeCase, catalog: Catalog, game: GameProgress, store: 
         item {
             Text(if (case.mode == UNMASK) "UNMASK" else "THE OTHER SIDE", style = MaterialTheme.typography.labelLarge)
             Text(case.title, style = MaterialTheme.typography.headlineMedium)
-            Text(graph.context)
+            Text(displayText(graph.context))
             if (case.mode == UNMASK) {
                 Card(Modifier.fillMaxWidth()) { Column(Modifier.padding(14.dp)) {
                     Text("Исходное сообщение", style = MaterialTheme.typography.labelLarge)
