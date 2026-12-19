@@ -79,6 +79,17 @@ notes.append(f"template drift: {drift:.0%} of answer options repeat verbatim in 
 if drift > DRIFT_CEILING:
     errors.append(f"template drift {drift:.0%} exceeds {DRIFT_CEILING:.0%}")
 
+# 4. A graph that explains its options must explain every one of them (the post-mission review relies on it).
+explained = 0
+for gid, graph in graphs.items():
+    choices = [c for n in graph["nodes"].values() for c in (n.get("choices") or [])]
+    if any(c.get("explanation", "").strip() for c in choices):
+        explained += 1
+        missing = [c["id"] for c in choices if not c.get("explanation", "").strip()]
+        if missing:
+            errors.append(f"{gid}: options without explanation: {', '.join(missing)}")
+notes.append(f"graphs with per-option explanations: {explained} of {len(graphs)}")
+
 print("\n".join(notes))
 if errors:
     print("\nFAILED:")
