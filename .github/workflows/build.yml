@@ -27,6 +27,8 @@ jobs:
           yes | "$sdkmanager" --licenses > /dev/null
           set -o pipefail
           "$sdkmanager" 'platforms;android-35' 'build-tools;34.0.0'
+      - name: Content quality audit
+        run: python3 -I tools/audit_content_quality.py
       - uses: gradle/actions/setup-gradle@v4
       - name: Unit tests and debug APK
         run: ./gradlew --no-daemon :app:testDebugUnitTest :app:assembleDebug

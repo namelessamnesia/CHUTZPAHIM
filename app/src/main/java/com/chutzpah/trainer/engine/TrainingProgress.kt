@@ -91,7 +91,10 @@ data class SkillScore(val label: String, val percent: Int?, val observedMissions
 
 class TrainingProfile(private val game: GameProgress, private val catalog: Catalog) {
     // XP reflects unique qualified missions and best measured score (never repetition count).
-    fun missionXp(id: String): Int = (if (id in game.completedIds) 50 else 0) +
+    // A bare exit still unlocks the next mission, but a scored mission closed with 0 points earns no completion XP.
+    private fun substantive(id: String): Boolean =
+        (game.bestPoints[id] ?: 1) > 0 || (game.practice[id]?.bestPercent ?: 0) > 0
+    fun missionXp(id: String): Int = (if (id in game.completedIds && substantive(id)) 50 else 0) +
         (game.practice[id]?.bestPercent ?: 0) / 2
     val xp: Int get() = catalog.missions.filter { it.playable }.sumOf { missionXp(it.id) }
     val level: Int get() = (1 + xp / XP_PER_LEVEL).coerceAtMost(40)

@@ -22,6 +22,18 @@ class TrainingProgressTest {
     private fun result(time: Long, score: Int?, qualified: Boolean = true) =
         TrainingResult("M01", "resolved", time, score, qualified = qualified)
 
+    @Test fun bareExitUnlocksNextMissionButEarnsNoXpUntilRealCompletion() {
+        val e = engine("M01")
+        val exit = e.choose(e.choose(e.start(9), "pause"), "pause_exit")
+        var game = GameProgress().record(exit, e.outcome(exit)).withResult(TrainingResult.from(e, exit, day))
+        assertTrue("M01" in game.completedIds)
+        assertTrue(requireNotNull(catalog.mission("M02")).available(game.completedIds))
+        assertEquals(0, TrainingProfile(game, catalog).xp)
+        val done = e.choose(e.choose(e.choose(e.start(12), "ask"), "apply"), "resolve")
+        game = game.record(done, e.outcome(done)).withResult(TrainingResult.from(e, done, 2 * day))
+        assertEquals(100, TrainingProfile(game, catalog).xp)
+    }
+
     @Test fun xpRanksSkillsAndReviewUseRealEvidenceWithoutFarming() {
         assertEquals(14, skillLabels.size)
         assertEquals(skillLabels.keys, catalog.missions.flatMap { it.skills }.toSet())
