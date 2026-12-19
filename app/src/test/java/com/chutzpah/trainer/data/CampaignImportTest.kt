@@ -178,6 +178,21 @@ class CampaignImportTest {
         }
     }
 
+    @Test fun rewrittenSampleMissionsExplainEveryOptionAndKeepScoring() {
+        for (id in listOf("M05", "M33")) {
+            val e = engine(id)
+            val choices = e.graph.nodes.values.flatMap { it.choices }
+            assertTrue(id, choices.isNotEmpty() && choices.all { it.explanation.isNotBlank() })
+            assertEquals(id, choices.size, choices.map { it.text }.toSet().size)
+            val start = e.start(seed = 5)
+            val full = e.choose(e.choose(e.choose(start, "ask"), "apply"), "resolve")
+            assertEquals(id, 6, full.points)
+            val partial = e.choose(e.choose(e.choose(start, "ask_soft"), "apply_soft"), "resolve_soft")
+            assertEquals(id, 3, partial.points)
+            assertEquals(id, 3, partial.decisions)
+        }
+    }
+
     @Test fun bossPauseIsACountedDecisionWorthNoPointsAndContinueIsNot() {
         val e = engine("B10")
         val initial = e.start(7)

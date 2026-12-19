@@ -64,6 +64,8 @@ data class Choice(
     @SerialName("revealed_fact_ids") val revealed: Set<String> = emptySet(),
     @SerialName("flags_add") val flags: Set<String> = emptySet(),
     @SerialName("criterion_delta") val criteria: Map<String, Int> = emptyMap(),
+    /** Optional authored reason shown in the post-mission review for every option, including partial ones. */
+    val explanation: String = "",
 )
 
 @Serializable

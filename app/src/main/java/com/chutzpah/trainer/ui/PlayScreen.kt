@@ -186,6 +186,28 @@ fun PlayScreen(
                 node.report.filterKeys { it in reportNames }.forEach { (key, value) ->
                     item { Text(reportNames.getValue(key), style = MaterialTheme.typography.titleSmall); Text(value) }
                 }
+                val reviewed = attempt.history.filter { it.choiceId != null }.mapNotNull { step ->
+                    graph.nodes[step.node]?.choices
+                        ?.takeIf { options -> options.any { it.explanation.isNotBlank() } }
+                        ?.let { step to it }
+                }
+                if (reviewed.isNotEmpty()) {
+                    item { Text("Разбор ваших решений", style = MaterialTheme.typography.titleSmall) }
+                    reviewed.forEach { (step, options) ->
+                        item {
+                            Card(Modifier.fillMaxWidth()) {
+                                Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                    options.sortedByDescending { it.points }.forEach { option ->
+                                        val chosen = option.id == step.choiceId
+                                        Text((if (chosen) "▶ Ваш выбор · " else "") + "${option.points} б. · ${option.text}",
+                                            style = if (chosen) MaterialTheme.typography.titleSmall else MaterialTheme.typography.bodyMedium)
+                                        if (option.explanation.isNotBlank()) Text(option.explanation, style = MaterialTheme.typography.bodySmall)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
                 if (node.reportFacts.isNotEmpty()) item {
                     Text("Сведения по пройденным фазам", style = MaterialTheme.typography.titleSmall)
                     node.reportFacts.filter { it in attempt.facts }.mapNotNull { graph.facts[it] }.forEach { Text(it) }
