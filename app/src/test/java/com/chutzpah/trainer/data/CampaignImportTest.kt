@@ -178,13 +178,14 @@ class CampaignImportTest {
         }
     }
 
-    @Test fun bossPauseIsAnAuthoredScoredDecisionAndContinueIsNot() {
+    @Test fun bossPauseIsACountedDecisionWorthNoPointsAndContinueIsNot() {
         val e = engine("B10")
         val initial = e.start(7)
         val pause = e.choose(initial, "phase01_pause")
         assertEquals(1, pause.decisions)
-        assertEquals(1, pause.points)
-        assertTrue("understanding" in pause.observedCriteria)
+        // Pausing is always allowed and reveals facts, but it must not earn credit by itself.
+        assertEquals(0, pause.points)
+        assertTrue(pause.observedCriteria.isEmpty())
         val proceed = e.choose(pause, e.choices(pause).single().id)
         assertEquals(1, proceed.decisions)
         assertEquals(2, e.node(proceed).phase)

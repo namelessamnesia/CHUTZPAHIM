@@ -153,15 +153,12 @@
           "next": "start_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_01"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -330,15 +327,12 @@
           "next": "p02_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_02"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -507,15 +501,12 @@
           "next": "p03_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_03"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "independence": 1,
-            "consequences": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -684,15 +675,12 @@
           "next": "p04_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_04"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -861,15 +849,12 @@
           "next": "p05_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_05"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -1038,15 +1023,12 @@
           "next": "p06_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_06"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "independence": 1,
-            "consequences": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -1215,15 +1197,12 @@
           "next": "p07_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_07"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -1392,15 +1371,12 @@
           "next": "p08_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_08"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -1569,15 +1545,12 @@
           "next": "p09_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_09"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "independence": 1,
-            "consequences": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -1746,15 +1719,12 @@
           "next": "p10_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_10"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -1923,15 +1893,12 @@
           "next": "p11_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_11"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -2100,15 +2067,12 @@
           "next": "p12_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_12"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "independence": 1,
-            "consequences": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -2277,15 +2241,12 @@
           "next": "p13_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_13"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -2454,15 +2415,12 @@
           "next": "p14_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_14"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -2631,15 +2589,12 @@
           "next": "p15_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_15"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "independence": 1,
-            "consequences": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -2808,15 +2763,12 @@
           "next": "p16_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_16"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -2985,15 +2937,12 @@
           "next": "p17_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_17"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -3162,15 +3111,12 @@
           "next": "p18_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_18"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "independence": 1,
-            "consequences": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -3339,15 +3285,12 @@
           "next": "p19_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_19"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -3516,15 +3459,12 @@
           "next": "p20_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_20"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
