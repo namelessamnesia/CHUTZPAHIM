@@ -1,0 +1,241 @@
+package com.chutzpah.trainer.ui
+
+import android.content.Context
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import com.chutzpah.trainer.engine.*
+import kotlin.random.Random
+
+@Composable
+private fun Speech(who: String, line: String, mine: Boolean = false) {
+    val colors = MaterialTheme.colorScheme
+    Surface(
+        modifier = Modifier.fillMaxWidth().padding(start = if (mine) 28.dp else 0.dp, end = if (mine) 0.dp else 28.dp),
+        shape = MaterialTheme.shapes.large,
+        color = if (mine) colors.primaryContainer else colors.surfaceVariant
+    ) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+            Text(who, style = MaterialTheme.typography.labelLarge)
+            Text(line, style = MaterialTheme.typography.bodyLarge)
+        }
+    }
+}
+
+@Composable
+fun StudioScreen() {
+    val context = LocalContext.current
+    val prefs = remember(context) { context.getSharedPreferences("verbal_studio", Context.MODE_PRIVATE) }
+    var tab by rememberSaveable { mutableIntStateOf(0) }
+    var selected by rememberSaveable { mutableStateOf("") }
+    var query by rememberSaveable { mutableStateOf("") }
+    var favorites by rememberSaveable { mutableStateOf(false) }
+    var revision by remember { mutableIntStateOf(0) }
+    val scores = remember(revision) { duels.associate { it.id to prefs.getInt("best.${it.id}", -1) } }
+    val scene = duels.find { it.id == selected }
+    val listScroll = rememberScrollState()
+    fun open(id: String) { selected = id }
+    if (scene != null) {
+        BackHandler { selected = "" }
+        key(scene.id) {
+            StudioDuel(scene, scores.getValue(scene.id), finish = { points ->
+                val best = maxOf(points, prefs.getInt("best.${scene.id}", -1))
+                prefs.edit().putInt("best.${scene.id}", best).apply()
+                revision++
+            }, close = { selected = "" }, diary = {
+                selected = ""
+                tab = 1
+                query = scene.title
+                favorites = false
+            })
+        }
+        return
+    }
+    LaunchedEffect(tab, query, favorites) { listScroll.scrollTo(0) }
+    Column(Modifier.fillMaxSize().imePadding().verticalScroll(listScroll).padding(vertical = 12.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text("VERBAL STUDIO", style = MaterialTheme.typography.headlineMedium)
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            listOf("Дуэли", "Дневник", "Архив").forEachIndexed { index, label ->
+                FilterChip(selected = tab == index, onClick = { tab = index; query = ""; favorites = false },
+                    label = { Text(label) })
+            }
+        }
+        if (tab == 0) {
+            Text("Пройдено ${scores.values.count { it >= 0 }} из ${duels.size}   ·   На 5 баллов — ${scores.values.count { it == 5 }}")
+            Text("Сначала придумай ответ вслух. Выбери близкую реплику, выдержи встречный ход и проверь, что было известно в начале.")
+            val pool = duels.filter { scores.getValue(it.id) < 5 }
+            Button({ open(pool.ifEmpty { duels }.random().id) }, Modifier.fillMaxWidth()) {
+                Text(if (pool.isEmpty()) "Случайная сцена" else "Случайная сцена без пятёрки")
+            }
+        } else if (tab == 1) {
+            Text("REAL LIFE · Один план и итог на сцену. Записи и рекорды остаются на устройстве, в экспорт кампании не входят.")
+        } else {
+            Text("Приёмы открываются после дуэли. Книжные заметки — повод для упражнения. Все диалоги вымышлены.")
+            FilterChip(favorites, { favorites = !favorites }, { Text("Только избранное") })
+        }
+        OutlinedTextField(query, { query = it.take(80) }, Modifier.fillMaxWidth(), singleLine = true,
+            label = { Text(if (tab == 2) "Приём, сцена или книга" else "Поиск по сценам") })
+        val visible = duels.filter { d ->
+            val learned = scores.getValue(d.id) >= 0
+            val terms = if (tab == 2 && learned) d.signal + " " + d.explanation else ""
+            (tab != 2 || learned) && (!favorites || prefs.getBoolean("star.${d.id}", false)) &&
+                "${d.title} ${d.partner} ${d.goal} $terms".contains(query.trim(), true)
+        }
+        val books = studioSources.filter { tab == 2 && !favorites &&
+            "${it.title} ${it.chapter} ${it.note}".contains(query.trim(), true) }
+        if (visible.isEmpty() && books.isEmpty()) Text("Нет совпадений. Проверь поиск и фильтры.")
+        visible.forEach { d ->
+            key(d.id) {
+                Card(Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        val best = scores.getValue(d.id)
+                        Text(d.title, style = MaterialTheme.typography.titleLarge)
+                        when (tab) {
+                            0 -> Text(d.goal)
+                            1 -> {
+                                Text(d.drill)
+                                val noteKey = "note.${d.id}"
+                                var note by remember { mutableStateOf(prefs.getString(noteKey, "").orEmpty()) }
+                                OutlinedTextField(note, {
+                                    note = it.take(800)
+                                    prefs.edit().putString(noteKey, note).apply()
+                                }, Modifier.fillMaxWidth(), minLines = 2,
+                                    label = { Text("Если… то я… Что вышло?") },
+                                    supportingText = { Text("Автосохранение · ${note.length}/800") })
+                                if (note.isNotEmpty()) {
+                                    var confirm by remember { mutableStateOf(false) }
+                                    TextButton({ confirm = true }) { Text("Стереть запись") }
+                                    if (confirm) AlertDialog(onDismissRequest = { confirm = false },
+                                        title = { Text("Стереть запись?") },
+                                        confirmButton = { TextButton({
+                                            prefs.edit().remove(noteKey).apply()
+                                            note = ""
+                                            confirm = false
+                                        }) { Text("Стереть") } },
+                                        dismissButton = { TextButton({ confirm = false }) { Text("Отмена") } })
+                                }
+                            }
+                            else -> {
+                                Text(d.signal, color = MaterialTheme.colorScheme.primary)
+                                Text("«${d.opening}»")
+                                Text(d.explanation)
+                                val star = "star.${d.id}"
+                                val marked = prefs.getBoolean(star, false)
+                                TextButton({
+                                    prefs.edit().putBoolean(star, !marked).apply()
+                                    revision++
+                                }) { Text(if (marked) "Убрать из избранного" else "В избранное") }
+                            }
+                        }
+                        OutlinedButton({ open(d.id) }) { Text(if (best < 0) "Начать" else "Повторить · рекорд $best/5") }
+                    }
+                }
+            }
+        }
+        books.forEach { book ->
+            Text(book.title, style = MaterialTheme.typography.titleLarge)
+            Text(book.chapter, color = MaterialTheme.colorScheme.secondary)
+            Text(book.note)
+            OutlinedButton({ open(book.duel) }) { Text("Попробовать сцену") }
+        }
+    }
+}
+
+@Composable
+private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> Unit, diary: () -> Unit) {
+    var seed by rememberSaveable { mutableIntStateOf(Random.nextInt()) }
+    var first by rememberSaveable { mutableIntStateOf(-1) }
+    var last by rememberSaveable { mutableIntStateOf(-1) }
+    var reading by rememberSaveable { mutableIntStateOf(-1) }
+    var draft by rememberSaveable { mutableStateOf("") }
+    var secondDraft by rememberSaveable { mutableStateOf("") }
+    var reveal by rememberSaveable { mutableStateOf(false) }
+    val turn = d.exchanges.getOrNull(first)
+    val end = turn?.finishes?.getOrNull(last)
+    val step = when {
+        turn == null -> 0
+        end == null -> 1
+        reading < 0 -> 2
+        else -> 3
+    }
+    fun replay(keepFirst: Boolean) {
+        if (!keepFirst) { first = -1; draft = "" }
+        last = -1
+        reading = -1
+        secondDraft = ""
+        reveal = false
+        seed = Random.nextInt()
+    }
+    key(step, seed) {
+        Column(Modifier.fillMaxSize().imePadding().verticalScroll(rememberScrollState()).padding(vertical = 10.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            TextButton(close) { Text("‹  К списку") }
+            Text(d.title, style = MaterialTheme.typography.headlineSmall)
+            Text(listOf("01 / Ответ", "02 / Встречный ход", "03 / Проверка версии", "Разбор")[step],
+                color = MaterialTheme.colorScheme.primary)
+            Text(d.goal)
+            Speech(d.partner, d.opening)
+            if (turn != null) {
+                Speech("Ты", turn.line, true)
+                Speech(d.partner, turn.reply)
+            }
+            if (end != null) {
+                Speech("Ты", end.line, true)
+                Speech(d.partner, end.reaction)
+            }
+            if (step < 2 && !reveal) {
+                OutlinedTextField(if (step == 0) draft else secondDraft, {
+                    if (step == 0) draft = it.take(160) else secondDraft = it.take(160)
+                }, Modifier.fillMaxWidth(), label = { Text("Свой вариант · по желанию") },
+                    supportingText = { Text("До 160 знаков. Сравнишь в конце. В диалог идёт выбранная реплика.") })
+                Button({ reveal = true }, Modifier.fillMaxWidth()) { Text("Показать реплики") }
+            } else if (step < 3) {
+                if (step == 2) Text("Что точнее всего описывает первую реплику собеседника?",
+                    style = MaterialTheme.typography.titleMedium)
+                d.order(step, seed, first).forEach { index ->
+                    val line = when (step) {
+                        0 -> d.exchanges[index].line
+                        1 -> d.exchanges[first].finishes[index].line
+                        else -> d.readings[index]
+                    }
+                    OutlinedButton({
+                        when (step) {
+                            0 -> { first = index; reveal = false }
+                            1 -> { last = index; reveal = false }
+                            else -> {
+                                reading = index
+                                finish(d.score(first, last, index))
+                            }
+                        }
+                    }, Modifier.fillMaxWidth()) { Text(line) }
+                }
+            } else if (turn != null && end != null) {
+                Text("Итог ${d.score(first, last, reading)}/5 · рекорд $best/5", style = MaterialTheme.typography.titleLarge)
+                if (draft.isNotBlank()) Speech("Твой черновик", draft, true)
+                Text("Первый ответ · ${turn.points}/2\n${turn.effect}")
+                if (secondDraft.isNotBlank()) Speech("Твой второй вариант", secondDraft, true)
+                Text("Встречный ход · ${end.points}/2\n${end.lesson}")
+                if (reading != 0) Text("Твоя версия — ${d.readings[reading]}")
+                Text("Разбор · ${if (reading == 0) 1 else 0}/1\n${d.signal}", style = MaterialTheme.typography.titleMedium)
+                Text(d.explanation)
+                val other = turn.finishes.filterIndexed { index, _ -> index != last }.maxBy { it.points }
+                Speech("Другой ход · ${other.points}/2", other.line, true)
+                Speech(d.partner, other.reaction)
+                Text(other.lesson)
+                Text(d.drill, color = MaterialTheme.colorScheme.secondary)
+                Button({ replay(true) }, Modifier.fillMaxWidth()) { Text("Переиграть второй ход") }
+                OutlinedButton({ replay(false) }, Modifier.fillMaxWidth()) { Text("Сменить первый ответ") }
+                OutlinedButton(diary, Modifier.fillMaxWidth()) { Text("Записать план в дневник") }
+                TextButton(close) { Text("К списку") }
+            }
+        }
+    }
+}

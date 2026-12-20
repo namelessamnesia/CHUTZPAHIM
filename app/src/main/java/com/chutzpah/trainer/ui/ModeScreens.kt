@@ -19,6 +19,8 @@ import kotlinx.coroutines.launch
 fun ModesScreen(catalog: Catalog, game: GameProgress, navigate: (String) -> Unit) {
     LazyColumn(verticalArrangement = Arrangement.spacedBy(12.dp), contentPadding = PaddingValues(vertical = 12.dp)) {
         item { Text("Тренировочные режимы", style = MaterialTheme.typography.headlineMedium) }
+        item { ModeTile("VERBAL STUDIO", "Диалоги с ответным ходом · дневник · архив",
+            "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("studio") } }
         item {
             ModeTile("THE ARENA", if ("M01" in game.completedIds) "Серии дуэлей · " + game.arenaStats.completedSeries + " завершено"
                 else "Откроется после «Автопилота» (M01)", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("arena") }

@@ -187,6 +187,7 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                                 }
                             } else PlayScreen(mission, loaded, savedGame, store, loadScenario, !storageError, progress.visualTheme) { nav.popBackStack() }
                         }
+                        composable("studio") { StudioScreen() }
                         composable("modes") {
                             game?.let { ModesScreen(loaded, it) { route -> nav.navigate(route) } }
                                 ?: Text("Загрузка прогресса…")
@@ -320,6 +321,7 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
                 navigate("characters")
             }
         }
+        item { MenuButton("Verbal Studio", "Хуцпа · торг, давление и контрходы", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("studio") } }
         item { MenuButton("Режимы", "Arena · Unmask · The Other Side", "assets/09_frosted_neon_rgb/brain.webp") { navigate("modes") } }
         item { MenuButton("NeuroLab", "12 упражнений · внимание, память и мышление", "assets/09_frosted_neon_rgb/brain.webp") { navigate("neuro") } }
         item { MenuButton("Повторение", "Тренировки и рекомендации", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("review") } }
