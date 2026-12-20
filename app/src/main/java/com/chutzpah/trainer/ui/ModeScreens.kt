@@ -288,8 +288,10 @@ fun ModeCaseScreen(case: ModeCase, catalog: Catalog, game: GameProgress, store: 
                     if (run.revealed < activeStep.requiredClues) Text("Сначала откройте доступную запись.")
                 }
                 if (run.revealed >= activeStep.requiredClues) item(key = "predict-${run.seed}-${activeStep.id}") {
-                    RecallPrompt(if (case.mode == UNMASK) "Какой факт опроверг бы твою версию?"
-                        else "Сформулируй самый сильный довод в этой роли.") {
+                    val options = run.options(case)
+                    FreeReply(enabled, { readSpeech(it, options.map { o -> o.text }) }, { _, index ->
+                        save { store.updateMode(case, run, options[index].id) }
+                    }) {
                         run.options(case).forEach { option ->
                             OutlinedButton({ save { store.updateMode(case, run, option.id) } },
                                 enabled = enabled, modifier = Modifier.fillMaxWidth()) { Text(option.text) }

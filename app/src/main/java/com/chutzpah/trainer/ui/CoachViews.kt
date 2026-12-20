@@ -59,7 +59,7 @@ internal fun BranchWorkshop(engine: DialogueEngine, attempt: Attempt, name: (Str
                 var path by rememberSaveable { mutableStateOf(arrayListOf<String>()) }
                 val trials = remember(turn, path) {
                     var cursor = turn.before
-                    path.map { id -> engine.tryChoice(cursor, id).also { cursor = it.after } }
+                    path.map { id -> engine.tryChoice(cursor, id.substringBefore('\n')).also { cursor = it.after } }
                 }
                 val current = trials.lastOrNull()?.after ?: turn.before
                 val graph = engine.graph
@@ -71,8 +71,10 @@ internal fun BranchWorkshop(engine: DialogueEngine, attempt: Attempt, name: (Str
                     }
                 } else {
                     val before = trials.dropLast(1).lastOrNull()?.after ?: turn.before
-                    val move = engine.choices(before).single { it.id == path.last() }
-                    Text("Ты · ${move.text}", style = MaterialTheme.typography.titleMedium)
+                    val move = engine.choices(before).single { it.id == path.last().substringBefore('\n') }
+                    val spoken = path.last().substringAfter('\n', move.text)
+                    if ('\n' in path.last()) Text(engine.interpret(before, spoken).feedback)
+                    Text("Ты · $spoken", style = MaterialTheme.typography.titleMedium)
                     trials.last().responses.forEach { Text("${name(it.speaker)} · ${it.line}") }
                     Text(engine.explain(before, move))
                     if (path.size == 1) {
@@ -99,7 +101,9 @@ internal fun BranchWorkshop(engine: DialogueEngine, attempt: Attempt, name: (Str
                         if (expanded) facts.forEach { Text(it) }
                     }
                     key(current.nodeId) {
-                        RecallPrompt("Как ответишь и что ожидаешь услышать?") {
+                        FreeReply(true, { engine.interpret(current, it) }, { line, index ->
+                            path = ArrayList(path + (engine.choices(current)[index].id + "\n" + line))
+                        }) {
                             engine.choices(current).forEach { choice ->
                                 OutlinedButton({ path = ArrayList(path + choice.id) }, Modifier.fillMaxWidth()) { Text(choice.text) }
                             }
@@ -154,6 +158,45 @@ internal fun DrillScreen(mission: com.chutzpah.trainer.data.Mission, attempt: At
                 Text("Чтобы обновить оценку и дату повторения, пройди миссию заново.")
                 Button(replay, Modifier.fillMaxWidth()) { Text("К полному прохождению") }
             }
+        }
+    }
+}
+
+@Composable
+internal fun FreeReply(enabled: Boolean, read: (String) -> Reading, send: (String, Int) -> Unit,
+                       choices: @Composable () -> Unit) {
+    var draft by rememberSaveable { mutableStateOf("") }
+    var warning by rememberSaveable { mutableStateOf("") }
+    var show by rememberSaveable { mutableStateOf(false) }
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        OutlinedTextField(draft, { draft = it.take(320); warning = "" }, Modifier.fillMaxWidth(),
+            enabled = enabled, label = { Text("Твоя реплика") }, maxLines = 5,
+            supportingText = { Text("Офлайн · сопоставление с ходами сцены · ${draft.length}/320") })
+        if (warning.isNotEmpty()) Text(warning, color = MaterialTheme.colorScheme.error)
+        Button({
+            val line = draft.trim()
+            val match = read(line)
+            if (match.accepted) send(line, match.index) else warning = match.feedback
+        }, Modifier.fillMaxWidth(), enabled = enabled && draft.isNotBlank()) { Text("Ответить своими словами") }
+        TextButton({ show = !show }) { Text(if (show) "Скрыть варианты" else "Показать варианты") }
+        if (show) choices()
+    }
+}
+
+@Composable
+internal fun SpeechResult(engine: DialogueEngine, attempt: Attempt) {
+    val last = attempt.history.lastOrNull { it.choiceId != null && engine.graph.nodes[it.node]?.choices?.any { c -> c.id == it.choiceId && c.decision } == true }
+    if (last?.typed != true) return
+    val turn = remember(attempt) { engine.turns(attempt).last() }
+    val reading = remember(turn) { engine.interpret(turn.before, last.line) }
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Ты · ${last.line}", style = MaterialTheme.typography.titleMedium)
+            val max = engine.choices(turn.before).maxOf { it.points }
+            if (max > 0) Text("За ход · ${turn.chosen.points}/$max")
+            Text("Распознано как «${turn.chosen.text}»")
+            Text(reading.feedback)
+            Text(engine.explain(turn.before, turn.chosen))
         }
     }
 }

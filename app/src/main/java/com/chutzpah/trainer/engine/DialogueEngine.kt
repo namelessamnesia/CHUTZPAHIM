@@ -19,6 +19,7 @@ data class Transcript(
     val criteria: Map<String, Int> = emptyMap(),
     val flags: Set<String> = emptySet(),
     val revealed: Set<String> = emptySet(),
+    val typed: Boolean = false,
 )
 
 @Serializable

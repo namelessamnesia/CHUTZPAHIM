@@ -28,6 +28,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.layout.imePadding
 import com.chutzpah.trainer.engine.skillFor
 import com.chutzpah.trainer.engine.turns
+import com.chutzpah.trainer.engine.say
+import com.chutzpah.trainer.engine.interpret
 import com.chutzpah.trainer.engine.explain
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -166,12 +168,21 @@ fun PlayScreen(
                 Text(node.context ?: graph.context, style = MaterialTheme.typography.bodyMedium)
                 attempt.recalled.forEach { Text(it, color = MaterialTheme.colorScheme.secondary) }
             }
+            val spoken = attempt.history.lastOrNull { it.choiceId != null }
+            if (spoken?.typed == true && node.speaker != null && graph.scoring != null) {
+                item {
+                    val turn = remember(attempt) { loaded.turns(attempt).last() }
+                    val reaction = remember(turn) { loaded.interpret(turn.before, spoken.line).reaction }
+                    if (reaction.isNotBlank()) Text("${name(node.speaker)} · $reaction", style = MaterialTheme.typography.titleMedium)
+                }
+            }
             if (isConversation) {
                 item { ConversationScene(graph, node, attempt, catalog, theme) }
             } else {
                 item { StageScene(graph, node, attempt, catalog, stageHeight) }
                 item { SpeechPanel(node, theme) }
             }
+            item { SpeechResult(loaded, attempt) }
             val evidence = node.evidence.filter { it in attempt.facts }
             if (evidence.isNotEmpty()) item {
                 Card(Modifier.fillMaxWidth()) {
@@ -222,7 +233,7 @@ fun PlayScreen(
                         val decision = options.any { it.decision }
                         if (decision) {
                             val previous = remember(attempt) { loaded.turns(attempt).lastOrNull() }
-                            if (previous != null) {
+                            if (previous != null && attempt.history.lastOrNull { it.typed || it.choiceId != null }?.typed != true) {
                                 var show by rememberSaveable { mutableStateOf(false) }
                                 TextButton({ show = !show }) { Text(if (show) "Скрыть разбор" else "Разобрать прошлый ход") }
                                 if (show) {
@@ -239,9 +250,10 @@ fun PlayScreen(
                                 }
                             }
                         }
-                        if (decision && blind) RecallPrompt(
-                            if (graph.scoring == null) "Что уже сказано и что пока лишь кажется?"
-                            else "Что ты скажешь? После сравнения выбери ближайшую реплику.", content = answers)
+                        if (decision && blind) FreeReply(enabled,
+                            read = { loaded.interpret(attempt, it) },
+                            send = { text, _ -> apply { loaded.say(attempt, text) } },
+                            choices = answers)
                         else answers()
                     }
                 }

@@ -157,7 +157,8 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
     var reading by rememberSaveable { mutableIntStateOf(-1) }
     var draft by rememberSaveable { mutableStateOf("") }
     var secondDraft by rememberSaveable { mutableStateOf("") }
-    var reveal by rememberSaveable { mutableStateOf(false) }
+    var firstTip by rememberSaveable { mutableStateOf("") }
+    var lastTip by rememberSaveable { mutableStateOf("") }
     val turn = d.exchanges.getOrNull(first)
     val end = turn?.finishes?.getOrNull(last)
     val step = when {
@@ -171,7 +172,8 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
         last = -1
         reading = -1
         secondDraft = ""
-        reveal = false
+        lastTip = ""
+        if (!keepFirst) firstTip = ""
         seed = Random.nextInt()
     }
     key(step, seed) {
@@ -184,44 +186,43 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
             Text(d.goal)
             Speech(d.partner, d.opening)
             if (turn != null) {
-                Speech("Ты", turn.line, true)
-                Speech(d.partner, turn.reply)
+                Speech("Ты", draft.ifBlank { turn.line }, true)
+                val intro = if (draft.isEmpty()) "" else remember(draft) { readSpeech(draft, d.exchanges.map { it.line }).reaction }
+                Speech(d.partner, listOf(intro, turn.reply).filter { it.isNotEmpty() }.joinToString(" "))
             }
             if (end != null) {
-                Speech("Ты", end.line, true)
+                Speech("Ты", secondDraft.ifBlank { end.line }, true)
                 Speech(d.partner, end.reaction)
             }
-            if (step < 2 && !reveal) {
-                OutlinedTextField(if (step == 0) draft else secondDraft, {
-                    if (step == 0) draft = it.take(160) else secondDraft = it.take(160)
-                }, Modifier.fillMaxWidth(), label = { Text("Свой вариант · по желанию") },
-                    supportingText = { Text("До 160 знаков. Сравнишь в конце. В диалог идёт выбранная реплика.") })
-                Button({ reveal = true }, Modifier.fillMaxWidth()) { Text("Показать реплики") }
-            } else if (step < 3) {
-                if (step == 2) Text("Что точнее всего описывает первую реплику собеседника?",
-                    style = MaterialTheme.typography.titleMedium)
-                d.order(step, seed, first).forEach { index ->
-                    val line = when (step) {
-                        0 -> d.exchanges[index].line
-                        1 -> d.exchanges[first].finishes[index].line
-                        else -> d.readings[index]
+            if (step < 2) {
+                val lines = if (step == 0) d.exchanges.map { it.line } else d.exchanges[first].finishes.map { it.line }
+                fun chooseLine(index: Int, line: String) {
+                    val tip = if (line.isBlank()) "" else readSpeech(line, lines).feedback
+                    if (step == 0) { draft = line; firstTip = tip; first = index }
+                    else { secondDraft = line; lastTip = tip; last = index }
+                }
+                if (step == 1 && firstTip.isNotEmpty()) Text(firstTip)
+                FreeReply(true, { readSpeech(it, lines) }, { line, index -> chooseLine(index, line) }) {
+                    d.order(step, seed, first).forEach { i ->
+                        OutlinedButton({ chooseLine(i, "") }, Modifier.fillMaxWidth()) { Text(lines[i]) }
                     }
-                    OutlinedButton({
-                        when (step) {
-                            0 -> { first = index; reveal = false }
-                            1 -> { last = index; reveal = false }
-                            else -> {
-                                reading = index
-                                finish(d.score(first, last, index))
-                            }
-                        }
-                    }, Modifier.fillMaxWidth()) { Text(line) }
+                }
+            } else if (step == 2) {
+                Text("Что точнее всего описывает первую реплику собеседника?", style = MaterialTheme.typography.titleMedium)
+                fun rate(index: Int) {
+                    reading = index
+                    finish(d.score(first, last, index))
+                }
+                FreeReply(true, { readSpeech(it, d.readings) }, { _, index -> rate(index) }) {
+                    d.order(step, seed, first).forEach { i ->
+                        OutlinedButton({ rate(i) }, Modifier.fillMaxWidth()) { Text(d.readings[i]) }
+                    }
                 }
             } else if (turn != null && end != null) {
                 Text("Итог ${d.score(first, last, reading)}/5 · рекорд $best/5", style = MaterialTheme.typography.titleLarge)
-                if (draft.isNotBlank()) Speech("Твой черновик", draft, true)
+                if (firstTip.isNotBlank()) Text(firstTip + "\nБлижайшая реплика · " + turn.line)
                 Text("Первый ответ · ${turn.points}/2\n${turn.effect}")
-                if (secondDraft.isNotBlank()) Speech("Твой второй вариант", secondDraft, true)
+                if (lastTip.isNotBlank()) Text(lastTip + "\nБлижайшая реплика · " + end.line)
                 Text("Встречный ход · ${end.points}/2\n${end.lesson}")
                 if (reading != 0) Text("Твоя версия — ${d.readings[reading]}")
                 Text("Разбор · ${if (reading == 0) 1 else 0}/1\n${d.signal}", style = MaterialTheme.typography.titleMedium)

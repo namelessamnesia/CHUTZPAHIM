@@ -68,7 +68,7 @@ object ProgressBackupCodec {
                     require(choice.node == rebuilt.nodeId)
                     val original = e.node(rebuilt).choices.single { it.id == choice.choiceId }
                     val index = rebuilt.history.size
-                    rebuilt = e.choose(rebuilt, original.id)
+                    rebuilt = if (choice.typed) e.say(rebuilt, choice.line) else e.choose(rebuilt, original.id)
                     // An older build recorded the original wording. Only that exact text is allowed.
                     if (choice.line == original.text && rebuilt.history[index].line != choice.line) {
                         val history = rebuilt.history.toMutableList()

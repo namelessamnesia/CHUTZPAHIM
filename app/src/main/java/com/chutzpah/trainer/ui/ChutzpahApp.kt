@@ -331,7 +331,7 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
         item { MenuButton("Повторение", "Тренировки и рекомендации", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("review") } }
         item { MenuButton("Профиль", game?.let { "Уровень ${TrainingProfile(it, catalog).level} · ${TrainingProfile(it, catalog).xp} XP" } ?: "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
         item { MenuButton("Настройки", "Оформление и доступность", "assets/08_charcoal_inset/settings.webp") { navigate("settings") } }
-        item { Text("Версия 0.5.4", style = MaterialTheme.typography.bodySmall) }
+        item { Text("Версия 0.5.5", style = MaterialTheme.typography.bodySmall) }
     }
 }
 
