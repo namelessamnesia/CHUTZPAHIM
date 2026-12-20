@@ -123,15 +123,12 @@
           "next": "start_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_01"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -300,15 +297,12 @@
           "next": "p02_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_02"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -477,15 +471,12 @@
           "next": "p03_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_03"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "independence": 1,
-            "consequences": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -654,15 +645,12 @@
           "next": "p04_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_04"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "understanding": 1,
-            "information": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {
@@ -831,15 +819,12 @@
           "next": "p05_pause",
           "decision": true,
           "kind": "pause",
-          "points": 1,
+          "points": 0,
           "revealed_fact_ids": [
             "fact_05"
           ],
           "flags_add": [],
-          "criterion_delta": {
-            "logic": 1,
-            "clarity": 1
-          }
+          "criterion_delta": {}
         }
       ],
       "direction": {

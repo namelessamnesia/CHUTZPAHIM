@@ -146,8 +146,8 @@ fun PlayScreen(
             item { Button({ apply { loaded.start(recalled = recall) } }, enabled = enabled) { Text("Начать заново") } }
         } else if (attempt == null) {
             item {
-                Text(graph.context)
-                Text(graph.goal, color = MaterialTheme.colorScheme.secondary)
+                Text(displayText(graph.context))
+                Text(displayGoal(graph.goal), color = MaterialTheme.colorScheme.secondary)
                 if (graph.timer != null && graph.timer != kotlinx.serialization.json.JsonNull) Text("Таймер отключён; можно отвечать в своём темпе.")
             }
             if (isConversation) item { ConversationScene(graph, null, null, catalog, theme) }
@@ -157,7 +157,7 @@ fun PlayScreen(
         } else {
             val node = loaded.node(attempt)
             item {
-                Text(node.context ?: graph.context, style = MaterialTheme.typography.bodyMedium)
+                Text(displayText(node.context ?: graph.context), style = MaterialTheme.typography.bodyMedium)
                 attempt.recalled.forEach { Text(it, color = MaterialTheme.colorScheme.secondary) }
             }
             if (isConversation) {
@@ -185,6 +185,28 @@ fun PlayScreen(
                 }
                 node.report.filterKeys { it in reportNames }.forEach { (key, value) ->
                     item { Text(reportNames.getValue(key), style = MaterialTheme.typography.titleSmall); Text(value) }
+                }
+                val reviewed = attempt.history.filter { it.choiceId != null }.mapNotNull { step ->
+                    graph.nodes[step.node]?.choices
+                        ?.takeIf { options -> options.any { it.explanation.isNotBlank() } }
+                        ?.let { step to it }
+                }
+                if (reviewed.isNotEmpty()) {
+                    item { Text("Разбор ваших решений", style = MaterialTheme.typography.titleSmall) }
+                    reviewed.forEach { (step, options) ->
+                        item {
+                            Card(Modifier.fillMaxWidth()) {
+                                Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                    options.sortedByDescending { it.points }.forEach { option ->
+                                        val chosen = option.id == step.choiceId
+                                        Text((if (chosen) "▶ Ваш выбор · " else "") + "${option.points} б. · ${option.text}",
+                                            style = if (chosen) MaterialTheme.typography.titleSmall else MaterialTheme.typography.bodyMedium)
+                                        if (option.explanation.isNotBlank()) Text(option.explanation, style = MaterialTheme.typography.bodySmall)
+                                    }
+                                }
+                            }
+                        }
+                    }
                 }
                 if (node.reportFacts.isNotEmpty()) item {
                     Text("Сведения по пройденным фазам", style = MaterialTheme.typography.titleSmall)
