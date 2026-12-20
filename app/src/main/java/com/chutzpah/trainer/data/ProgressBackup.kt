@@ -66,7 +66,15 @@ object ProgressBackupCodec {
                     require(cursor < choices.size)
                     val choice = choices[cursor++]
                     require(choice.node == rebuilt.nodeId)
-                    rebuilt = e.choose(rebuilt, requireNotNull(choice.choiceId))
+                    val original = e.node(rebuilt).choices.single { it.id == choice.choiceId }
+                    val index = rebuilt.history.size
+                    rebuilt = e.choose(rebuilt, original.id)
+                    // An older build recorded the original wording. Only that exact text is allowed.
+                    if (choice.line == original.text && rebuilt.history[index].line != choice.line) {
+                        val history = rebuilt.history.toMutableList()
+                        history[index] = history[index].copy(line = original.text)
+                        rebuilt = rebuilt.copy(history = history)
+                    }
                 }
             }
             require(rebuilt == attempt && cursor == choices.size) { "Invalid saved route" }

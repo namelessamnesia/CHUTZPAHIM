@@ -116,13 +116,13 @@ class DialogueEngine(val graph: Scenario) {
 
     fun choices(attempt: Attempt): List<Choice> {
         val node = node(attempt)
-        return attempt.order[attempt.nodeId].orEmpty().map { id -> node.choices.single { it.id == id } }
+        return attempt.order[attempt.nodeId].orEmpty().map { id -> graph.present(attempt.nodeId, node.choices.single { it.id == id }) }
     }
 
     fun choose(attempt: Attempt, choiceId: String): Attempt {
         require(!attempt.finished)
         val node = node(attempt)
-        val choice = node.choices.single { it.id == choiceId }
+        val choice = graph.present(attempt.nodeId, node.choices.single { it.id == choiceId })
         val count = attempt.decisions + if (choice.decision) 1 else 0
         require(count <= graph.maxDecisions) { "Decision limit exceeded" }
         val totals = attempt.criteria.toMutableMap()

@@ -24,6 +24,11 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.foundation.layout.imePadding
+import com.chutzpah.trainer.engine.skillFor
+import com.chutzpah.trainer.engine.turns
+import com.chutzpah.trainer.engine.explain
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.chutzpah.trainer.data.Catalog
@@ -56,6 +61,7 @@ fun PlayScreen(
     var revision by remember(mission.id) { mutableIntStateOf(0) }
     var pending by remember(mission.id) { mutableStateOf<Attempt?>(null) }
     var showJournal by remember(mission.id) { mutableStateOf(false) }
+    var blind by rememberSaveable { mutableStateOf(true) }
     val scope = rememberCoroutineScope()
     val arenaMode = arenaToken != null
     val attempt = if (arenaMode) game.arena?.takeIf { it.token == arenaToken }?.attempts?.get(mission.id)
@@ -125,7 +131,7 @@ fun PlayScreen(
                 Box(Modifier.matchParentSize().background(if (theme.light) Color(0xFFF2F2E9).copy(alpha = if (darkBackground) .79f else .20f)
                     else Color(0xFF121619).copy(alpha = if (darkBackground) .36f else .70f)))
             }
-            LazyColumn(state = list, modifier = Modifier.fillMaxSize(),
+            LazyColumn(state = list, modifier = Modifier.fillMaxSize().imePadding(),
                 contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
                 verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
@@ -183,6 +189,8 @@ fun PlayScreen(
                     else Text("XP за освоение миссии: ${profile.missionXp(mission.id)} / 100 · Уровень ${profile.level}")
                     if (graph.scoring == null) Text("Для этой сцены нет авторской числовой оценки.")
                 }
+                item(key = "workshop-${attempt.seed}") { BranchWorkshop(loaded, attempt, ::name) }
+                item(key = "transfer-${attempt.seed}") { TransferCard(skillFor(mission, catalog, game)) }
                 node.report.filterKeys { it in reportNames }.forEach { (key, value) ->
                     item { Text(reportNames.getValue(key), style = MaterialTheme.typography.titleSmall); Text(value) }
                 }
@@ -208,8 +216,34 @@ fun PlayScreen(
                 if (arenaMode) item { TexturedAnswer(theme, "К итогам серии", enabled, action = exit) }
                 else item { TexturedAnswer(theme, "Повторить тренировку", enabled) { apply { loaded.start(recalled = recall) } } }
             } else if (node.choices.isNotEmpty()) {
-                loaded.choices(attempt).forEachIndexed { index, choice ->
-                    item { TexturedAnswer(theme, choice.text, enabled, index.takeIf { choice.decision }) { apply { loaded.choose(attempt, choice.id) } } }
+                val options = loaded.choices(attempt)
+                item(key = "choice-${attempt.seed}-${attempt.nodeId}") {
+                    Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
+                        val decision = options.any { it.decision }
+                        if (decision) {
+                            val previous = remember(attempt) { loaded.turns(attempt).lastOrNull() }
+                            if (previous != null) {
+                                var show by rememberSaveable { mutableStateOf(false) }
+                                TextButton({ show = !show }) { Text(if (show) "Скрыть разбор" else "Разобрать прошлый ход") }
+                                if (show) {
+                                    Text("Ты · ${previous.spoken}")
+                                    Text(loaded.explain(previous.before, previous.chosen))
+                                }
+                            }
+                            TextButton({ blind = !blind }) { Text(if (blind) "Сразу показывать варианты" else "Сначала отвечать самому") }
+                        }
+                        val answers: @Composable () -> Unit = {
+                            options.forEachIndexed { index, choice ->
+                                TexturedAnswer(theme, choice.text, enabled, index.takeIf { choice.decision }) {
+                                    apply { loaded.choose(attempt, choice.id) }
+                                }
+                            }
+                        }
+                        if (decision && blind) RecallPrompt(
+                            if (graph.scoring == null) "Что уже сказано и что пока лишь кажется?"
+                            else "Что ты скажешь? После сравнения выбери ближайшую реплику.", content = answers)
+                        else answers()
+                    }
                 }
             } else {
                 item { TexturedAnswer(theme, "Дальше", enabled) { apply { loaded.advance(attempt) } } }

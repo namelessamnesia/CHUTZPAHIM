@@ -187,6 +187,15 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                                 }
                             } else PlayScreen(mission, loaded, savedGame, store, loadScenario, !storageError, progress.visualTheme) { nav.popBackStack() }
                         }
+                        composable("drill/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
+                            val mission = loaded.mission(back.arguments?.getString("id"))
+                            val saved = game
+                            val attempt = mission?.let { saved?.attempts?.get(it.id) }
+                            if (mission == null || saved == null || attempt?.finished != true) Text("Сначала заверши разговор.")
+                            else DrillScreen(mission, attempt, loaded, saved, loadScenario) {
+                                nav.navigate("play/${mission.id}") { popUpTo("drill/{id}") { inclusive = true } }
+                            }
+                        }
                         composable("studio") { StudioScreen() }
                         composable("modes") {
                             game?.let { ModesScreen(loaded, it) { route -> nav.navigate(route) } }
@@ -299,12 +308,7 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
                 }
             }
         }
-        val active = game?.attempts?.values?.lastOrNull { !it.finished }
-        if (active != null) item {
-            Button(onClick = { navigate("play/${active.missionId}") }, modifier = Modifier.fillMaxWidth()) {
-                Text("Продолжить диалог: ${catalog.mission(active.missionId)?.title ?: active.missionId}")
-            }
-        }
+        if (game != null) item { PracticePlan(catalog, game, navigate) }
         val saved = catalog.mission(progress.bookmarkedMissionId)
         if (saved != null) item {
             Button(onClick = { navigate("mission/${saved.id}") }, modifier = Modifier.fillMaxWidth()) {
@@ -327,7 +331,7 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
         item { MenuButton("Повторение", "Тренировки и рекомендации", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("review") } }
         item { MenuButton("Профиль", game?.let { "Уровень ${TrainingProfile(it, catalog).level} · ${TrainingProfile(it, catalog).xp} XP" } ?: "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
         item { MenuButton("Настройки", "Оформление и доступность", "assets/08_charcoal_inset/settings.webp") { navigate("settings") } }
-        item { Text("Версия 0.5.2", style = MaterialTheme.typography.bodySmall) }
+        item { Text("Версия 0.5.4", style = MaterialTheme.typography.bodySmall) }
     }
 }
 

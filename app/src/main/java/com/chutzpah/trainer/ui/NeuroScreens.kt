@@ -25,7 +25,7 @@ import com.chutzpah.trainer.engine.*
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
-private fun neuroTheme(catalog: Catalog) = catalog.visuals.themes["neuro"] ?: VisualTheme(tone = "light")
+internal fun neuroTheme(catalog: Catalog) = catalog.visuals.themes["neuro"] ?: VisualTheme(tone = "light")
 
 @Composable
 fun NeuroLabScreen(catalog: Catalog, game: GameProgress, open: (String) -> Unit, openMission: (String) -> Unit) {
@@ -144,6 +144,12 @@ fun NeuroGameScreen(exercise: NeuroGame, catalog: Catalog, game: GameProgress, s
                             Text("Оценка этого подхода. Она не измеряет интеллект или когнитивные функции вне игры.")
                             Button({ setup = true }, modifier = Modifier.fillMaxWidth(), enabled = canSave && !busy) { Text("Новый подход") }
                         }
+                        item(key = "retry-${run.seed}") {
+                            val misses = remember(engine) { engine.tasks.zip(run.answers)
+                                .filter { (task, answer) -> task.score(answer) < 2 }
+                                .map { (task, _) -> task.copy(options = task.options.shuffled(kotlin.random.Random(run.seed xor task.id.hashCode()))) } }
+                            CorrectionRound(misses, theme)
+                        }
                         items(engine.tasks.zip(run.answers), key = { it.first.id }) { (task, answer) ->
                             Card(Modifier.fillMaxWidth()) {
                                 Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
@@ -169,7 +175,7 @@ fun NeuroGameScreen(exercise: NeuroGame, catalog: Catalog, game: GameProgress, s
                         }
                         item {
                             key(run.seed, task.id) {
-                                NeuroTaskContent(task, run, theme, canSave && !busy,
+                                NeuroTaskContent(task, run.studyHidden, theme, canSave && !busy,
                                     hide = { save { store.updateNeuro(pack, run, null) } },
                                     submit = { answer -> save { store.updateNeuro(pack, run, answer) } })
                             }
@@ -182,8 +188,8 @@ fun NeuroGameScreen(exercise: NeuroGame, catalog: Catalog, game: GameProgress, s
 }
 
 @Composable
-private fun NeuroTaskContent(task: NeuroTask, run: NeuroRun, theme: VisualTheme, enabled: Boolean,
-                    hide: () -> Unit, submit: (NeuroAnswer) -> Unit) {
+private fun NeuroTaskContent(task: NeuroTask, studyHidden: Boolean, theme: VisualTheme, enabled: Boolean,
+                    hide: () -> Unit, submit: (NeuroAnswer) -> Unit, retry: Boolean = false) {
     var chosen by rememberSaveable { mutableStateOf(arrayListOf<String>()) }
     var text by rememberSaveable { mutableStateOf("") }
     fun toggle(id: String) {
@@ -191,7 +197,7 @@ private fun NeuroTaskContent(task: NeuroTask, run: NeuroRun, theme: VisualTheme,
     }
     Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
         Text(task.title, style = MaterialTheme.typography.titleLarge)
-        if (task.study.isNotEmpty() && !run.studyHidden) {
+        if (task.study.isNotEmpty() && !studyHidden) {
             Text("Запомните материал. Переходите дальше, когда будете готовы.")
             Card(Modifier.fillMaxWidth()) {
                 Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -240,7 +246,7 @@ private fun NeuroTaskContent(task: NeuroTask, run: NeuroRun, theme: VisualTheme,
                     TexturedAnswer(theme, opt.text, enabled) { submit(NeuroAnswer(listOf(opt.id))) }
                 }
             }
-            TextButton({ submit(NeuroAnswer(skipped = true)) }, enabled = enabled) { Text("Пропустить (0 баллов)") }
+            TextButton({ submit(NeuroAnswer(skipped = true)) }, enabled = enabled) { Text(if (retry) "Посмотреть решение" else "Пропустить (0 баллов)") }
         }
     }
 }
@@ -292,6 +298,47 @@ private fun SymbolTile(symbol: NeuroSymbol, selected: Boolean, modifier: Modifie
             }
             Text(symbol.shape, color = Color(0xFF26342B), style = MaterialTheme.typography.labelSmall)
             if (selected) Text("Выбрано", color = Color(0xFF26342B), style = MaterialTheme.typography.labelSmall)
+        }
+    }
+}
+
+// Reuse each input's real validator. A retry never writes over the original scored run.
+@Composable
+internal fun CorrectionRound(tasks: List<NeuroTask>, theme: VisualTheme) {
+    if (tasks.isEmpty()) return
+    var index by rememberSaveable { mutableIntStateOf(0) }
+    var correct by rememberSaveable { mutableIntStateOf(0) }
+    var round by rememberSaveable { mutableIntStateOf(0) }
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text("Работа над ошибками", style = MaterialTheme.typography.titleLarge)
+            if (index >= tasks.size) {
+                Text("На полный балл со второй попытки · $correct из ${tasks.size}")
+                OutlinedButton({ index = 0; correct = 0; round++ }) { Text("Пройти ошибки ещё раз") }
+            } else key(round, index) {
+                val task = tasks[index]
+                var hidden by rememberSaveable { mutableStateOf(false) }
+                var answer by rememberSaveable { mutableStateOf<ArrayList<String>?>(null) }
+                var skipped by rememberSaveable { mutableStateOf(false) }
+                val result = answer?.let { NeuroAnswer(it, skipped) }
+                Text("Задание ${index+1} из ${tasks.size} · первый результат сохранён")
+                if (result == null) {
+                    NeuroTaskContent(task, hidden, theme, true, hide = { hidden = true },
+                        submit = { value -> skipped = value.skipped; answer = ArrayList(value.values) }, retry = true)
+                } else {
+                    val points = task.score(result)
+                    Text("Твой ответ · $points/2\n${task.display(result)}")
+                    Text(task.feedback(result))
+                    if (points < 2) {
+                        Text("Сравни · ${task.display(task.bestAnswer())}")
+                        val why = task.feedback(task.bestAnswer())
+                        if (why.isNotBlank() && why != task.feedback(result)) Text(why)
+                    }
+                    Button({ if (points == 2) correct++; index++ }) {
+                        Text(if (index == tasks.lastIndex) "Подвести итог" else "Следующая ошибка")
+                    }
+                }
+            }
         }
     }
 }
