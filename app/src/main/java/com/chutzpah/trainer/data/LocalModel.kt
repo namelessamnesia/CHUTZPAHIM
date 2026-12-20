@@ -5,7 +5,8 @@ import android.net.Uri
 import com.chutzpah.trainer.engine.*
 import com.google.ai.edge.litertlm.Engine
 import com.google.ai.edge.litertlm.EngineConfig
-import com.google.ai.edge.litertlm.Message
+import com.google.ai.edge.litertlm.ConversationConfig
+import com.google.ai.edge.litertlm.ThinkingConfig
 import java.io.File
 import java.security.MessageDigest
 import kotlinx.coroutines.*
@@ -64,7 +65,10 @@ object LocalModel {
                     cacheDir = c.cacheDir.absolutePath, maxNumTokens = 4096)).also { it.initialize(); engine = it }
                 fun generate(prompt: String): String {
                     ensureActive()
-                    return llm.createConversation().use { it.sendMessage(Message.of(prompt)).toString() }
+                    val config = ConversationConfig(maxOutputToken = 650,
+                        thinkingConfig = ThinkingConfig(enableThinking = false),
+                        extraContext = mapOf("enable_thinking" to false))
+                    return llm.createConversation(config).use { it.sendMessage(prompt).toString() }
                 }
                 val all = scene.history + previous.flatMap { listOf("Игрок: ${it.line}", "${scene.role}: ${it.reply}") }
                 var history = all.joinToString("\n")

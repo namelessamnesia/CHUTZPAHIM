@@ -32,7 +32,8 @@ internal fun ModelSettings() {
         scope.launch {
             try { block() }
             catch (e: CancellationException) { throw e }
-            catch (_: Exception) { status = "Проверь файл Qwen3_1.7B.litertlm и свободное место. Импорт принимает только проверенную версию." }
+            catch (_: LinkageError) { status = "Телефон не поддерживает эту сборку LiteRT." }
+            catch (_: Exception) { status = if (installed) "Модель не смогла выполнить проверку. Повтори после освобождения памяти." else "Проверь файл Qwen3_1.7B.litertlm и свободное место. Импорт принимает только проверенную версию." }
             finally {
                 installed = LocalModel.installed(c)
                 active = LocalModel.enabled(c)
@@ -63,6 +64,13 @@ internal fun ModelSettings() {
                     LocalModel.toggle(c, value)
                     if (!value) LocalModel.release(c, false)
                 } })
+                if (active) OutlinedButton({ runTask {
+                    val probe = LanguageScene("Коллега", "Просишь взять дополнительную смену.",
+                        listOf("Коллега: Выйдешь в субботу?"), listOf("Да, выйду", "Нет, я занят"))
+                    val result = LocalModel.respond(c, probe, emptyList(), "В субботу никак, у меня свои планы.")
+                    status = (if (result.route == 1) "Проверка пройдена. Модель распознала отказ." else
+                        "Модель работает, но не распознала тестовый отказ.") + "\n" + result.reply + "\n" + result.review
+                } }) { Text("Проверить модель на примере") }
                 var confirm by remember { mutableStateOf(false) }
                 TextButton({ confirm = true }) { Text("Удалить модель с устройства") }
                 if (confirm) AlertDialog(onDismissRequest = { confirm = false }, title = { Text("Удалить файл модели из приложения?") },
