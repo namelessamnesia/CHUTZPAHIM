@@ -42,7 +42,7 @@ internal fun TransferCard(skill: String) {
 }
 
 @Composable
-internal fun BranchWorkshop(engine: DialogueEngine, attempt: Attempt, name: (String?) -> String) {
+internal fun BranchWorkshop(engine: DialogueEngine, attempt: Attempt, game: GameProgress, name: (String?) -> String) {
     val turns = remember(engine, attempt) { engine.turns(attempt) }
     if (turns.isEmpty()) return
     var index by rememberSaveable(attempt.seed) { mutableIntStateOf(turns.indexOfFirst { it.needsWork }.coerceAtLeast(0)) }
@@ -103,7 +103,7 @@ internal fun BranchWorkshop(engine: DialogueEngine, attempt: Attempt, name: (Str
                     key(current.nodeId) {
                         FreeReply(true, { engine.interpret(current, it) }, { line, index ->
                             path = ArrayList(path + (engine.choices(current)[index].id + "\n" + line))
-                        }, scene = engine.scene(current, name)) {
+                        }, scene = engine.partner(current).let { id -> engine.scene(current, name).inCharacter(id, game.encounters[id].orEmpty()) }) {
                             engine.choices(current).forEach { choice ->
                                 OutlinedButton({ path = ArrayList(path + choice.id) }, Modifier.fillMaxWidth()) { Text(choice.text) }
                             }
@@ -152,7 +152,7 @@ internal fun DrillScreen(mission: com.chutzpah.trainer.data.Mission, attempt: At
         if (loaded == null) item {
             if (failed) Text("Не удалось загрузить сцену.") else CircularProgressIndicator()
         } else {
-            item { BranchWorkshop(loaded, attempt) { id -> catalog.characters.find { it.id == id }?.name ?: id ?: "Ситуация" } }
+            item { BranchWorkshop(loaded, attempt, game) { id -> catalog.characters.find { it.id == id }?.name ?: id ?: "Ситуация" } }
             item { TransferCard(skillFor(mission, catalog, game)) }
             item {
                 Text("Чтобы обновить оценку и дату повторения, пройди миссию заново.")

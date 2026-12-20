@@ -36,9 +36,16 @@ class ProgressStore(private val store: DataStore<Preferences>, private val now: 
     // Only information that actually survived the old save can be recovered; no invented dates.
     suspend fun migrateTraining(loadEngine: suspend (String) -> DialogueEngine?) {
         val snapshot = game.first()
-        if (snapshot.trainingVersion >= 1) return
+        if (snapshot.trainingVersion >= 1 && snapshot.encountersSeeded) return
         var migrated = snapshot
-        for ((id, outcome) in snapshot.latestOutcomes) {
+        if (!snapshot.encountersSeeded && snapshot.encounters.isEmpty()) {
+            val saved = snapshot.attempts.values.sortedBy { snapshot.practice[it.missionId]?.latest?.finishedAt ?: Long.MAX_VALUE }
+            for (attempt in saved + snapshot.arena?.attempts.orEmpty().values) {
+                val engine = loadEngine(attempt.missionId) ?: continue
+                migrated = migrated.seedEncounters(engine, attempt)
+            }
+        }
+        if (snapshot.trainingVersion < 1) for ((id, outcome) in snapshot.latestOutcomes) {
             if (id in snapshot.practice) continue
             val attempt = snapshot.attempts[id]
             val result = if (attempt?.finished == true) {
@@ -51,7 +58,7 @@ class ProgressStore(private val store: DataStore<Preferences>, private val now: 
         store.edit { preferences ->
             // No migration is allowed to overwrite a concurrently modified save.
             if (gameFrom(preferences) == snapshot) {
-                preferences[gameKey] = json.encodeToString(GameProgress.serializer(), migrated.copy(trainingVersion = 1))
+                preferences[gameKey] = json.encodeToString(GameProgress.serializer(), migrated.copy(trainingVersion = 1, encountersSeeded = true))
             }
         }
     }
@@ -63,12 +70,21 @@ class ProgressStore(private val store: DataStore<Preferences>, private val now: 
             val current = gameFrom(preferences)
             check(current.attempts[next.missionId] == expected && expected != next) { "Attempt changed before save" }
             val outcome = engine.outcome(next)
-            var updated = current.record(next, outcome)
+            var updated = current.record(next, outcome).observe(engine, expected, next)
             if (outcome != null) {
                 check(expected?.finished != true) { "Attempt already finished" }
                 updated = updated.withResult(TrainingResult.from(engine, next, now()))
             }
             preferences[gameKey] = json.encodeToString(GameProgress.serializer(), updated)
+        }
+    }
+
+    suspend fun rememberPartner(id: String, event: Encounter?) {
+        require(id in voices)
+        store.edit { prefs ->
+            val game = gameFrom(prefs)
+            val next = if (event == null) game.copy(encounters = game.encounters - id, encountersSeeded = true) else game.rememberMove(id, event)
+            prefs[gameKey] = json.encodeToString(GameProgress.serializer(), next)
         }
     }
 
@@ -89,7 +105,7 @@ class ProgressStore(private val store: DataStore<Preferences>, private val now: 
             check(arena.token == token)
             val updated = arena.record(engine, expected, next)
             val stats = if (updated.finished) current.arenaStats.record(updated) else current.arenaStats
-            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(arena = updated, arenaStats = stats))
+            preferences[gameKey] = json.encodeToString(GameProgress.serializer(), current.copy(arena = updated, arenaStats = stats).observe(engine, expected, next))
         }
     }
 

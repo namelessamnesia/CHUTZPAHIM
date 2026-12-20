@@ -30,6 +30,8 @@ import com.chutzpah.trainer.engine.skillFor
 import com.chutzpah.trainer.engine.turns
 import com.chutzpah.trainer.engine.say
 import com.chutzpah.trainer.engine.scene
+import com.chutzpah.trainer.engine.partner
+import com.chutzpah.trainer.engine.inCharacter
 import com.chutzpah.trainer.engine.acceptModel
 import com.chutzpah.trainer.engine.interpret
 import com.chutzpah.trainer.engine.explain
@@ -202,7 +204,7 @@ fun PlayScreen(
                     else Text("XP за освоение миссии: ${profile.missionXp(mission.id)} / 100 · Уровень ${profile.level}")
                     if (graph.scoring == null) Text("Для этой сцены нет авторской числовой оценки.")
                 }
-                item(key = "workshop-${attempt.seed}") { BranchWorkshop(loaded, attempt, ::name) }
+                item(key = "workshop-${attempt.seed}") { BranchWorkshop(loaded, attempt, game, ::name) }
                 item(key = "transfer-${attempt.seed}") { TransferCard(skillFor(mission, catalog, game)) }
                 node.report.filterKeys { it in reportNames }.forEach { (key, value) ->
                     item { Text(reportNames.getValue(key), style = MaterialTheme.typography.titleSmall); Text(value) }
@@ -255,7 +257,9 @@ fun PlayScreen(
                         if (decision && blind) FreeReply(enabled,
                             read = { loaded.interpret(attempt, it) },
                             send = { text, _ -> apply { loaded.say(attempt, text) } },
-                            scene = loaded.scene(attempt, ::name),
+                            scene = loaded.partner(attempt).let { id ->
+                                loaded.scene(attempt, ::name).inCharacter(id, game.encounters[id].orEmpty())
+                            },
                             onModel = { turns -> apply { loaded.acceptModel(attempt, turns) } },
                             choices = answers)
                         else answers()

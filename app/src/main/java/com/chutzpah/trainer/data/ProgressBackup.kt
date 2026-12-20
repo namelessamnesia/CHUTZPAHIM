@@ -38,6 +38,10 @@ object ProgressBackupCodec {
     suspend fun validate(backup: ProgressBackup, catalog: Catalog, loadScenario: suspend (Mission) -> Scenario) {
         require(backup.format == "CHUTZPAH_PROGRESS" && backup.version == 1)
         val game = backup.game
+        game.encounters.forEach { (id, items) ->
+            require(id in voices && items.size <= 12)
+            require(items.all { it.source.length <= 90 && it.cue.length <= 240 && it.answer.length <= 320 })
+        }
         val playable = catalog.missions.filter { it.playable }.associateBy { it.id }
         val known = catalog.missions.map { it.id }.toSet()
         require(backup.settings.bookmarkedMissionId == null || backup.settings.bookmarkedMissionId in known)

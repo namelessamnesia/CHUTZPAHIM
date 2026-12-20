@@ -30,7 +30,7 @@ private fun Speech(who: String, line: String, mine: Boolean = false) {
 }
 
 @Composable
-fun StudioScreen() {
+fun StudioScreen(game: GameProgress, record: (String, Encounter?) -> Unit) {
     val context = LocalContext.current
     val prefs = remember(context) { context.getSharedPreferences("verbal_studio", Context.MODE_PRIVATE) }
     var tab by rememberSaveable { mutableIntStateOf(0) }
@@ -45,7 +45,9 @@ fun StudioScreen() {
     if (scene != null) {
         BackHandler { selected = "" }
         key(scene.id) {
-            StudioDuel(scene, scores.getValue(scene.id), finish = { points ->
+            val partnerId = "studio_" + scene.id
+            StudioDuel(scene, scores.getValue(scene.id), game.encounters[partnerId].orEmpty(),
+                { event -> record(partnerId, event) }, finish = { points ->
                 val best = maxOf(points, prefs.getInt("best.${scene.id}", -1))
                 prefs.edit().putInt("best.${scene.id}", best).apply()
                 revision++
@@ -150,7 +152,8 @@ fun StudioScreen() {
 }
 
 @Composable
-private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> Unit, diary: () -> Unit) {
+private fun StudioDuel(d: Duel, best: Int, memory: List<Encounter>, record: (Encounter?) -> Unit, finish: (Int) -> Unit, close: () -> Unit, diary: () -> Unit) {
+    val partnerId = "studio_" + d.id
     var seed by rememberSaveable { mutableIntStateOf(Random.nextInt()) }
     var first by rememberSaveable { mutableIntStateOf(-1) }
     var last by rememberSaveable { mutableIntStateOf(-1) }
@@ -188,6 +191,17 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
             Text(listOf("01 / Ответ", "02 / Встречный ход", "03 / Проверка версии", "Разбор")[step],
                 color = MaterialTheme.colorScheme.primary)
             Text(d.goal)
+            if (step == 0 && memory.isNotEmpty()) {
+                var expanded by rememberSaveable { mutableStateOf(false) }
+                TextButton({ expanded = !expanded }) { Text("Память встреч · ${memory.size}") }
+                if (expanded) {
+                    memory.asReversed().forEach { Text(it.cue + "\nТы · " + it.answer) }
+                    var confirm by remember { mutableStateOf(false) }
+                    TextButton({ if (confirm) { record(null); expanded = false } else confirm = true }) {
+                        Text(if (confirm) "Подтвердить очистку" else "Очистить память собеседника")
+                    }
+                }
+            }
             Speech(d.partner, d.opening)
             if (turn != null) {
                 Speech("Ты", draft.ifBlank { turn.line }, true)
@@ -209,7 +223,7 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
                 }
                 if (step == 1 && firstTip.isNotEmpty()) Text(firstTip)
                 FreeReply(true, { readSpeech(it, lines) }, { line, index -> chooseLine(index, line) },
-                    scene = LanguageScene(d.partner, d.goal, context, lines), onModel = { turns ->
+                    scene = LanguageScene(d.partner, d.goal, context, lines).inCharacter(partnerId, memory), onModel = { turns ->
                         chooseLine(turns.last().route, turns.last().line)
                         val log = ArrayList(turns.flatMap { listOf("Игрок: " + it.line, d.partner + ": " + it.reply) })
                         val review = turns.joinToString("\n") { it.reply + "\n" + it.review }
@@ -224,7 +238,20 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
                 Text("Что точнее всего описывает первую реплику собеседника?", style = MaterialTheme.typography.titleMedium)
                 fun rate(index: Int) {
                     reading = index
-                    finish(d.score(first, last, index))
+                    val score = d.score(first, last, index)
+                    val weak = when (d.id) {
+                        "bill" -> TestMove.CROWD
+                        "print" -> TestMove.TIME
+                        "shift", "rent", "credit" -> TestMove.TRADE
+                        "queue", "call", "scope" -> TestMove.LIMIT
+                        else -> TestMove.CHECK
+                    }
+                    val exchange = d.exchanges[first]
+                    val ending = exchange.finishes[last]
+                    record(if (exchange.points < ending.points)
+                        Encounter(d.title, d.opening, draft.ifBlank { exchange.line }, weak, exchange.points == 2)
+                    else Encounter(d.title, exchange.reply, secondDraft.ifBlank { ending.line }, weak, ending.points == 2))
+                    finish(score)
                 }
                 FreeReply(true, { readSpeech(it, d.readings) }, { _, index -> rate(index) },
                     scene = LanguageScene("Тренер", d.goal + " Разбери первую фразу", context, d.readings)) {

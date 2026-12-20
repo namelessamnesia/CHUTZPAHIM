@@ -196,7 +196,11 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                                 nav.navigate("play/${mission.id}") { popUpTo("drill/{id}") { inclusive = true } }
                             }
                         }
-                        composable("studio") { StudioScreen() }
+                        composable("studio") {
+                            game?.let { current -> StudioScreen(current) { id, event ->
+                                save { store.rememberPartner(id, event) }
+                            } }
+                        }
                         composable("modes") {
                             game?.let { ModesScreen(loaded, it) { route -> nav.navigate(route) } }
                                 ?: Text("Загрузка прогресса…")
@@ -246,7 +250,11 @@ fun ChutzpahApp(store: ProgressStore, loadCatalog: suspend () -> Catalog, loadSc
                         composable("character/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { back ->
                             val actor = loaded.characters.firstOrNull { it.id == back.arguments?.getString("id") }
                             if (actor == null) Text("Персонаж не найден.")
-                            else LazyColumn { item { CharacterGallery(actor, loaded.visuals) } }
+                            else LazyColumn {
+                                item { CharacterGallery(actor, loaded.visuals) }
+                                item { PartnerPractice(actor.id, actor.name, game?.encounters?.get(actor.id).orEmpty(),
+                                    !storageError && game != null) { event -> save { store.rememberPartner(actor.id, event) } } }
+                            }
                         }
                         composable("profile") {
                             game?.let { ProfileScreen(loaded, it, progress) { route -> nav.navigate(route) } }
@@ -332,7 +340,7 @@ private fun Home(catalog: Catalog, progress: PlayerProgress, game: GameProgress?
         item { MenuButton("Повторение", "Тренировки и рекомендации", "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("review") } }
         item { MenuButton("Профиль", game?.let { "Уровень ${TrainingProfile(it, catalog).level} · ${TrainingProfile(it, catalog).xp} XP" } ?: "Локальные сохранения", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("profile") } }
         item { MenuButton("Настройки", "Оформление и доступность", "assets/08_charcoal_inset/settings.webp") { navigate("settings") } }
-        item { Text("Версия 0.5.6", style = MaterialTheme.typography.bodySmall) }
+        item { Text("Версия 0.5.7", style = MaterialTheme.typography.bodySmall) }
     }
 }
 
@@ -480,7 +488,7 @@ private fun CharacterList(catalog: Catalog, open: (com.chutzpah.trainer.data.Cha
         Heading("Персонажи")
         OutlinedTextField(search, { search = it }, modifier = Modifier.fillMaxWidth(), label = { Text("Найти персонажа или группу") }, singleLine = true)
         Spacer(Modifier.height(8.dp))
-        Text("Выберите персонажа для просмотра выражений.", style = MaterialTheme.typography.bodySmall)
+        Text("Выбери героя для спарринга, просмотра памяти и мимики.", style = MaterialTheme.typography.bodySmall)
         if (filtered.isEmpty()) Text("Ничего не найдено")
         LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             items(filtered, key = { it.id }) { actor ->
