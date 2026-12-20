@@ -68,8 +68,8 @@ android {
         applicationId = "com.chutzpah.trainer"
         minSdk = 26
         targetSdk = 35
-        versionCode = 10
-        versionName = "0.5.5"
+        versionCode = 11
+        versionName = "0.5.6"
     }
     buildFeatures { compose = true }
     compileOptions {
@@ -90,6 +90,7 @@ tasks.withType<Test>().configureEach {
 }
 
 dependencies {
+    implementation("com.google.ai.edge.litertlm:litertlm-android:0.8.0")
     implementation(libs.androidx.activity.compose)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.material3)
