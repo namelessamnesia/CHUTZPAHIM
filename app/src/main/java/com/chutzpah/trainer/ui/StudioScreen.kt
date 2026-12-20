@@ -159,6 +159,8 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
     var secondDraft by rememberSaveable { mutableStateOf("") }
     var firstTip by rememberSaveable { mutableStateOf("") }
     var lastTip by rememberSaveable { mutableStateOf("") }
+    var firstLog by rememberSaveable { mutableStateOf(arrayListOf<String>()) }
+    var lastLog by rememberSaveable { mutableStateOf(arrayListOf<String>()) }
     val turn = d.exchanges.getOrNull(first)
     val end = turn?.finishes?.getOrNull(last)
     val step = when {
@@ -172,6 +174,8 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
         last = -1
         reading = -1
         secondDraft = ""
+        lastLog = arrayListOf()
+        if (!keepFirst) firstLog = arrayListOf()
         lastTip = ""
         if (!keepFirst) firstTip = ""
         seed = Random.nextInt()
@@ -194,6 +198,8 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
                 Speech("Ты", secondDraft.ifBlank { end.line }, true)
                 Speech(d.partner, end.reaction)
             }
+            val context = listOf(d.opening) + firstLog + (turn?.let { listOf(draft.ifBlank { it.line }, it.reply) }.orEmpty()) +
+                lastLog + (end?.let { listOf(secondDraft.ifBlank { it.line }, it.reaction) }.orEmpty())
             if (step < 2) {
                 val lines = if (step == 0) d.exchanges.map { it.line } else d.exchanges[first].finishes.map { it.line }
                 fun chooseLine(index: Int, line: String) {
@@ -202,7 +208,14 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
                     else { secondDraft = line; lastTip = tip; last = index }
                 }
                 if (step == 1 && firstTip.isNotEmpty()) Text(firstTip)
-                FreeReply(true, { readSpeech(it, lines) }, { line, index -> chooseLine(index, line) }) {
+                FreeReply(true, { readSpeech(it, lines) }, { line, index -> chooseLine(index, line) },
+                    scene = LanguageScene(d.partner, d.goal, context, lines), onModel = { turns ->
+                        chooseLine(turns.last().route, turns.last().line)
+                        val log = ArrayList(turns.flatMap { listOf("Игрок: " + it.line, d.partner + ": " + it.reply) })
+                        val review = turns.joinToString("\n") { it.reply + "\n" + it.review }
+                        if (step == 0) { firstLog = log; firstTip = review }
+                        else { lastLog = log; lastTip = review }
+                    }) {
                     d.order(step, seed, first).forEach { i ->
                         OutlinedButton({ chooseLine(i, "") }, Modifier.fillMaxWidth()) { Text(lines[i]) }
                     }
@@ -213,7 +226,8 @@ private fun StudioDuel(d: Duel, best: Int, finish: (Int) -> Unit, close: () -> U
                     reading = index
                     finish(d.score(first, last, index))
                 }
-                FreeReply(true, { readSpeech(it, d.readings) }, { _, index -> rate(index) }) {
+                FreeReply(true, { readSpeech(it, d.readings) }, { _, index -> rate(index) },
+                    scene = LanguageScene("Тренер", d.goal + " Разбери первую фразу", context, d.readings)) {
                     d.order(step, seed, first).forEach { i ->
                         OutlinedButton({ rate(i) }, Modifier.fillMaxWidth()) { Text(d.readings[i]) }
                     }

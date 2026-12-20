@@ -29,6 +29,8 @@ import androidx.compose.foundation.layout.imePadding
 import com.chutzpah.trainer.engine.skillFor
 import com.chutzpah.trainer.engine.turns
 import com.chutzpah.trainer.engine.say
+import com.chutzpah.trainer.engine.scene
+import com.chutzpah.trainer.engine.acceptModel
 import com.chutzpah.trainer.engine.interpret
 import com.chutzpah.trainer.engine.explain
 import androidx.compose.ui.Modifier
@@ -169,7 +171,7 @@ fun PlayScreen(
                 attempt.recalled.forEach { Text(it, color = MaterialTheme.colorScheme.secondary) }
             }
             val spoken = attempt.history.lastOrNull { it.choiceId != null }
-            if (spoken?.typed == true && node.speaker != null && graph.scoring != null) {
+            if (spoken?.typed == true && spoken.ai.isEmpty() && node.speaker != null && graph.scoring != null) {
                 item {
                     val turn = remember(attempt) { loaded.turns(attempt).last() }
                     val reaction = remember(turn) { loaded.interpret(turn.before, spoken.line).reaction }
@@ -253,6 +255,8 @@ fun PlayScreen(
                         if (decision && blind) FreeReply(enabled,
                             read = { loaded.interpret(attempt, it) },
                             send = { text, _ -> apply { loaded.say(attempt, text) } },
+                            scene = loaded.scene(attempt, ::name),
+                            onModel = { turns -> apply { loaded.acceptModel(attempt, turns) } },
                             choices = answers)
                         else answers()
                     }
@@ -271,7 +275,9 @@ fun PlayScreen(
                     attempt.facts.mapNotNull { graph.facts[it] }.forEach { Text(it) }
                 }
                 attempt.history.forEach { event ->
-                    item { Text("${if (event.choiceId != null) "Ваш выбор" else name(event.speaker)}: ${event.line}") }
+                    if (event.ai.isNotEmpty()) item {
+                        event.ai.forEach { Text("Ты · ${it.line}\nСобеседник · ${it.reply}\n${it.review}") }
+                    } else item { Text("${if (event.choiceId != null) "Ваш выбор" else name(event.speaker)}: ${event.line}") }
                 }
             }
         }

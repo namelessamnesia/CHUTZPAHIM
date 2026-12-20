@@ -111,7 +111,8 @@ data class ModeCasePack(val cases: List<ModeCase>)
 
 @Serializable
 data class ModeRun(val caseId: String, val seed: Int, val side: String? = null,
-    val answers: List<String> = emptyList(), val revealed: Int = 0) {
+    val answers: List<String> = emptyList(), val revealed: Int = 0,
+    val discussions: Map<String, List<ModelTurn>> = emptyMap()) {
     fun finished(case: ModeCase) = answers.size == case.steps.size
     fun step(case: ModeCase) = case.stepsFor(side).getOrNull(answers.size)
     fun options(case: ModeCase): List<ModeOption> = step(case)?.let {
@@ -140,6 +141,13 @@ data class ModeRun(val caseId: String, val seed: Int, val side: String? = null,
         val steps = case.stepsFor(side)
         require(answers.size <= steps.size && revealed in 0..case.clueIds.size)
         require(steps.zip(answers).all { (step, answer) -> step.requiredClues <= revealed && step.options.any { it.id == answer } })
+        discussions.forEach { (key, turns) ->
+            val index = steps.indexOfFirst { it.id == key }
+            require(index in answers.indices && turns.size in 1..12)
+            val options = steps[index].options.shuffled(Random(seed xor key.hashCode()))
+            turns.forEach { it.validate(options.size) }
+            require(options.getOrNull(turns.last().route)?.id == answers[index])
+        }
         if (case.mode == OTHER_SIDE) require(revealed == 0)
         else require(revealed <= (step(case)?.requiredClues ?: case.clueIds.size))
     }

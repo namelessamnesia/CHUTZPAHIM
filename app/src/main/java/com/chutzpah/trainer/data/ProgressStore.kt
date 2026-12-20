@@ -106,11 +106,14 @@ class ProgressStore(private val store: DataStore<Preferences>, private val now: 
     }
 
     // null option requests the next source clue; otherwise commits a single answer.
-    suspend fun updateMode(case: ModeCase, expected: ModeRun, optionId: String?) {
+    suspend fun updateMode(case: ModeCase, expected: ModeRun, optionId: String?, turns: List<ModelTurn> = emptyList()) {
         store.edit { preferences ->
             val current = gameFrom(preferences)
             check(case.available(current.completedIds) && current.modeRuns[case.id] == expected && !expected.finished(case))
-            val next = if (optionId == null) expected.reveal(case) else expected.answer(case, optionId)
+            val next = if (optionId == null) expected.reveal(case) else expected.answer(case, optionId).let { answered ->
+                if (turns.isEmpty()) answered else answered.copy(discussions = expected.discussions +
+                    (requireNotNull(expected.step(case)).id to turns))
+            }
             next.validate(case)
             val stats = if (next.finished(case)) current.modeStats +
                 (case.id to (current.modeStats[case.id] ?: ModeStats()).record(case, next)) else current.modeStats

@@ -289,9 +289,17 @@ fun ModeCaseScreen(case: ModeCase, catalog: Catalog, game: GameProgress, store: 
                 }
                 if (run.revealed >= activeStep.requiredClues) item(key = "predict-${run.seed}-${activeStep.id}") {
                     val options = run.options(case)
+                    val log = case.stepsFor(run.side).zip(run.answers).flatMap { (step, answer) ->
+                        listOf(step.prompt) + (run.discussions[step.id]?.flatMap { listOf("Игрок: " + it.line, it.reply) }
+                            ?: listOf(step.options.single { it.id == answer }.text))
+                    }
+                    val clues = case.clueIds.take(if (case.mode == UNMASK) run.revealed else case.clueIds.size)
                     FreeReply(enabled, { readSpeech(it, options.map { o -> o.text }) }, { _, index ->
                         save { store.updateMode(case, run, options[index].id) }
-                    }) {
+                    }, scene = LanguageScene("Собеседник", listOf(case.title, graph.context, activeStep.prompt,
+                        clues.joinToString { graph.facts.getValue(it) }, case.left.orEmpty(), case.right.orEmpty(),
+                        activeStep.role.orEmpty()).joinToString("\n"), log, options.map { it.text }),
+                        onModel = { turns -> save { store.updateMode(case, run, options[turns.last().route].id, turns) } }) {
                         run.options(case).forEach { option ->
                             OutlinedButton({ save { store.updateMode(case, run, option.id) } },
                                 enabled = enabled, modifier = Modifier.fillMaxWidth()) { Text(option.text) }
@@ -310,6 +318,7 @@ fun ModeCaseScreen(case: ModeCase, catalog: Catalog, game: GameProgress, store: 
                     Card(Modifier.fillMaxWidth()) {
                         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
                             Text(step.prompt, style = MaterialTheme.typography.titleMedium)
+                            run.discussions[step.id]?.forEach { Text("Ты · ${it.line}\n${it.reply}\n${it.review}") }
                             Text("Ваш ответ · ${chosen.points}/2: ${chosen.text}")
                             Text(chosen.explanation)
                             if (chosen.points != 2) step.options.filter { it.points == 2 }.forEach {

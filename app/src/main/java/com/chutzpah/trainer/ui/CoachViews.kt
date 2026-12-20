@@ -103,7 +103,7 @@ internal fun BranchWorkshop(engine: DialogueEngine, attempt: Attempt, name: (Str
                     key(current.nodeId) {
                         FreeReply(true, { engine.interpret(current, it) }, { line, index ->
                             path = ArrayList(path + (engine.choices(current)[index].id + "\n" + line))
-                        }) {
+                        }, scene = engine.scene(current, name)) {
                             engine.choices(current).forEach { choice ->
                                 OutlinedButton({ path = ArrayList(path + choice.id) }, Modifier.fillMaxWidth()) { Text(choice.text) }
                             }
@@ -164,7 +164,19 @@ internal fun DrillScreen(mission: com.chutzpah.trainer.data.Mission, attempt: At
 
 @Composable
 internal fun FreeReply(enabled: Boolean, read: (String) -> Reading, send: (String, Int) -> Unit,
+                       scene: LanguageScene? = null, onModel: ((List<ModelTurn>) -> Unit)? = null,
                        choices: @Composable () -> Unit) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    if (scene != null && com.chutzpah.trainer.data.LocalModel.enabled(context)) {
+        var use by rememberSaveable { mutableStateOf(true) }
+        TextButton({ use = !use }) { Text(if (use) "Обычный ввод" else "Вернуться к Qwen3") }
+        if (use) {
+            ModelChat(scene, enabled) { turns ->
+                if (onModel != null) onModel(turns) else send(turns.last().line, turns.last().route)
+            }
+            return
+        }
+    }
     var draft by rememberSaveable { mutableStateOf("") }
     var warning by rememberSaveable { mutableStateOf("") }
     var show by rememberSaveable { mutableStateOf(false) }
@@ -195,7 +207,11 @@ internal fun SpeechResult(engine: DialogueEngine, attempt: Attempt) {
             val max = engine.choices(turn.before).maxOf { it.points }
             if (max > 0) Text("За ход · ${turn.chosen.points}/$max")
             Text("Распознано как «${turn.chosen.text}»")
-            Text(reading.feedback)
+            if (last.ai.isEmpty()) Text(reading.feedback)
+            else {
+                Text("Реакция персонажа · " + last.ai.last().reply)
+                Text(last.ai.last().review)
+            }
             Text(engine.explain(turn.before, turn.chosen))
         }
     }
