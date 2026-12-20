@@ -19,6 +19,8 @@ data class Transcript(
     val criteria: Map<String, Int> = emptyMap(),
     val flags: Set<String> = emptySet(),
     val revealed: Set<String> = emptySet(),
+    val typed: Boolean = false,
+    val ai: List<ModelTurn> = emptyList(),
 )
 
 @Serializable
@@ -70,6 +72,8 @@ data class GameProgress(
     val modeStats: Map<String, ModeStats> = emptyMap(),
     val neuroRuns: Map<String, NeuroRun> = emptyMap(),
     val neuroStats: Map<String, NeuroStats> = emptyMap(),
+    val encountersSeeded: Boolean = false,
+    val encounters: Map<String, List<Encounter>> = emptyMap(),
 ) {
     val completedIds: Set<String> get() = completedMissionIds + latestOutcomes.values.filter { it.unlocksNext }.map { it.missionId }
 
@@ -116,13 +120,13 @@ class DialogueEngine(val graph: Scenario) {
 
     fun choices(attempt: Attempt): List<Choice> {
         val node = node(attempt)
-        return attempt.order[attempt.nodeId].orEmpty().map { id -> node.choices.single { it.id == id } }
+        return attempt.order[attempt.nodeId].orEmpty().map { id -> graph.present(attempt.nodeId, node.choices.single { it.id == id }) }
     }
 
     fun choose(attempt: Attempt, choiceId: String): Attempt {
         require(!attempt.finished)
         val node = node(attempt)
-        val choice = node.choices.single { it.id == choiceId }
+        val choice = graph.present(attempt.nodeId, node.choices.single { it.id == choiceId })
         val count = attempt.decisions + if (choice.decision) 1 else 0
         require(count <= graph.maxDecisions) { "Decision limit exceeded" }
         val totals = attempt.criteria.toMutableMap()

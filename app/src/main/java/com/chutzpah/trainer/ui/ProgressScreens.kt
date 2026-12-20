@@ -7,6 +7,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
@@ -71,6 +72,15 @@ fun ProfileScreen(catalog: Catalog, game: GameProgress, settings: PlayerProgress
         items(profile.skills, key = { it.label }) { skill ->
             Column(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(skill.label, style = MaterialTheme.typography.titleMedium)
+                val tag = skillLabels.entries.single { it.value == skill.label }.key
+                var practice by rememberSaveable { mutableStateOf(false) }
+                TextButton({ practice = !practice }) { Text(if (practice) "Свернуть" else "Проверить себя") }
+                if (practice) {
+                    TransferCard(tag)
+                    val next = catalog.missions.filter { tag in it.skills && it.available(game.completedIds) }
+                        .minByOrNull { game.practice[it.id]?.latest?.percent ?: -1 }
+                    if (next != null) OutlinedButton({ navigate("play/${next.id}") }) { Text(next.title) }
+                }
                 if (skill.percent == null) Text("Недостаточно данных", color = MaterialTheme.colorScheme.secondary)
                 else {
                     LinearProgressIndicator(progress = { skill.percent / 100f }, modifier = Modifier.fillMaxWidth())

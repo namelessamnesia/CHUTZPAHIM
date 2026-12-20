@@ -138,7 +138,13 @@ class PracticeModesTest {
                 assertEquals(1, store.game.first().modeStats.getValue(case.id).completed)
             }
             val done = store.snapshot()
-            assertEquals(base, done.game.copy(arena = null, arenaStats = ArenaStats(), modeRuns = emptyMap(), modeStats = emptyMap()))
+            // Arena shares only witnessed exchanges with partners. Rebuild those from
+            // the recorded series, then compare every other campaign field as before.
+            val expected = arenaDone.missionIds.fold(base) { game, id ->
+                game.seedEncounters(engine(id), arenaDone.attempts.getValue(id))
+            }
+            assertTrue(expected.encounters.isNotEmpty())
+            assertEquals(expected, done.game.copy(arena = null, arenaStats = ArenaStats(), modeRuns = emptyMap(), modeStats = emptyMap()))
             val restored = ProgressBackupCodec.decode(ByteArrayInputStream(ProgressBackupCodec.encode(done)))
             assertEquals(done, restored)
             ProgressBackupCodec.validate(restored, catalog) { scenario(it) }

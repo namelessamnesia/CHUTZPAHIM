@@ -19,6 +19,8 @@ import kotlinx.coroutines.launch
 fun ModesScreen(catalog: Catalog, game: GameProgress, navigate: (String) -> Unit) {
     LazyColumn(verticalArrangement = Arrangement.spacedBy(12.dp), contentPadding = PaddingValues(vertical = 12.dp)) {
         item { Text("Тренировочные режимы", style = MaterialTheme.typography.headlineMedium) }
+        item { ModeTile("VERBAL STUDIO", "Диалоги с ответным ходом · дневник · архив",
+            "assets/11_violet_cloud_emotions/dialogue.webp") { navigate("studio") } }
         item {
             ModeTile("THE ARENA", if ("M01" in game.completedIds) "Серии дуэлей · " + game.arenaStats.completedSeries + " завершено"
                 else "Откроется после «Автопилота» (M01)", "assets/05_mechanical_keycap_variants/glossy_chart_red.webp") { navigate("arena") }
@@ -249,7 +251,16 @@ fun ModeCaseScreen(case: ModeCase, catalog: Catalog, game: GameProgress, store: 
                 Text("Решений: ${run.answers.size} из ${case.steps.size}")
                 if (case.mode == OTHER_SIDE) Text("Исходная позиция: ${if (run.side == "left") case.left else case.right}")
             }
-            if (case.mode == UNMASK) item {
+            if (isDone) item(key = "redo-${run.seed}") {
+                val errors = case.stepsFor(run.side).zip(run.answers).mapNotNull { (step, id) ->
+                    if (step.options.single { it.id == id }.points == 2) null
+                    else NeuroTask(step.id, case.title, step.prompt,
+                        detail = case.clueIds.take(step.requiredClues).joinToString("\n") { graph.facts.getValue(it) },
+                        options = step.options.shuffled(kotlin.random.Random(run.seed + step.id.hashCode())))
+                }
+                CorrectionRound(errors, neuroTheme(catalog))
+            }
+            if (case.mode == UNMASK && !isDone) item {
                 Text("Доска сведений", style = MaterialTheme.typography.titleLarge)
                 case.clueIds.forEachIndexed { i, id ->
                     Card(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
@@ -276,14 +287,30 @@ fun ModeCaseScreen(case: ModeCase, catalog: Catalog, game: GameProgress, store: 
                     Text(activeStep.prompt, style = MaterialTheme.typography.titleLarge)
                     if (run.revealed < activeStep.requiredClues) Text("Сначала откройте доступную запись.")
                 }
-                items(run.options(case), key = { it.id }) { option ->
-                    OutlinedButton({ save { store.updateMode(case, run, option.id) } },
-                        enabled = enabled && run.revealed >= activeStep.requiredClues, modifier = Modifier.fillMaxWidth()) { Text(option.text) }
+                if (run.revealed >= activeStep.requiredClues) item(key = "predict-${run.seed}-${activeStep.id}") {
+                    val options = run.options(case)
+                    val log = case.stepsFor(run.side).zip(run.answers).flatMap { (step, answer) ->
+                        listOf(step.prompt) + (run.discussions[step.id]?.flatMap { listOf("Игрок: " + it.line, it.reply) }
+                            ?: listOf(step.options.single { it.id == answer }.text))
+                    }
+                    val clues = case.clueIds.take(if (case.mode == UNMASK) run.revealed else case.clueIds.size)
+                    FreeReply(enabled, { readSpeech(it, options.map { o -> o.text }) }, { _, index ->
+                        save { store.updateMode(case, run, options[index].id) }
+                    }, scene = LanguageScene("Собеседник", listOf(case.title, graph.context, activeStep.prompt,
+                        clues.joinToString { graph.facts.getValue(it) }, case.left.orEmpty(), case.right.orEmpty(),
+                        activeStep.role.orEmpty()).joinToString("\n"), log, options.map { it.text }),
+                        onModel = { turns -> save { store.updateMode(case, run, options[turns.last().route].id, turns) } }) {
+                        run.options(case).forEach { option ->
+                            OutlinedButton({ save { store.updateMode(case, run, option.id) } },
+                                enabled = enabled, modifier = Modifier.fillMaxWidth()) { Text(option.text) }
+                        }
+                    }
                 }
             }
             if (isDone) {
                 item {
                     Text("Разбор · ${run.points(case)}/${case.steps.size * 2} (${run.percent(case)}%)", style = MaterialTheme.typography.titleLarge)
+                    if (case.mode == UNMASK) case.clueIds.forEach { Text(graph.facts.getValue(it)) }
                     Text(case.takeaway)
                 }
                 items(case.stepsFor(run.side).zip(run.answers), key = { it.first.id }) { (step, answer) ->
@@ -291,6 +318,7 @@ fun ModeCaseScreen(case: ModeCase, catalog: Catalog, game: GameProgress, store: 
                     Card(Modifier.fillMaxWidth()) {
                         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
                             Text(step.prompt, style = MaterialTheme.typography.titleMedium)
+                            run.discussions[step.id]?.forEach { Text("Ты · ${it.line}\n${it.reply}\n${it.review}") }
                             Text("Ваш ответ · ${chosen.points}/2: ${chosen.text}")
                             Text(chosen.explanation)
                             if (chosen.points != 2) step.options.filter { it.points == 2 }.forEach {

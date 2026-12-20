@@ -38,6 +38,10 @@ object ProgressBackupCodec {
     suspend fun validate(backup: ProgressBackup, catalog: Catalog, loadScenario: suspend (Mission) -> Scenario) {
         require(backup.format == "CHUTZPAH_PROGRESS" && backup.version == 1)
         val game = backup.game
+        game.encounters.forEach { (id, items) ->
+            require(id in voices && items.size <= 12)
+            require(items.all { it.source.length <= 90 && it.cue.length <= 240 && it.answer.length <= 320 })
+        }
         val playable = catalog.missions.filter { it.playable }.associateBy { it.id }
         val known = catalog.missions.map { it.id }.toSet()
         require(backup.settings.bookmarkedMissionId == null || backup.settings.bookmarkedMissionId in known)
@@ -66,7 +70,19 @@ object ProgressBackupCodec {
                     require(cursor < choices.size)
                     val choice = choices[cursor++]
                     require(choice.node == rebuilt.nodeId)
-                    rebuilt = e.choose(rebuilt, requireNotNull(choice.choiceId))
+                    val original = e.node(rebuilt).choices.single { it.id == choice.choiceId }
+                    val index = rebuilt.history.size
+                    rebuilt = when {
+                        choice.ai.isNotEmpty() -> e.acceptModel(rebuilt, choice.ai)
+                        choice.typed -> e.say(rebuilt, choice.line)
+                        else -> e.choose(rebuilt, original.id)
+                    }
+                    // An older build recorded the original wording. Only that exact text is allowed.
+                    if (choice.line == original.text && rebuilt.history[index].line != choice.line) {
+                        val history = rebuilt.history.toMutableList()
+                        history[index] = history[index].copy(line = original.text)
+                        rebuilt = rebuilt.copy(history = history)
+                    }
                 }
             }
             require(rebuilt == attempt && cursor == choices.size) { "Invalid saved route" }
